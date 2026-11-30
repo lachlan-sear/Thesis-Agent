@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "usd": 1.3,
+  "budget": 5.0,
+  "by_task": [
+    {
+      "task": "refresh",
+      "model": "claude-haiku-5-5",
+      "calls": 41,
+      "input": 23149,
+      "output": 25949,
+      "cache_write": 947376,
+      "cache_read": 879438,
+      "searches": 116,
+      "usd": 1.303
+    }
+  ],
+  "run": "46490711347"
+}

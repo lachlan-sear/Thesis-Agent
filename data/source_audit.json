@@ -1,17 +1,10 @@
 {
-  "date": "2026-11-23",
-  "passed": 39,
+  "date": "2026-11-30",
+  "passed": 40,
   "checked": 42,
-  "unreadable": 3,
+  "unreadable": 2,
   "notStated": 0,
   "failures": [
-    {
-      "company": "Orca.AI",
-      "kind": "round",
-      "source": "https://thedigitalship.com/news/electronics-navigation/72-5m-series-b-funding-for-orca-ai",
-      "ok": false,
-      "reason": "source could not be read and the search retrieved nothing from it"
-    },
     {
       "company": "C1",
       "kind": "round",
