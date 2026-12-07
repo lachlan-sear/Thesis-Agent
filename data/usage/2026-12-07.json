@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "usd": 1.28,
+  "usd": 2.17,
   "budget": 5.0,
   "by_task": [
     {
@@ -13,6 +13,28 @@
       "cache_read": 824785,
       "searches": 114,
       "usd": 1.281
+    },
+    {
+      "task": "audit",
+      "model": "claude-haiku-5-5",
+      "calls": 14,
+      "input": 1311,
+      "output": 38390,
+      "cache_write": 241650,
+      "cache_read": 109598,
+      "searches": 30,
+      "usd": 0.351
+    },
+    {
+      "task": "evaluate",
+      "model": "claude-haiku-5-5",
+      "calls": 28,
+      "input": 3111,
+      "output": 54780,
+      "cache_write": 390006,
+      "cache_read": 172218,
+      "searches": 46,
+      "usd": 0.538
     }
   ],
   "run": "47898722372"
