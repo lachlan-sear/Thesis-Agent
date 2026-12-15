@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-15",
+    "company": "Mercor",
+    "change": {
+      "kind": "round",
+      "round": "",
+      "amount": "",
+      "date": "2026-12",
+      "leads": "",
+      "valuation": "",
+      "total_raised": "",
+      "source": "https://www.marketscreener.com/news/mercor-io-corporation-announced-that-it-has-received-funding-from-a-group-of-investors-ce7850dbdb80f026"
+    },
+    "reason": "source could not be read and the search retrieved nothing from it"
+  },
+  {
     "date": "2026-11-09",
     "company": "Tekever",
     "change": {

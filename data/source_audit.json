@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-15",
   "passed": 35,
   "checked": 42,
-  "unreadable": 7,
-  "notStated": 0,
+  "unreadable": 6,
+  "notStated": 1,
   "failures": [
     {
-      "company": "Lupa",
+      "company": "Avantos",
       "kind": "round",
-      "source": "https://tech.eu/2025/10/02/lupa-raises-20m-for-ai-powered-os-to-transform-global-petcare-market/",
+      "source": "https://www.vcaonline.com/news/2026021803/avantos-raises-35-million-to-power-the-future-of-client-servicing-in-financial-services/",
+      "ok": false,
+      "reason": "the source does not state this change next to the company's name"
+    },
+    {
+      "company": "Vizgard",
+      "kind": "round",
+      "source": "https://startuprise.co.uk/vizgard-raises-1-5-m-in-oversubscribed-funding/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
     {
-      "company": "Wexler",
+      "company": "Orca.AI",
       "kind": "round",
-      "source": "https://tech.eu/2025/09/23/wexlerai-secures-53m-to-bring-real-time-fact-checking-to-litigation/",
+      "source": "https://thedigitalship.com/news/electronics-navigation/72-5m-series-b-funding-for-orca-ai",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
     {
-      "company": "Wexler",
-      "kind": "exit",
-      "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/",
+      "company": "BeyondMath",
+      "kind": "round",
+      "source": "https://startuprise.co.uk/beyondmath-completes-18-5-m-seed-round-to-scale-worlds-largest-foundational-physics-ai-model/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
     {
-      "company": "SIYTE",
+      "company": "Quantum Systems",
       "kind": "round",
-      "source": "https://tech.eu/2024/09/12/purple-transform-raises-ps45m-for-ai-rail-data-analytics/",
-      "ok": false,
-      "reason": "source could not be read and the search retrieved nothing from it"
-    },
-    {
-      "company": "Neuracore",
-      "kind": "round",
-      "source": "https://tech.eu/2025/11/27/neuracore-raises-3m-to-power-next-gen-robots-and-open-robotics-research/",
+      "source": "https://www.therobotreport.com/quantum-systems-raises-1-2b-expand-drone-production-deployments/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
