@@ -189,7 +189,8 @@ class ClaudeClient:
         response = self.client.messages.create(
             model=MODELS.get(task_type, FAST),
             max_tokens=max_tokens,
-            temperature=temperature,
+            # No temperature: anthropic 2.x removed it from messages.create, and passing it
+            # made every plain completion (triage, radar) fail from that release on.
             system=self._system(system),
             messages=[{"role": "user", "content": prompt}],
         )

@@ -154,7 +154,10 @@ def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: 
               "Keep only real, private, early-to-growth-stage operating companies that plausibly fit.\n\n"
               + get_thesis_text(config))
     scored: dict[int, int] = {}
+    batches = failures = 0
+    last_error = ""
     for start in range(0, len(candidates), batch):
+        batches += 1
         chunk = candidates[start:start + batch]
         lines = "\n".join(f"{start + i}. {c.name} [{c.source}] {(c.description or '')[:160]}"
                            for i, c in enumerate(chunk))
@@ -170,6 +173,11 @@ def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: 
             print(f"  [WARN] triage batch failed: {e}")
             if "budget" in str(e).lower():
                 break
+            failures += 1
+            last_error = str(e)
+    if batches and failures == batches:
+        # Every batch failed: that is a fault, not "nothing fits". Say so instead of reporting zero.
+        raise RuntimeError(f"triage failed on every batch: {last_error}")
     best = sorted(scored, key=lambda i: -scored[i])[:keep]
     print(f"  Triage: {len(candidates)} leads → {len(scored)} plausible → evaluating the top {len(best)}")
     return [candidates[i] for i in best]

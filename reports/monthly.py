@@ -579,7 +579,7 @@ def lead_label(c: dict) -> str:
 
 
 def change_row(c: dict, colour: dict, with_edition: bool = False) -> str:
-    kind = {"exit": "Exit", "round": "Round", "shutdown": "Shut down"}.get(c["kind"], "Note")
+    kind = {"exit": "Exit", "round": "Round", "shutdown": "Shut down", "added": "Joined"}.get(c["kind"], "Note")
     dot = BRASS if c["kind"] == "exit" else colour.get(c["sector"], INK2)
     ed = f"<td style='white-space:nowrap'>{int(c['edition'][8:10])} {MONTHS[int(c['edition'][5:7]) - 1][:3]}</td>" if with_edition else ""
     src = f'<a href="{esc(c["source"])}">{esc(domain(c["source"]))}</a>' if c.get("source") else ""

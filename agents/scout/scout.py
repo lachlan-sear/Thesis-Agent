@@ -18,6 +18,7 @@ Pipeline: Sources → Dedup → Evaluate → Enrich (top hits) → Brief
   12. Twitter/X — funding announcements and investor activity
 """
 
+import re
 import json
 import os
 from datetime import datetime
@@ -104,6 +105,80 @@ def _save_candidates(brief, candidates, config) -> None:
     excluded = exclusions(config)
     rows = [r for r in rows if r["name"].lower() not in excluded]
     CANDIDATES_PATH.write_text(json.dumps((rows + prior)[:150], indent=2, ensure_ascii=False) + "\n")
+
+
+def _sector_for(co, evaluation, config: dict) -> str | None:
+    """The thesis sector a scouted company belongs to, or None when it isn't clear."""
+    sectors = config["thesis"].get("sectors", [])
+    vertical = (co.vertical or "").strip().lower()
+    for s in sectors:
+        if vertical in (s["id"].lower(), (s.get("name") or "").lower(), (s.get("short") or "").lower()):
+            return s["id"]
+    words = lambda t: {w for w in re.findall(r"[a-z]{4,}", (t or "").lower())}
+    have = words(f"{co.vertical} {co.description} {getattr(evaluation, 'one_liner', '')}")
+    best, best_n = None, 0
+    for s in sectors:
+        n = len(have & words(f"{s.get('name')} {s.get('description')}"))
+        if n > best_n:
+            best, best_n = s["id"], n
+    return best if best_n >= 2 else None
+
+
+def join_map(enriched: list, raw: list, config: dict, today: str) -> list[dict]:
+    """
+    Add the scout's strongest finds to the tracker as pending companies.
+
+    A company joins only if scout.auto_add is on, it scored at least
+    scout.add_threshold, its sector is clear and it isn't excluded or already
+    tracked. It joins with no figures: the next refresh gives it its first
+    source-checked numbers, and until then the Observatory draws it hollow.
+    Everything else stays in the candidates inbox for a person.
+    """
+    from shared import tracker
+    cfg = config.get("scout", {})
+    if not cfg.get("auto_add", False):
+        return []
+    threshold, limit = float(cfg.get("add_threshold", 7.5)), int(cfg.get("max_add", 2))
+    companies = tracker.load()
+    known = set(tracker.by_name(companies)) | exclusions(config)
+    by_raw = {c.name.lower(): c for c in raw}
+    added = []
+    for co in sorted(enriched, key=lambda c: -c.evaluation.composite_score):
+        if len(added) >= limit:
+            break
+        ev = co.evaluation
+        sector = _sector_for(co, ev, config)
+        if ev.composite_score < threshold or not sector or co.name.lower().strip() in known:
+            continue
+        src = by_raw.get(co.name.lower())
+        link = (src.source_url if src else None) or co.url
+        companies.append({
+            "id": tracker.next_id(companies), "name": co.name, "aliases": [], "website": co.url,
+            "sector": sector, "description": (ev.one_liner or co.description or "").strip().rstrip("."),
+            "geo": co.geography, "founded": None, "stage": None, "raised": None, "raisedUsdM": None,
+            "raisedBasis": None, "investors": [], "lastRound": None, "exit": None, "status": "tracking",
+            "writeUp": None,
+            "note": f"Found by the scout on {today} and scored {ev.composite_score:.1f} of 10. Figures await the first source check.",
+            "dateAdded": today, "lastVerified": None, "verifiedBy": "pending", "confidence": "low",
+            "sources": [link] if link else [],
+        })
+        known.add(co.name.lower().strip())
+        added.append({"company": co.name, "sector": sector, "kind": "added",
+                      "headline": f"{co.name} joins the map: {(ev.one_liner or co.description or '').strip().rstrip('.')}",
+                      "date": today[:7], "source": link})
+    if added:
+        tracker.save(companies)
+        run_path = tracker.DATA / "last_run.json"
+        try:  # the edition is written from this file, so the additions show as this week's changes
+            run = json.loads(run_path.read_text())
+            if run.get("date") == today:
+                run["applied"] = run.get("applied", []) + added
+                run_path.write_text(json.dumps(run, indent=2, ensure_ascii=False) + "\n")
+        except Exception:
+            pass
+        for a in added:
+            print(f"  [JOINED] {a['company']} → {a['sector']}")
+    return added
 
 
 def run_scout(
@@ -287,6 +362,7 @@ def run_scout(
 
     if not dry_run:
         _save_candidates(brief, deduped, config)
+        join_map(enriched_track, deduped, config, brief.date)
 
     output_path = Path(output_dir)
     output_path.mkdir(parents=True, exist_ok=True)

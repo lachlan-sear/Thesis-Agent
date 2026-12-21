@@ -255,3 +255,67 @@ def test_triage_keeps_only_the_best(monkeypatch):
     cands = [RawCandidate(name=n, source="test", description="") for n in ("A", "B", "C", "D")]
     kept = evaluator.triage(cands, {"thesis": {"sectors": []}}, keep=2)
     assert [c.name for c in kept] == ["C", "A"]
+
+
+def test_anthropic_completion_sends_no_temperature(monkeypatch):
+    """anthropic 2.x dropped temperature from messages.create; passing it broke triage and radar."""
+    from shared import claude_client as cc
+    seen = {}
+
+    class Messages:
+        def create(self, **kw):
+            seen.update(kw)
+            usage = type("U", (), {"input_tokens": 1, "output_tokens": 1})()
+            return type("R", (), {"content": [type("B", (), {"type": "text", "text": "ok"})()], "usage": usage})()
+    client = cc.ClaudeClient.__new__(cc.ClaudeClient)
+    client.client = type("C", (), {"messages": Messages()})()
+    monkeypatch.setattr(cc, "_guard", lambda: None)
+    monkeypatch.setattr(cc.ClaudeClient, "_system", lambda self, s: s, raising=False)
+    monkeypatch.setattr(cc.ClaudeClient, "_usage", staticmethod(lambda *a, **k: None), raising=False)
+    assert client.complete("evaluate", "sys", "hi") == "ok"
+    assert "temperature" not in seen
+
+
+def test_triage_failing_on_every_batch_is_an_error(monkeypatch):
+    from agents.scout import evaluator
+    from shared.models import RawCandidate
+
+    class Broken:
+        def complete_json(self, *a, **k):
+            raise TypeError("unexpected keyword argument")
+    monkeypatch.setattr(evaluator, "get_client", lambda: Broken())
+    cands = [RawCandidate(name=str(i), source="test", description="") for i in range(5)]
+    with pytest.raises(RuntimeError):
+        evaluator.triage(cands, {"thesis": {"sectors": []}}, keep=2)
+
+
+def test_strong_scout_finds_join_the_map_as_pending(sandbox, monkeypatch):
+    from types import SimpleNamespace as NS
+    from agents.scout import scout
+    from shared.models import RawCandidate
+    config = {"thesis": {"sectors": [
+                  {"id": "robotics", "name": "Robotics and autonomy", "short": "Robotics",
+                   "description": "Robot learning, humanoids and autonomous vehicles"},
+                  {"id": "regulated", "name": "Regulated vertical AI", "short": "Regulated",
+                   "description": "AI for licensed professions: legal, health, accounting"}]},
+              "scout": {"auto_add": True, "add_threshold": 7.5, "max_add": 2}}
+    mk = lambda name, score, vertical, desc: NS(name=name, url=f"https://{name.lower()}.example", vertical=vertical,
+                                               description=desc, geography="London, UK",
+                                               evaluation=NS(composite_score=score, one_liner=desc))
+    finds = [mk("Gripper", 8.2, "Robotics", "Robot learning for warehouse humanoids"),
+             mk("Lowscore", 7.1, "Robotics", "Autonomous vehicles software"),
+             mk("Vague", 9.0, "Consumer", "A social app"),
+             mk("Wexler", 9.5, "Regulated", "Already tracked")]
+    raw = [RawCandidate(name="Gripper", source="rss", description="", source_url="https://news.example/gripper")]
+    today = "2026-12-28"
+    (tracker.DATA / "last_run.json").write_text(json.dumps({"date": today, "applied": [], "checked": 3, "held": 0}))
+    added = scout.join_map(finds, raw, config, today)
+    assert [a["company"] for a in added] == ["Gripper"]
+    row = tracker.by_name(tracker.load())["gripper"]
+    assert row["verifiedBy"] == "pending" and row["sector"] == "robotics" and row["raisedUsdM"] is None
+    assert row["sources"] == ["https://news.example/gripper"]
+    run = json.loads((tracker.DATA / "last_run.json").read_text())
+    assert run["applied"][0]["kind"] == "added"
+    assert tracker.validate(tracker.load(), {"robotics", "regulated"}) == []
+    # off by default
+    assert scout.join_map(finds, raw, {"thesis": config["thesis"]}, today) == []

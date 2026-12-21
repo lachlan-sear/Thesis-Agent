@@ -161,3 +161,12 @@ only and makes no model calls. The weekly workflow builds last month's edition
 on the first run of each new month; the Observatory lists and serves whatever
 is in `data/reports/`. Needs `pip install playwright` and
 `python -m playwright install chromium`.
+
+## Joining and leaving the map
+
+- **Joining.** With `scout.auto_add: true`, a find that scores at least `scout.add_threshold`
+  and clearly belongs to one sector joins the tracker as pending, at most `scout.max_add` a run.
+  It has no figures until the next refresh gives it source-checked ones. Everything else the
+  scout likes waits in `data/candidates.json` for a person.
+- **Leaving.** A sourced shutdown or exit changes a company's status on its own. "No longer
+  fits the thesis" is never automatic: the ops review proposes it and a person decides.
