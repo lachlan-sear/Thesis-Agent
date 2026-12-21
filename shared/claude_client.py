@@ -185,17 +185,27 @@ class ClaudeClient:
 
     def complete(self, task_type: str, system: str, prompt: str,
                  max_tokens: int = 4096, temperature: float = 0.3) -> str:
-        _guard()
-        response = self.client.messages.create(
-            model=MODELS.get(task_type, FAST),
-            max_tokens=max_tokens,
-            # No temperature: anthropic 2.x removed it from messages.create, and passing it
-            # made every plain completion (triage, radar) fail from that release on.
-            system=self._system(system),
-            messages=[{"role": "user", "content": prompt}],
-        )
-        self._usage(task_type, response)
-        return "".join(b.text for b in response.content if getattr(b, "type", "") == "text")
+        # Current models think before they answer, and thinking counts toward max_tokens: a tight
+        # limit can be used up before the answer starts, which comes back as no text at all.
+        # So give room, and if the answer still never started, try once more with a lot more.
+        limit = max(max_tokens, 4096)
+        text = ""
+        for _ in range(2):
+            _guard()
+            response = self.client.messages.create(
+                model=MODELS.get(task_type, FAST),
+                max_tokens=limit,
+                # No temperature: anthropic 2.x removed it from messages.create, and passing it
+                # made every plain completion (triage, radar) fail from that release on.
+                system=self._system(system),
+                messages=[{"role": "user", "content": prompt}],
+            )
+            self._usage(task_type, response)
+            text = "".join(b.text for b in response.content if getattr(b, "type", "") == "text")
+            if text.strip() or getattr(response, "stop_reason", None) != "max_tokens":
+                break
+            limit = min(limit * 4, 32000)
+        return text
 
     def complete_json(self, task_type: str, system: str, prompt: str, max_tokens: int = 4096):
         return _extract_json(self.complete(task_type, system, prompt, max_tokens))

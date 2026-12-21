@@ -164,7 +164,7 @@ def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: 
         prompt = (f"Leads:\n{lines}\n\nReturn JSON: {{\"keep\": [{{\"i\": <number>, \"fit\": <1-10>}}]}} "
                   f"listing only leads with fit 6 or more. No commentary.")
         try:
-            out = client.complete_json("evaluate", system, prompt, max_tokens=1500)
+            out = client.complete_json("evaluate", system, prompt, max_tokens=8000)
             for row in out.get("keep", []):
                 i, fit = int(row.get("i", -1)), int(row.get("fit", 0))
                 if start <= i < start + len(chunk) and fit >= 6:

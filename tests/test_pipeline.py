@@ -322,3 +322,23 @@ def test_strong_scout_finds_join_the_map_as_pending(sandbox, monkeypatch):
     assert tracker.validate(tracker.load(), {"robotics", "regulated"}) == []
     # off by default
     assert scout.join_map(finds, raw, {"thesis": config["thesis"]}, today) == []
+
+
+def test_an_answer_cut_off_by_thinking_is_retried_with_more_room(monkeypatch):
+    from shared import claude_client as cc
+    limits = []
+
+    class Messages:
+        def create(self, **kw):
+            limits.append(kw["max_tokens"])
+            first = len(limits) == 1
+            blocks = [] if first else [type("B", (), {"type": "text", "text": '{"keep": []}'})()]
+            return type("R", (), {"content": blocks, "usage": None,
+                                  "stop_reason": "max_tokens" if first else "end_turn"})()
+    client = cc.ClaudeClient.__new__(cc.ClaudeClient)
+    client.client = type("C", (), {"messages": Messages()})()
+    monkeypatch.setattr(cc, "_guard", lambda: None)
+    monkeypatch.setattr(cc.ClaudeClient, "_system", lambda self, s: s, raising=False)
+    monkeypatch.setattr(cc.ClaudeClient, "_usage", staticmethod(lambda *a, **k: None), raising=False)
+    assert client.complete_json("evaluate", "sys", "hi", max_tokens=1500) == {"keep": []}
+    assert limits[0] >= 4096 and limits[1] > limits[0]
