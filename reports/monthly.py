@@ -330,6 +330,8 @@ td small { font-size: 7.8pt; color: %(muted)s; display: block; line-height: 1.35
 .orbit table { table-layout: fixed; }
 .orbit th, .orbit td { padding-top: 1.5mm; padding-bottom: 1.5mm; }
 .orbit td small { font-size: 7.4pt; line-height: 1.3; }
+.tight th, .tight td { padding-top: 0.9mm; padding-bottom: 0.9mm; }
+.tight .facts { margin: 3mm 0 3mm; }
 .orbit .one { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .orbit col.c1 { width: 43%%; } .orbit col.c2 { width: 16%%; } .orbit col.c3 { width: 21%%; } .orbit col.c4 { width: 20%%; }
 """ % dict(paper=PAPER, ink=INK, ink2=INK2, muted=MUTED, line=LINE)
@@ -412,7 +414,7 @@ def build(key: str, as_of: str | None = None) -> str:
         f"<small>Reported {esc(month_name(r['change']['date'], short=True)) if r['change'].get('date') else ''} · <a href=\"{esc(r['change'].get('source'))}\">{esc(domain(r['change'].get('source')))}</a></small></td>"
         f"<td>{esc(r['reason'][0].upper() + r['reason'][1:])}.</td></tr>"
         for r in held)
-    cap = max(2, 6 - len(held))  # the page also carries the held table and the chart
+    cap = max(2, 5 - len(held))  # the page also carries the held table and the chart
     month_rows = "".join(change_row(c, colour) for c in month_changes[:cap])
     more = len(month_changes) - cap
     more_note = f'<p class="fine" style="margin-top:2mm">And {word(more)} more, listed in full on the next page.</p>' if more > 0 else ""
@@ -429,7 +431,7 @@ def build(key: str, as_of: str | None = None) -> str:
       </div>
       {f'<h3>Recorded in {esc(name)}</h3><table><tr><th>Kind</th><th>Change</th><th>Source</th></tr>{month_rows}</table>{more_note}' if month_changes else ''}
       {f'''<h3>Held for review</h3>
-      <p class="sub">A change joins the map only when the page it cites states it next to the company's name. These were reported but could not be confirmed that way, so the map does not show them yet.</p>
+      <p class="fine">Reported, but not yet stated by a readable source next to the company's name, so the map does not show them.</p>
       <table class="held"><tr><th>Company</th><th>Reported</th><th>Why it is held</th></tr>{held_rows}</table>''' if held else ''}
       <h3>Changes recorded at each weekly check</h3>
       <p class="fine">Since {long_date(since)}. A hollow mark is a check that found nothing to record.</p>
@@ -446,6 +448,8 @@ def build(key: str, as_of: str | None = None) -> str:
         count(other, "note or correction", "notes and corrections") if other else "") if x)
     title = f"Every change recorded in {esc(name)}" if since[:7] == key else f"Every change since {esc(month_name(since[:7]))}"
     per = 16
+    if len(history) > per:  # share the rows evenly rather than leave a few on the last page
+        per = math.ceil(len(history) / math.ceil(len(history) / per))
     for start in range(0, max(1, len(history)), per):
         rows = "".join(change_row(c, colour, with_edition=True) for c in history[start:start + per])
         intro = (f'<p class="sub">{len(history)} changes in {len(editions)} weekly checks: {mix}. Newest first.</p>'
@@ -545,7 +549,12 @@ def build(key: str, as_of: str | None = None) -> str:
                     f"<td>{esc(raised_label(c))}{track(c, s['color'])}</td></tr>")
         head = ('<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>'
                 '<tr><th>Company</th><th>Stage · based in</th><th>Latest round</th><th>Raised · log scale to $1B+</th></tr>')
-        first, per_page = 11, 17  # rows that fit under the orbit's header, and on a continuation page
+        # rows that fit under the orbit's header (one fewer when its description runs to three lines),
+        # and on a continuation page
+        first, per_page = (12 if len(s["description"]) < 160 else 11), 17
+        tight = 0 < len(cos) - first <= 2  # one or two rows over: tighten the rows instead of spilling
+        if tight:
+            first = len(cos)
         pages.append((f"""
           <p class="eyebrow">Orbit</p>
           <div class="orbit-head"><span class="dot" style="background:{s['color']}"></span><h2>{esc(s['name'])}</h2></div>
@@ -558,7 +567,7 @@ def build(key: str, as_of: str | None = None) -> str:
           </div>
           <p class="sub">{esc(' '.join(read))}</p>
           <table style="margin-top:2mm">{head}{"".join(row(c) for c in cos[:first])}</table>
-        """, "orbit"))
+        """, "orbit tight" if tight else "orbit"))
         rest = cos[first:]
         while rest:
             pages.append((f"""
