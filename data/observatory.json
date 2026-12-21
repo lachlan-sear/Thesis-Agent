@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:13:37+00:00",
+  "generatedAt": "2026-12-21T15:26:56+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -127,7 +127,7 @@
       "applied": 1,
       "held": 0,
       "headlines": [
-        "Mercor raised $750M (Series D) at $20B, led by Not named; company did not name a lead investor. Participants include Benchmark, Felicis, Fundomo, funds affiliated with Apollo, G Squared, General Catalyst, Glade Brook Capital, NVIDIA, Salesforce, Sapphire Ventures, StepStone Group, XTX Ventures, and Zoom"
+        "Mercor raised $750M (Series D) at a $20B valuation; no lead investor was named"
       ]
     },
     {
@@ -186,6 +186,125 @@
         "Harvey raised $550M at $15.6B, co-led by Lightspeed and Diffusion",
         "Comand AI raised a €32M Series A led by Blossom Capital, with Saab as a strategic investor"
       ]
+    }
+  ],
+  "history": [
+    {
+      "company": "Mercor",
+      "sector": "data",
+      "kind": "round",
+      "headline": "Mercor raised $750M (Series D) at a $20B valuation; no lead investor was named",
+      "date": "2026-11",
+      "source": "https://www.mercor.com/blog/series-d/",
+      "edition": "2026-11-16"
+    },
+    {
+      "company": "Crosby",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Crosby, the AI-native law firm, bid for Weil Gotshal's data and brand; terms weren't disclosed",
+      "date": "2026-10",
+      "source": "https://techcrunch.com/2026/10/30/ai-law-firm-crosby-bids-on-disintegrating-famed-firm-weil-gotshal/",
+      "edition": "2026-11-05"
+    },
+    {
+      "company": "Labelbox",
+      "sector": "data",
+      "kind": "round",
+      "headline": "Labelbox, which runs the Alignerr expert network, raised more than $100M in a Series E led by Infinitum Partners",
+      "date": "2026-10",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261014sf72677/labelbox-raises-100-million-in-series-e-funding-to-advance-reinforcement-learning-and-enterprise-ai-agents",
+      "edition": "2026-10-20"
+    },
+    {
+      "company": "Halluminate",
+      "sector": "data",
+      "kind": "round",
+      "headline": "Halluminate raised a $30M Series A led by Oak HC/FT to build finance training environments",
+      "date": "2026-10",
+      "source": "https://pulse2.com/halluminate-raises-30-million-series-a-bringing-total-funding-to-38-5-million/",
+      "edition": "2026-10-20"
+    },
+    {
+      "company": "micro1",
+      "sector": "data",
+      "kind": "round",
+      "headline": "micro1 reportedly raised more than $100M at a $4B valuation",
+      "date": "2026-09",
+      "source": "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/",
+      "edition": "2026-10-20"
+    },
+    {
+      "company": "Training data and evals",
+      "sector": "data",
+      "kind": "update",
+      "headline": "New orbit: Training data and evals, the experts and environments that teach the models (11 companies)",
+      "date": "2026-10",
+      "source": null,
+      "edition": "2026-10-20"
+    },
+    {
+      "company": "Complyance",
+      "sector": "assurance",
+      "kind": "update",
+      "headline": "Corrected: Complyance's $20M Series A was February 2026, not 2025",
+      "date": "2026-02",
+      "source": "https://www.corporatecomplianceinsights.com/complyance-raises-20m-series-a-led-by-google-ventures/",
+      "edition": "2026-10-20"
+    },
+    {
+      "company": "Wexler",
+      "sector": "regulated",
+      "kind": "exit",
+      "headline": "Wexler agreed to be acquired by Legora",
+      "date": "2026-07",
+      "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/",
+      "edition": "2026-10-13"
+    },
+    {
+      "company": "C1",
+      "sector": "assurance",
+      "kind": "exit",
+      "headline": "Workday agreed to acquire C1, the identity platform for people and AI agents",
+      "date": "2026-10",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001327811/000132781126000051/wday-10122026x991.htm",
+      "edition": "2026-10-13"
+    },
+    {
+      "company": "Harvey",
+      "sector": "regulated",
+      "kind": "round",
+      "headline": "Harvey raised $550M at $15.6B, co-led by Lightspeed and Diffusion",
+      "date": "2026-09",
+      "source": "https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/",
+      "edition": "2026-10-13"
+    },
+    {
+      "company": "Comand AI",
+      "sector": "defence",
+      "kind": "round",
+      "headline": "Comand AI raised a €32M Series A led by Blossom Capital, with Saab as a strategic investor",
+      "date": "2026-06",
+      "source": "https://resiliencemedia.co/comand-ai-raises-e32m-for-its-c2-software-adds-saab-as-a-strategic-backer/",
+      "edition": "2026-10-13"
+    },
+    {
+      "company": "Isembard",
+      "sector": "robotics",
+      "kind": "round",
+      "headline": "Isembard raised a $50M Series A led by Union Square Ventures",
+      "date": "2026-03",
+      "source": "https://www.automation.com/article/isembard-raises-50-million-usd-series-a-open-25-ai-powered-factories-aerospace-defense",
+      "edition": "2026-10-13"
+    },
+    {
+      "company": "SIYTE",
+      "sector": "defence",
+      "kind": "update",
+      "headline": "Purple Transform Ltd now trades as SIYTE",
+      "date": "2026-10",
+      "source": "https://siyte.ai/",
+      "edition": "2026-10-13"
     }
   ],
   "companies": [
@@ -1537,19 +1656,31 @@
       "raised": "$750M",
       "raisedUsdM": 750.0,
       "raisedBasis": "latest_round",
-      "investors": [],
+      "investors": [
+        "Benchmark",
+        "Felicis",
+        "General Catalyst",
+        "NVIDIA",
+        "Salesforce",
+        "Sapphire Ventures",
+        "StepStone Group",
+        "G Squared",
+        "Glade Brook Capital",
+        "XTX Ventures",
+        "Zoom"
+      ],
       "lastRound": {
         "round": "Series D",
         "amount": "$750M",
         "date": "2026-11",
-        "leads": "Not named; company did not name a lead investor. Participants include Benchmark, Felicis, Fundomo, funds affiliated with Apollo, G Squared, General Catalyst, Glade Brook Capital, NVIDIA, Salesforce, Sapphire Ventures, StepStone Group, XTX Ventures, and Zoom",
+        "leads": "",
         "valuation": "$20B",
         "source": "https://www.mercor.com/blog/series-d/"
       },
       "exit": null,
       "status": "tracking",
       "writeUp": null,
-      "note": "Mercor raised $750M (Series D) at $20B, led by Not named; company did not name a lead investor. Participants include Benchmark, Felicis, Fundomo, funds affiliated with Apollo, G Squared, General Catalyst, Glade Brook Capital, NVIDIA, Salesforce, Sapphire Ventures, StepStone Group, XTX Ventures, and Zoom.",
+      "note": "Mercor raised $750M (Series D) at a $20B valuation; no lead investor was named.",
       "dateAdded": "2026-10-20",
       "lastVerified": "2026-12-21",
       "verifiedBy": "weekly-run",

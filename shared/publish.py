@@ -60,9 +60,12 @@ def build(config: dict | None = None) -> dict:
 
     companies = [c for c in tracker.load() if c["name"].lower() not in hidden]
     editions = []
+    history = []  # every change ever applied, newest edition first, for the monthly view
     for p in sorted(EDITIONS.glob("*.json"), reverse=True):
         e = _read(p, None)
         if e:
+            history += [c | {"edition": e["date"]} for c in e.get("changes", [])
+                        if c.get("company", "").lower() not in hidden]
             editions.append({k: e[k] for k in ("number", "date", "kind", "checked", "applied", "held")} |
                             {"headlines": [c["headline"] for c in e.get("changes", [])][:4]})
     latest = edition or (_read(sorted(EDITIONS.glob("*.json"))[-1], None) if list(EDITIONS.glob("*.json")) else None)
@@ -90,6 +93,7 @@ def build(config: dict | None = None) -> dict:
         "edition": latest and {k: latest[k] for k in ("number", "date", "kind", "checked", "applied", "held", "note") if k in latest},
         "changes": (latest or {}).get("changes", []),
         "editions": editions,
+        "history": history,
         "companies": companies,
         "candidates": candidates,
         "heldForReview": len(_read(REVIEW, [])),

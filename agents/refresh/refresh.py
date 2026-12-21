@@ -11,6 +11,7 @@ a human, with the reason. Nothing is applied on the model's word alone.
 
 from __future__ import annotations
 
+import re
 import json
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -110,6 +111,17 @@ def research(client, company: dict) -> tuple[dict, list[dict]]:
     return result, citations
 
 
+
+_NO_LEAD = re.compile(r"^\s*(not named|none|n/?a|unknown|undisclosed|not disclosed|no lead|unnamed)\b", re.I)
+
+
+def _named_leads(leads) -> str:
+    """The lead investors as a short phrase, or "" when the model returned a non-answer."""
+    text = " ".join(str(leads or "").split())
+    if not text or _NO_LEAD.match(text):
+        return ""
+    return re.split(r"(?<=[a-z)])[.;]\s", text)[0].rstrip(".;")
+
 def apply(company: dict, change: dict, today: str) -> dict:
     """Mutate the company with an accepted change; return the edition entry."""
     kind = change["kind"]
@@ -119,6 +131,7 @@ def apply(company: dict, change: dict, today: str) -> dict:
         company["sources"].insert(0, src)
     if kind == "round":
         company["lastRound"] = {k: change.get(k, "") for k in ("round", "amount", "date", "leads", "valuation")}
+        company["lastRound"]["leads"] = _named_leads(change.get("leads"))
         company["lastRound"]["source"] = src
         company["stage"] = _stage_from_round(change.get("round"), company.get("stage"))
         if change.get("total_raised_verified"):
@@ -131,7 +144,7 @@ def apply(company: dict, change: dict, today: str) -> dict:
             company["raisedUsdM"] = _usd_m(change.get("amount")) or company.get("raisedUsdM")
             company["raisedBasis"] = "latest_round"
         # otherwise a sourced total stands until a source states the new total
-        lead = f", led by {change['leads']}" if change.get("leads") else ""
+        lead = f", led by {_named_leads(change.get('leads'))}" if _named_leads(change.get("leads")) else ""
         val = f" at {change['valuation']}" if change.get("valuation") else ""
         headline = f"{company['name']} raised {change.get('amount') or 'an undisclosed amount'} ({change.get('round') or 'round'}){val}{lead}"
     elif kind == "exit":
