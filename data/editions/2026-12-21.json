@@ -3,8 +3,25 @@
   "date": "2026-12-21",
   "kind": "weekly",
   "checked": 41,
-  "applied": 0,
+  "applied": 2,
   "held": 1,
-  "changes": [],
-  "note": ""
+  "changes": [
+    {
+      "company": "Legora",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
+      "date": "2026-12",
+      "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/"
+    },
+    {
+      "company": "Harvey",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026",
+      "date": "2026-12",
+      "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
+    }
+  ],
+  "note": "Legora and the record of acquisitions were added by hand on 21 December."
 }

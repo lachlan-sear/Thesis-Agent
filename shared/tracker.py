@@ -64,6 +64,9 @@ def validate(companies: list[dict], sector_ids: set[str]) -> list[str]:
             problems.append(f"{tag}: last round has no source")
         if c.get("raisedBasis") not in (None, "total", "latest_round", "estimate"):
             problems.append(f"{tag}: raisedBasis must be total, latest_round or estimate")
+        for a in c.get("acquisitions") or []:
+            if not a.get("target") or not a.get("source"):
+                problems.append(f"{tag}: an acquisition needs a target and a source")
         if c.get("verifiedBy") != "pending" and not c.get("sources"):
             problems.append(f"{tag}: marked verified but lists no sources")
     return problems

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:42:47+00:00",
+  "generatedAt": "2026-12-21T15:49:38+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -68,20 +68,40 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 0,
+    "applied": 2,
     "held": 1,
-    "note": ""
+    "note": "Legora and the record of acquisitions were added by hand on 21 December."
   },
-  "changes": [],
+  "changes": [
+    {
+      "company": "Legora",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
+      "date": "2026-12",
+      "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/"
+    },
+    {
+      "company": "Harvey",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026",
+      "date": "2026-12",
+      "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
+    }
+  ],
   "editions": [
     {
       "number": 11,
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 0,
+      "applied": 2,
       "held": 1,
-      "headlines": []
+      "headlines": [
+        "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
+        "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026"
+      ]
     },
     {
       "number": 10,
@@ -189,6 +209,24 @@
     }
   ],
   "history": [
+    {
+      "company": "Legora",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
+      "date": "2026-12",
+      "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Harvey",
+      "sector": "regulated",
+      "kind": "update",
+      "headline": "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026",
+      "date": "2026-12",
+      "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/",
+      "edition": "2026-12-21"
+    },
     {
       "company": "Mercor",
       "sector": "data",
@@ -311,7 +349,7 @@
     {
       "month": "2026-12",
       "through": "2026-12-21",
-      "pages": 10,
+      "pages": 11,
       "built": "2026-12-21"
     },
     {
@@ -618,6 +656,48 @@
       "sources": [
         "https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/",
         "https://www.legalbusiness.co.uk/in-house/harvey-hits-15-5bn-valuation-in-largest-fundraising-round-yet/"
+      ],
+      "acquisitions": [
+        {
+          "target": "Hexus",
+          "what": "AI tools for product demos, videos and guides; the team builds Harvey's products for in-house legal departments",
+          "field": "Product demo software",
+          "core": false,
+          "date": "2026-01",
+          "source": "https://techcrunch.com/2026/01/23/legal-ai-giant-harvey-acquires-hexus-as-competition-heats-up-in-legal-tech/"
+        },
+        {
+          "target": "Lume AI",
+          "what": "AI-powered customer data integration; the founders joined Harvey",
+          "field": "Data integration",
+          "core": false,
+          "date": "2026-03",
+          "source": "https://www.harvey.ai/blog/the-lume-ai-team-joins-harvey"
+        },
+        {
+          "target": "Benchmark",
+          "what": "Data and analytics platform for asset managers",
+          "field": "Asset-management software",
+          "core": false,
+          "date": "2026-07",
+          "source": "https://legaldirectoryhub.com/news/harvey-acquires-benchmark-what-legal-ais-third-2026-deal-means-for-law-firms-and-investors/"
+        },
+        {
+          "target": "Guardrails AI",
+          "what": "Security, reliability and simulation infrastructure for AI agents",
+          "field": "AI agent security",
+          "core": false,
+          "date": "2026-09",
+          "source": "https://www.harvey.ai/blog/guardrails-ai-joins-harvey"
+        },
+        {
+          "target": "Aida",
+          "what": "AI-native sales execution platform, bought for enterprise search and firm-specific context",
+          "field": "Sales software",
+          "core": false,
+          "date": "2026-10",
+          "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
+        }
       ]
     },
     {
@@ -2024,6 +2104,92 @@
       "sources": [
         "https://techfundingnews.com/artificial-societies-raises-5m-seed-ai-simulations-human-behaviour/",
         "https://www.eu-startups.com/2025/08/british-ai-startup-artificial-societies-raises-e4-5-million-to-simulate-human-behaviour-at-scale/"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Legora",
+      "aliases": [],
+      "website": "https://legora.com",
+      "sector": "regulated",
+      "description": "Collaborative AI platform for law firms and in-house legal teams: review, research and drafting",
+      "geo": "Stockholm, Sweden",
+      "founded": 2023,
+      "stage": "Series E",
+      "raised": "$1.4B+",
+      "raisedUsdM": 1400.0,
+      "raisedBasis": "total",
+      "investors": [
+        "Atreides Management",
+        "Accel",
+        "General Catalyst",
+        "ICONIQ",
+        "NVentures",
+        "Atlassian",
+        "Insight Partners"
+      ],
+      "lastRound": {
+        "round": "Series E",
+        "amount": "$550M",
+        "date": "2026-10",
+        "leads": "Atreides Management",
+        "valuation": "$8.8B",
+        "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/"
+      },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "note": "Raised a $550M Series E at $8.8B led by Atreides Management (Oct 2026), seven months after a $600M Series D at $5.6B; more than $1.4B raised in total. Bought five companies in 2026, the fifth being Wexler.",
+      "dateAdded": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "verifiedBy": "manual",
+      "confidence": "medium",
+      "sources": [
+        "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/",
+        "https://ceoeconomy.com/article/legora-550-million-series-e-8-8-billion",
+        "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
+      ],
+      "acquisitions": [
+        {
+          "target": "Walter AI",
+          "what": "Vancouver-based agentic legal AI; Legora's entry into Canada",
+          "field": "Legal AI",
+          "core": true,
+          "date": "2026-03",
+          "source": "https://thelegalengineer.com/legal-tech-is-entering-its-consolidation-era/"
+        },
+        {
+          "target": "Qura",
+          "what": "Stockholm-based AI-native legal research platform",
+          "field": "Legal research",
+          "core": true,
+          "date": "2026-04",
+          "source": "https://tech.eu/2026/04/23/legora-makes-second-acquisition-in-two-months/"
+        },
+        {
+          "target": "Graceview",
+          "what": "Melbourne-based regulatory horizon scanning across more than 100 jurisdictions",
+          "field": "Regulatory monitoring",
+          "core": true,
+          "date": "2026-05",
+          "source": "https://legora.com/newsroom/legora-acquires-graceview-to-bring-real-time-regulatory-intelligence-to-legal-compliance-and-risk-teams"
+        },
+        {
+          "target": "Cadastral",
+          "what": "AI agents for commercial real estate; anchors a New York engineering hub",
+          "field": "Commercial real estate",
+          "core": false,
+          "date": "2026-06",
+          "source": "https://legora.com/newsroom/legora-acquires-cadastral-to-bring-ai-native-legal-intelligence-to-commercial-real-estate"
+        },
+        {
+          "target": "Wexler",
+          "what": "London-based fact intelligence for litigation and investigations; founds the London engineering hub",
+          "field": "Litigation fact intelligence",
+          "core": true,
+          "date": "2026-07",
+          "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
+        }
       ]
     }
   ],

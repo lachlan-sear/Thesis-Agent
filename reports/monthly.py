@@ -141,7 +141,7 @@ def orrery(sectors: list, live: list, exits: list, w: int = 640, h: int = 400) -
     return "".join(out)
 
 
-def week_bars(editions: list, w: int = 660, h: int = 150) -> str:
+def week_bars(editions: list, w: int = 660, h: int = 104) -> str:
     """Changes recorded at each weekly check. One series, so no legend; every bar carries its count."""
     eds = sorted(editions, key=lambda e: e["date"])
     top = max(1, max(e["applied"] for e in eds))
@@ -208,6 +208,31 @@ def hbars(rows: list[tuple[str, float, str, str]], w: int = 320, row: int = 26, 
         out.append(f'<text x="0" y="{y + 12}" class="svg-label">{esc(lab)}</text>')
         out.append(f'<path d="M{x0},{y} h{bw - 3:.1f} q3,0 3,3 v10 q0,3 -3,3 h{-(bw - 3):.1f} z" fill="{col}"/>')
         out.append(f'<text x="{x0 + bw + 7:.1f}" y="{y + 12}" class="svg-val">{esc(vl)}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def deal_timeline(buyers: list, year: str, colour: dict, w: int = 660, row: int = 56) -> str:
+    """One row per acquirer across the year; a filled dot is a deal in its own market, a hollow one is adjacent."""
+    x0, x1, top = 86, w - 20, 18
+    h = top + row * len(buyers) + 26
+    out = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="Acquisitions in {year} by month">']
+    for m in range(12):
+        x = x0 + (x1 - x0) * m / 11
+        out.append(f'<line x1="{x:.1f}" y1="{top}" x2="{x:.1f}" y2="{h - 22}" stroke="{LINE}" stroke-width="0.6"/>')
+        out.append(f'<text x="{x:.1f}" y="{h - 7}" text-anchor="middle" class="svg-tick">{MONTHS[m][:3]}</text>')
+    for i, c in enumerate(buyers):
+        y = top + row * (i + 0.5)
+        col = colour.get(c["sector"], INK2)
+        out.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{LINE}"/>')
+        out.append(f'<text x="0" y="{y + 4}" class="svg-label">{esc(c["name"])}</text>')
+        deals = sorted((a for a in c["acquisitions"] if a["date"].startswith(year)), key=lambda a: a["date"])
+        for k, a in enumerate(deals):
+            x = x0 + (x1 - x0) * (int(a["date"][5:7]) - 1) / 11
+            fill = col if a.get("core") else PAPER
+            out.append(f'<circle cx="{x:.1f}" cy="{y}" r="6" fill="{fill}" stroke="{col}" stroke-width="2"/>')
+            up = k % 2 == 0
+            out.append(f'<text x="{x:.1f}" y="{y - 13 if up else y + 22}" text-anchor="middle" class="svg-label">{esc(a["target"])}</text>')
     out.append("</svg>")
     return "".join(out)
 
@@ -297,6 +322,11 @@ td small { font-size: 7.8pt; color: %(muted)s; display: block; line-height: 1.35
 .steps li::before { content: counter(s); font: 400 13pt "Newsreader", serif; color: %(muted)s; }
 .steps b { font: 500 10.4pt "Newsreader", serif; }
 .held td:first-child { white-space: nowrap; }
+.deals table { table-layout: fixed; }
+.deals th, .deals td { padding-top: 1.3mm; padding-bottom: 1.3mm; }
+.deals td small { font-size: 7.4pt; line-height: 1.3; }
+.deals .one { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deals td:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .orbit table { table-layout: fixed; }
 .orbit th, .orbit td { padding-top: 1.5mm; padding-bottom: 1.5mm; }
 .orbit td small { font-size: 7.4pt; line-height: 1.3; }
@@ -380,7 +410,7 @@ def build(key: str, as_of: str | None = None) -> str:
         f"<tr><td><b>{esc(r['company'])}</b></td>"
         f"<td>{esc(' '.join(x for x in ((r['change'].get('amount') or 'Amount not stated'), (r['change'].get('round') or '') if (r['change'].get('round') or '').lower() != 'not stated' else '') if x))}"
         f"<small>Reported {esc(month_name(r['change']['date'], short=True)) if r['change'].get('date') else ''} · <a href=\"{esc(r['change'].get('source'))}\">{esc(domain(r['change'].get('source')))}</a></small></td>"
-        f"<td>{esc(r['reason'][0].upper() + r['reason'][1:])}.<small>Held since {long_date(r['date'])}</small></td></tr>"
+        f"<td>{esc(r['reason'][0].upper() + r['reason'][1:])}.</td></tr>"
         for r in held)
     month_rows = "".join(change_row(c, colour) for c in month_changes[:6])
     more = len(month_changes) - 6
@@ -401,7 +431,7 @@ def build(key: str, as_of: str | None = None) -> str:
       <p class="sub">A change joins the map only when the page it cites states it next to the company's name. These were reported but could not be confirmed that way, so the map does not show them yet.</p>
       <table class="held"><tr><th>Company</th><th>Reported</th><th>Why it is held</th></tr>{held_rows}</table>''' if held else ''}
       <h3>Changes recorded at each weekly check</h3>
-      <p class="sub">Since the map was re-oriented to this thesis on {long_date(since)}. A hollow mark is a check that found nothing to record.</p>
+      <p class="fine">Since {long_date(since)}. A hollow mark is a check that found nothing to record.</p>
       <div class="chart">{week_bars(editions)}</div>
     """, ""))
 
@@ -446,6 +476,37 @@ def build(key: str, as_of: str | None = None) -> str:
       <h3>Exits</h3>
       <table><tr><th>Company</th><th>Status</th></tr>{exit_rows}</table>
     """, ""))
+
+    # M&A: what the companies on the map are buying
+    buyers = []
+    for c in companies:
+        deals = [a for a in (c.get("acquisitions") or []) if a.get("date", "") <= key]
+        if deals:
+            buyers.append(c | {"acquisitions": sorted(deals, key=lambda a: a["date"])})
+    buyers.sort(key=lambda c: (-len(c["acquisitions"]), c["name"]))
+    if buyers:
+        year = key[:4]
+        n_deals = sum(len(c["acquisitions"]) for c in buyers)
+        parts = []
+        for c in buyers:
+            core = sum(1 for a in c["acquisitions"] if a.get("core"))
+            n = len(c["acquisitions"])
+            parts.append(f"{'None' if core == 0 else 'All' if core == n else word(core).capitalize()} of {c['name']}'s {word(n)} {'was' if core == 1 else 'were'} in its own market")
+        rows = "".join(
+            f"<tr><td><span class='dot' style='background:{colour.get(c['sector'], INK2)}'></span>{esc(c['name'])}</td>"
+            f"<td><b>{esc(a['target'])}</b><small>{esc(a.get('what'))}</small></td>"
+            f"<td style='white-space:nowrap'>{esc(month_name(a['date'], short=True))}</td>"
+            f"<td><div class='one'>{'Own market' if a.get('core') else 'Adjacent'}</div><small class='one'>{esc(a.get('field'))}</small></td>"
+            f"<td><a href=\"{esc(a['source'])}\">{esc(domain(a['source']))}</a></td></tr>"
+            for c in buyers for a in c["acquisitions"])
+        pages.append((f"""
+          <p class="eyebrow">M&amp;A</p>
+          <h2>What the map is buying</h2>
+          <p class="lede">{count(len(buyers), 'company', 'companies').capitalize()} on the map {'has' if len(buyers) == 1 else 'have'} made {count(n_deals, 'acquisition', 'acquisitions')} on record. {'. '.join(parts)}.</p>
+          <p class="sub">A filled mark is a target that sold into the acquirer's own market; a hollow mark is a move into an adjacent one. That reading is this map's, from what the target sold at the time.</p>
+          <div class="chart">{deal_timeline(buyers, year, colour)}</div>
+          <table style="margin-top:2mm"><colgroup><col style="width:12%"><col style="width:43%"><col style="width:11%"><col style="width:19%"><col style="width:15%"></colgroup><tr><th>Acquirer</th><th>Target</th><th>Announced</th><th>Reading</th><th>Source</th></tr>{rows}</table>
+        """, "deals"))
 
     # 5+. One page per orbit
     for s in sectors:
