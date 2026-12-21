@@ -1,41 +1,41 @@
 {
   "date": "2026-12-21",
-  "usd": 2.07,
+  "usd": 0.88,
   "budget": 5.0,
   "by_task": [
-    {
-      "task": "refresh",
-      "model": "claude-haiku-5-5",
-      "calls": 41,
-      "input": 23133,
-      "output": 25567,
-      "cache_write": 901053,
-      "cache_read": 730005,
-      "searches": 109,
-      "usd": 1.225
-    },
     {
       "task": "audit",
       "model": "claude-haiku-5-5",
       "calls": 14,
-      "input": 1311,
-      "output": 40078,
-      "cache_write": 236013,
-      "cache_read": 103361,
+      "input": 1309,
+      "output": 43732,
+      "cache_write": 233925,
+      "cache_read": 94769,
       "searches": 29,
-      "usd": 0.341
+      "usd": 0.342
     },
     {
       "task": "evaluate",
       "model": "claude-haiku-5-5",
-      "calls": 28,
-      "input": 3099,
-      "output": 56802,
-      "cache_write": 357318,
-      "cache_read": 159643,
+      "calls": 32,
+      "input": 14945,
+      "output": 61211,
+      "cache_write": 359117,
+      "cache_read": 176805,
       "searches": 42,
-      "usd": 0.495
+      "usd": 0.499
+    },
+    {
+      "task": "synthesise",
+      "model": "claude-sonnet-5-5",
+      "calls": 1,
+      "input": 12205,
+      "output": 1733,
+      "cache_write": 0,
+      "cache_read": 0,
+      "searches": 0,
+      "usd": 0.042
     }
   ],
-  "run": "50828734276"
+  "run": "50841975509"
 }
