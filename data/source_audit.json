@@ -1,42 +1,49 @@
 {
-  "date": "2026-12-15",
-  "passed": 35,
+  "date": "2026-12-21",
+  "passed": 34,
   "checked": 42,
-  "unreadable": 6,
-  "notStated": 1,
+  "unreadable": 8,
+  "notStated": 0,
   "failures": [
     {
-      "company": "Avantos",
+      "company": "Lupa",
       "kind": "round",
-      "source": "https://www.vcaonline.com/news/2026021803/avantos-raises-35-million-to-power-the-future-of-client-servicing-in-financial-services/",
-      "ok": false,
-      "reason": "the source does not state this change next to the company's name"
-    },
-    {
-      "company": "Vizgard",
-      "kind": "round",
-      "source": "https://startuprise.co.uk/vizgard-raises-1-5-m-in-oversubscribed-funding/",
+      "source": "https://tech.eu/2025/10/02/lupa-raises-20m-for-ai-powered-os-to-transform-global-petcare-market/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
     {
-      "company": "Orca.AI",
+      "company": "Wexler",
       "kind": "round",
-      "source": "https://thedigitalship.com/news/electronics-navigation/72-5m-series-b-funding-for-orca-ai",
+      "source": "https://tech.eu/2025/09/23/wexlerai-secures-53m-to-bring-real-time-fact-checking-to-litigation/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
     {
-      "company": "BeyondMath",
-      "kind": "round",
-      "source": "https://startuprise.co.uk/beyondmath-completes-18-5-m-seed-round-to-scale-worlds-largest-foundational-physics-ai-model/",
+      "company": "Wexler",
+      "kind": "exit",
+      "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
     {
-      "company": "Quantum Systems",
+      "company": "Flinn.ai",
       "kind": "round",
-      "source": "https://www.therobotreport.com/quantum-systems-raises-1-2b-expand-drone-production-deployments/",
+      "source": "https://www.trendingtopics.eu/viennas-flinn-raises-e17m-series-a-to-automate-medtech-and-pharma-compliance/",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "SIYTE",
+      "kind": "round",
+      "source": "https://tech.eu/2024/09/12/purple-transform-raises-ps45m-for-ai-rail-data-analytics/",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "Neuracore",
+      "kind": "round",
+      "source": "https://tech.eu/2025/11/27/neuracore-raises-3m-to-power-next-gen-robots-and-open-robotics-research/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
