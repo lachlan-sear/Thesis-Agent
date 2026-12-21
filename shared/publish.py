@@ -94,6 +94,7 @@ def build(config: dict | None = None) -> dict:
         "changes": (latest or {}).get("changes", []),
         "editions": editions,
         "history": history,
+        "reports": [{"month": m, **v} for m, v in sorted(_read(DATA / "reports" / "index.json", {}).items(), reverse=True)],
         "companies": companies,
         "candidates": candidates,
         "heldForReview": len(_read(REVIEW, [])),

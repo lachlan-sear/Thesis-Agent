@@ -151,3 +151,13 @@ shared/publish.py           edition and observatory.json
   one they are skipped, and the brief says which ran.
 
 MIT licence.
+
+## The monthly edition
+
+`python -m reports.monthly 2026-12` writes `data/reports/2026-12.pdf`: a ten-page
+edition of the map as the month closed (the month on one page, every change on
+record, capital, one page per orbit, the method). It reads the published file
+only and makes no model calls. The weekly workflow builds last month's edition
+on the first run of each new month; the Observatory lists and serves whatever
+is in `data/reports/`. Needs `pip install playwright` and
+`python -m playwright install chromium`.

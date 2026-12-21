@@ -8,4 +8,3 @@ dist/
 build/
 .venv/
 venv/
-reports/out/

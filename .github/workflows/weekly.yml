@@ -54,6 +54,18 @@ jobs:
             exit 1
           fi
 
+      # On the first run of a new month, last month's edition (a PDF) is built
+      # before the refresh, so it shows the map as the month closed. It makes no
+      # model calls and never blocks the weekly run.
+      - name: Build last month's edition, if it's due
+        continue-on-error: true
+        run: |
+          month=$(python -m reports.monthly --due)
+          if [ -z "$month" ]; then echo "No monthly edition due"; exit 0; fi
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          python -m reports.monthly "$month"
+
       - name: Refresh the tracker and publish the edition
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

@@ -1,29 +1,38 @@
 """
 The monthly edition: a PDF of the map as it stood at the end of a month.
 
-    python -m reports.monthly 2026-12            # writes reports/out/2026-12.html and .pdf
-    python -m reports.monthly 2026-12 --out DIR
+    python -m reports.monthly 2026-12          # writes data/reports/2026-12.pdf and updates index.json
+    python -m reports.monthly --due            # prints the month that needs (re)building, or nothing
+    python -m reports.monthly 2026-10 --as-of 96f2078   # backfill: the tracker as it stood at that commit
 
 Reads only what the weekly run has already published (data/observatory.json,
 data/review.json), so it makes no model calls and adds no facts of its own.
-Every sentence is arithmetic on the tracker. Needs Playwright's Chromium for
-the PDF step (pip install playwright && playwright install chromium).
+Every sentence is arithmetic on the tracker. The weekly workflow builds last
+month's edition on the first run of a new month, before the refresh, so the
+edition shows the map as the month closed. Needs Playwright's Chromium for the
+PDF step (pip install playwright && python -m playwright install chromium).
 """
 
 from __future__ import annotations
 
 import argparse
 import base64
+import calendar
 import html
 import json
 import math
 import statistics
+import subprocess
+import tempfile
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 FONTS = Path(__file__).resolve().parent / "fonts"
+REPORTS = DATA / "reports"
+INDEX = REPORTS / "index.json"
 SITE = "observatory.lachlansear.com"
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -302,9 +311,30 @@ def page(body: str, label: str, n: int, total: int, cls: str = "") -> str:
             f'<span>{n} / {total}</span></div></section>')
 
 
-def build(key: str) -> str:
-    data = json.loads((DATA / "observatory.json").read_text(encoding="utf-8"))
-    review = json.loads((DATA / "review.json").read_text(encoding="utf-8")) if (DATA / "review.json").exists() else []
+def _at(rev: str | None, name: str, default):
+    """A data file now, or as it stood at a git revision."""
+    try:
+        if rev:
+            text = subprocess.run(["git", "show", f"{rev}:data/{name}"], cwd=ROOT, check=True,
+                                  capture_output=True, text=True).stdout
+        else:
+            text = (DATA / name).read_text(encoding="utf-8")
+        return json.loads(text)
+    except (OSError, subprocess.CalledProcessError, json.JSONDecodeError):
+        return default
+
+
+def build(key: str, as_of: str | None = None) -> str:
+    now = json.loads((DATA / "observatory.json").read_text(encoding="utf-8"))
+    data = _at(as_of, "observatory.json", None) or (None if as_of else now)
+    if data is None:
+        raise SystemExit(f"Couldn't read data/observatory.json at {as_of}; a shallow clone may not have that commit.")
+    review = _at(as_of, "review.json", [])
+    # The record of checks and changes always comes from today's file (it carries corrections),
+    # cut off at the end of the month this edition covers.
+    end = f"{key}-{calendar.monthrange(int(key[:4]), int(key[5:7]))[1]:02d}"
+    data["editions"] = [e for e in now["editions"] if e["date"] <= end]
+    data["history"] = [c for c in now.get("history", []) if c["edition"] <= end]
     thesis, sectors = data["thesis"], data["thesis"]["sectors"]
     colour = {s["id"]: s["color"] for s in sectors}
     companies = data["companies"]
@@ -352,7 +382,9 @@ def build(key: str) -> str:
         f"<small>Reported {esc(month_name(r['change']['date'], short=True)) if r['change'].get('date') else ''} · <a href=\"{esc(r['change'].get('source'))}\">{esc(domain(r['change'].get('source')))}</a></small></td>"
         f"<td>{esc(r['reason'][0].upper() + r['reason'][1:])}.<small>Held since {long_date(r['date'])}</small></td></tr>"
         for r in held)
-    month_rows = "".join(change_row(c, colour) for c in month_changes)
+    month_rows = "".join(change_row(c, colour) for c in month_changes[:6])
+    more = len(month_changes) - 6
+    more_note = f'<p class="fine" style="margin-top:2mm">And {word(more)} more, listed in full on the next page.</p>' if more > 0 else ""
     since = editions[0]["date"]
     pages.append((f"""
       <p class="eyebrow">The month</p>
@@ -364,7 +396,7 @@ def build(key: str) -> str:
         <div class="tile"><b>{len(held)}</b><span>held for review</span></div>
         <div class="tile"><b>{data["audit"]["passed"]} of {data["audit"]["checked"]}</b><span>figures matched to their source</span></div>
       </div>
-      {f'<h3>Recorded in {esc(name)}</h3><table><tr><th>Kind</th><th>Change</th><th>Source</th></tr>{month_rows}</table>' if month_changes else ''}
+      {f'<h3>Recorded in {esc(name)}</h3><table><tr><th>Kind</th><th>Change</th><th>Source</th></tr>{month_rows}</table>{more_note}' if month_changes else ''}
       {f'''<h3>Held for review</h3>
       <p class="sub">A change joins the map only when the page it cites states it next to the company's name. These were reported but could not be confirmed that way, so the map does not show them yet.</p>
       <table class="held"><tr><th>Company</th><th>Reported</th><th>Why it is held</th></tr>{held_rows}</table>''' if held else ''}
@@ -378,7 +410,7 @@ def build(key: str) -> str:
     by_kind = {k: sum(1 for c in history if c["kind"] == k) for k in ("round", "exit")}
     pages.append((f"""
       <p class="eyebrow">The record</p>
-      <h2>Every change since {esc(month_name(since[:7]))}</h2>
+      <h2>{f"Every change recorded in {esc(name)}" if since[:7] == key else f"Every change since {esc(month_name(since[:7]))}"}</h2>
       <p class="sub">{count(len(history), 'change', 'changes').capitalize()} in {count(len(editions), 'weekly check', 'weekly checks') if len(editions) < 11 else str(len(editions)) + ' weekly checks'}: {count(by_kind['round'], 'funding round', 'funding rounds')}, {count(by_kind['exit'], 'exit', 'exits')} and {count(len(history) - by_kind['round'] - by_kind['exit'], 'note or correction', 'notes and corrections')}. Newest first.</p>
       <table style="margin-top:4mm"><tr><th>Checked</th><th>Kind</th><th>Change</th><th>Source</th></tr>{rows}</table>
     """, ""))
@@ -431,7 +463,8 @@ def build(key: str) -> str:
         mc = [c for c in sec_changes if c["edition"].startswith(key)]
         read.append(f"{name}: {count(len(mc), 'change', 'changes')} recorded." if mc else f"Nothing recorded in {name}.")
         if sec_changes:
-            read.append(f"{count(len(sec_changes), 'change', 'changes').capitalize()} since {month_name(since[:7])}.")
+            if since[:7] != key:
+                read.append(f"{count(len(sec_changes), 'change', 'changes').capitalize()} since {month_name(since[:7])}.")
         rows = "".join(
             f"<tr><td><b>{esc(c['name'])}</b><small>{esc(c['description'])}</small></td>"
             f"<td><span class='one'>{esc(c.get('stage') or '')}</span><small class='one'>{esc(c.get('geo') or '')}</small></td>"
@@ -493,24 +526,58 @@ def change_row(c: dict, colour: dict, with_edition: bool = False) -> str:
             f"<td>{esc(c['headline'])}</td><td>{src}</td></tr>")
 
 
+def due(today: date | None = None) -> str:
+    """The month that needs building: the latest complete month whose checks aren't all in its edition."""
+    today = today or datetime.now(timezone.utc).date()
+    this_month = today.isoformat()[:7]
+    editions = json.loads((DATA / "observatory.json").read_text(encoding="utf-8"))["editions"]
+    past = sorted({e["date"][:7] for e in editions if e["date"][:7] < this_month})
+    if not past:
+        return ""
+    key = past[-1]
+    last = max(e["date"] for e in editions if e["date"].startswith(key))
+    index = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
+    return "" if index.get(key, {}).get("through", "") >= last else key
+
+
+def render(key: str, as_of: str | None = None, out: Path = REPORTS) -> Path:
+    out.mkdir(parents=True, exist_ok=True)
+    pdf_path = out / f"{key}.pdf"
+    page_html = build(key, as_of)
+    from playwright.sync_api import sync_playwright
+    with tempfile.TemporaryDirectory() as tmp:
+        html_path = Path(tmp) / f"{key}.html"
+        html_path.write_text(page_html, encoding="utf-8")
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            pg = b.new_page()
+            pg.goto(html_path.as_uri(), wait_until="load")
+            pg.evaluate("document.fonts.ready")
+            pg.pdf(path=str(pdf_path), format="A4", print_background=True, prefer_css_page_size=True)
+            b.close()
+    if out == REPORTS:
+        editions = json.loads((DATA / "observatory.json").read_text(encoding="utf-8"))["editions"]
+        index = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
+        index[key] = {"through": max(e["date"] for e in editions if e["date"].startswith(key)),
+                      "pages": page_html.count('<section class="page'),
+                      "built": datetime.now(timezone.utc).date().isoformat()}
+        INDEX.write_text(json.dumps(dict(sorted(index.items())), indent=2) + "\n", encoding="utf-8")
+    return pdf_path
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Build the monthly edition PDF.")
-    ap.add_argument("month", help="YYYY-MM")
-    ap.add_argument("--out", default=str(Path(__file__).resolve().parent / "out"))
+    ap.add_argument("month", nargs="?", help="YYYY-MM")
+    ap.add_argument("--due", action="store_true", help="print the month that needs building, if any")
+    ap.add_argument("--as-of", help="git revision whose tracker to use (backfilling a past month)")
+    ap.add_argument("--out", default=str(REPORTS))
     args = ap.parse_args()
-    out = Path(args.out)
-    out.mkdir(parents=True, exist_ok=True)
-    html_path, pdf_path = out / f"{args.month}.html", out / f"{args.month}.pdf"
-    html_path.write_text(build(args.month), encoding="utf-8")
-    from playwright.sync_api import sync_playwright
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_page()
-        pg.goto(html_path.as_uri(), wait_until="load")
-        pg.evaluate("document.fonts.ready")
-        pg.pdf(path=str(pdf_path), format="A4", print_background=True, prefer_css_page_size=True)
-        b.close()
-    print(f"  {pdf_path}")
+    if args.due:
+        print(due())
+        return
+    if not args.month:
+        ap.error("give a month as YYYY-MM, or --due")
+    print(f"  {render(args.month, args.as_of, Path(args.out))}")
 
 
 if __name__ == "__main__":
