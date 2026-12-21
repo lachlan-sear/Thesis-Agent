@@ -41,6 +41,8 @@ def get_thesis_text(config: dict) -> str:
     if thesis.get("sectors"):
         lines.append("\nSectors:")
         for sec in thesis["sectors"]:
+            if sec.get("outside_thesis"):
+                continue  # followed, but not part of what the scout scores against
             lines.append(f"  [{sec['id']}] {sec['name']}: {' '.join((sec.get('description') or '').split())}")
 
     if thesis.get("frameworks"):
@@ -105,6 +107,8 @@ def get_search_queries(config: dict) -> list[str]:
 
     keywords: list[str] = []
     for s in thesis.get("sectors", []):
+        if s.get("outside_thesis"):
+            continue
         keywords.extend(s.get("keywords") or [s.get("name", "")])
     if not keywords:  # older theses without sectors
         tv = thesis.get("target_verticals", {})

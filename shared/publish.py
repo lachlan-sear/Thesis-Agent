@@ -85,7 +85,7 @@ def build(config: dict | None = None) -> dict:
             "updated": thesis.get("updated", ""),
             "stage": thesis.get("stage_focus", {}).get("sweet_spot", ""),
             "geography": thesis.get("geography", {}),
-            "sectors": [{k: s.get(k) for k in ("id", "name", "short", "description", "color")}
+            "sectors": [{k: s.get(k) for k in ("id", "name", "short", "description", "color", "outside_thesis")}
                         | {"description": " ".join((s.get("description") or "").split())}
                         for s in thesis.get("sectors", [])],
             "lenses": [f["name"] for f in thesis.get("frameworks", [])],

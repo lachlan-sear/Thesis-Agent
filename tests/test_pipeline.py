@@ -81,6 +81,9 @@ class TestThesisAndTracker:
         cfg = load_config()
         qs = " ".join(get_search_queries(cfg)).lower()
         for s in cfg["thesis"]["sectors"]:
+            if s.get("outside_thesis"):  # followed on the map, never searched for
+                assert s["name"].lower() not in qs
+                continue
             assert any(k.lower() in qs for k in s["keywords"]), s["id"]
 
     def test_no_reader_firm_names_in_config(self):

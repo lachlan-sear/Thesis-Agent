@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "kind": "weekly",
   "checked": 41,
-  "applied": 6,
+  "applied": 8,
   "held": 1,
   "changes": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "company": "Devotion AI Labs",
-      "sector": "data",
+      "sector": "beyond",
       "kind": "added",
       "headline": "Devotion AI Labs joins the map: a London lab building models that learn how a large organisation works, out of stealth on 2 December",
       "date": "2026-12",
@@ -48,12 +48,28 @@
     },
     {
       "company": "Cypress Labs",
-      "sector": "regulated",
+      "sector": "beyond",
       "kind": "added",
       "headline": "Cypress Labs joins the map: AI agents for small business owners, starting with independent coffee shops",
       "date": "2026-12",
       "source": "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965"
+    },
+    {
+      "company": "Higgsfield",
+      "sector": "beyond",
+      "kind": "added",
+      "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
+      "date": "2026-12",
+      "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html"
+    },
+    {
+      "company": "Beyond the thesis",
+      "sector": "beyond",
+      "kind": "update",
+      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
+      "date": "2026-12",
+      "source": null
     }
   ],
-  "note": "Five companies and the record of acquisitions were added by hand on 21 December."
+  "note": "Six companies, a sixth orbit and the record of acquisitions were added by hand on 21 December."
 }

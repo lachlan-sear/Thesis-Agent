@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T16:00:57+00:00",
+  "generatedAt": "2026-12-21T16:06:13+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -23,35 +23,48 @@
         "name": "Regulated vertical AI",
         "short": "Regulated",
         "description": "AI built for licensed professions and regulated workflows: health, legal, tax and accounting, financial services, veterinary and dental.",
-        "color": "#2F6B5B"
+        "color": "#2F6B5B",
+        "outside_thesis": null
       },
       {
         "id": "defence",
         "name": "Defence and dual-use",
         "short": "Defence",
         "description": "Command and control, ISR, electronic warfare, uncrewed systems and critical-infrastructure protection, sold to ministries and primes.",
-        "color": "#8A4B2A"
+        "color": "#8A4B2A",
+        "outside_thesis": null
       },
       {
         "id": "robotics",
         "name": "Robotics and autonomy",
         "short": "Robotics",
         "description": "Robot learning, humanoids, autonomous vehicles and vessels, and software-run factories reshoring critical manufacturing.",
-        "color": "#3D4F8F"
+        "color": "#3D4F8F",
+        "outside_thesis": null
       },
       {
         "id": "assurance",
         "name": "AI assurance",
         "short": "Assurance",
         "description": "The permission layer: evaluation, AI security, governance and compliance, simulation and certification that regulated and physical AI must pass through.",
-        "color": "#7A5C8E"
+        "color": "#7A5C8E",
+        "outside_thesis": null
       },
       {
         "id": "data",
         "name": "Training data and evals",
         "short": "Data",
         "description": "Expert data, RL environments and evaluations that teach and test frontier models on professional work. The same doctors, lawyers and bankers whose sign-off grants the permission are now the ones teaching the models.",
-        "color": "#9B4868"
+        "color": "#9B4868",
+        "outside_thesis": null
+      },
+      {
+        "id": "beyond",
+        "name": "Beyond the thesis",
+        "short": "Beyond",
+        "description": "Companies winning without a permission gate in the way: no regulator, safety case or procurement path to clear. Followed for what they would prove if the thesis is wrong.",
+        "color": "#566173",
+        "outside_thesis": true
       }
     ],
     "lenses": [
@@ -68,9 +81,9 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 6,
+    "applied": 8,
     "held": 1,
-    "note": "Five companies and the record of acquisitions were added by hand on 21 December."
+    "note": "Six companies, a sixth orbit and the record of acquisitions were added by hand on 21 December."
   },
   "changes": [
     {
@@ -107,7 +120,7 @@
     },
     {
       "company": "Devotion AI Labs",
-      "sector": "data",
+      "sector": "beyond",
       "kind": "added",
       "headline": "Devotion AI Labs joins the map: a London lab building models that learn how a large organisation works, out of stealth on 2 December",
       "date": "2026-12",
@@ -115,11 +128,27 @@
     },
     {
       "company": "Cypress Labs",
-      "sector": "regulated",
+      "sector": "beyond",
       "kind": "added",
       "headline": "Cypress Labs joins the map: AI agents for small business owners, starting with independent coffee shops",
       "date": "2026-12",
       "source": "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965"
+    },
+    {
+      "company": "Higgsfield",
+      "sector": "beyond",
+      "kind": "added",
+      "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
+      "date": "2026-12",
+      "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html"
+    },
+    {
+      "company": "Beyond the thesis",
+      "sector": "beyond",
+      "kind": "update",
+      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
+      "date": "2026-12",
+      "source": null
     }
   ],
   "editions": [
@@ -128,7 +157,7 @@
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 6,
+      "applied": 8,
       "held": 1,
       "headlines": [
         "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
@@ -281,7 +310,7 @@
     },
     {
       "company": "Devotion AI Labs",
-      "sector": "data",
+      "sector": "beyond",
       "kind": "added",
       "headline": "Devotion AI Labs joins the map: a London lab building models that learn how a large organisation works, out of stealth on 2 December",
       "date": "2026-12",
@@ -290,11 +319,29 @@
     },
     {
       "company": "Cypress Labs",
-      "sector": "regulated",
+      "sector": "beyond",
       "kind": "added",
       "headline": "Cypress Labs joins the map: AI agents for small business owners, starting with independent coffee shops",
       "date": "2026-12",
       "source": "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Higgsfield",
+      "sector": "beyond",
+      "kind": "added",
+      "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
+      "date": "2026-12",
+      "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Beyond the thesis",
+      "sector": "beyond",
+      "kind": "update",
+      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
+      "date": "2026-12",
+      "source": null,
       "edition": "2026-12-21"
     },
     {
@@ -419,7 +466,7 @@
     {
       "month": "2026-12",
       "through": "2026-12-21",
-      "pages": 13,
+      "pages": 14,
       "built": "2026-12-21"
     },
     {
@@ -2359,7 +2406,7 @@
         "Devotion Labs"
       ],
       "website": "https://devotionlabs.ai",
-      "sector": "data",
+      "sector": "beyond",
       "description": "Research lab building conditioning models that learn how a large organisation works and sit alongside frontier models",
       "geo": "London, UK",
       "founded": 2026,
@@ -2389,7 +2436,7 @@
         "Cypress"
       ],
       "website": null,
-      "sector": "regulated",
+      "sector": "beyond",
       "description": "AI agents for small business owners, starting with independent coffee shops",
       "geo": "London, UK",
       "founded": null,
@@ -2410,6 +2457,52 @@
       "sources": [
         "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965",
         "https://freehire.me/jobs/founding-software-engineer-cypress-labs-fvnrpdtr"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Higgsfield",
+      "aliases": [
+        "Higgsfield AI"
+      ],
+      "website": "https://higgsfield.ai",
+      "sector": "beyond",
+      "description": "AI video and image generation platform for creators and marketing teams",
+      "geo": "San Francisco, US",
+      "founded": 2023,
+      "stage": "Series B",
+      "raised": "$538M",
+      "raisedUsdM": 538.0,
+      "raisedBasis": "total",
+      "investors": [
+        "DST Global",
+        "Goldman Sachs Alternatives",
+        "Intel Capital",
+        "Tribe Capital",
+        "Liberty Global Tech Ventures",
+        "Accel",
+        "Menlo Ventures",
+        "GFT Ventures"
+      ],
+      "lastRound": {
+        "round": "Series B",
+        "amount": "$400M",
+        "date": "2026-08",
+        "leads": "DST Global",
+        "valuation": "$5.4B",
+        "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html"
+      },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "note": "Raised a $400M Series B at $5.4B led by DST Global (Aug 2026), about four times its January valuation of $1.3B; $538M raised in total.",
+      "dateAdded": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "sources": [
+        "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html",
+        "https://sacra.com/c/higgsfield/"
       ]
     }
   ],

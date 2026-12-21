@@ -109,7 +109,7 @@ def _save_candidates(brief, candidates, config) -> None:
 
 def _sector_for(co, evaluation, config: dict) -> str | None:
     """The thesis sector a scouted company belongs to, or None when it isn't clear."""
-    sectors = config["thesis"].get("sectors", [])
+    sectors = [s for s in config["thesis"].get("sectors", []) if not s.get("outside_thesis")]
     vertical = (co.vertical or "").strip().lower()
     for s in sectors:
         if vertical in (s["id"].lower(), (s.get("name") or "").lower(), (s.get("short") or "").lower()):

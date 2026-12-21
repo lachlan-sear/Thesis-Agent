@@ -1922,7 +1922,7 @@
       "Devotion Labs"
     ],
     "website": "https://devotionlabs.ai",
-    "sector": "data",
+    "sector": "beyond",
     "description": "Research lab building conditioning models that learn how a large organisation works and sit alongside frontier models",
     "geo": "London, UK",
     "founded": 2026,
@@ -1952,7 +1952,7 @@
       "Cypress"
     ],
     "website": null,
-    "sector": "regulated",
+    "sector": "beyond",
     "description": "AI agents for small business owners, starting with independent coffee shops",
     "geo": "London, UK",
     "founded": null,
@@ -1973,6 +1973,52 @@
     "sources": [
       "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965",
       "https://freehire.me/jobs/founding-software-engineer-cypress-labs-fvnrpdtr"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Higgsfield",
+    "aliases": [
+      "Higgsfield AI"
+    ],
+    "website": "https://higgsfield.ai",
+    "sector": "beyond",
+    "description": "AI video and image generation platform for creators and marketing teams",
+    "geo": "San Francisco, US",
+    "founded": 2023,
+    "stage": "Series B",
+    "raised": "$538M",
+    "raisedUsdM": 538.0,
+    "raisedBasis": "total",
+    "investors": [
+      "DST Global",
+      "Goldman Sachs Alternatives",
+      "Intel Capital",
+      "Tribe Capital",
+      "Liberty Global Tech Ventures",
+      "Accel",
+      "Menlo Ventures",
+      "GFT Ventures"
+    ],
+    "lastRound": {
+      "round": "Series B",
+      "amount": "$400M",
+      "date": "2026-08",
+      "leads": "DST Global",
+      "valuation": "$5.4B",
+      "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html"
+    },
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "note": "Raised a $400M Series B at $5.4B led by DST Global (Aug 2026), about four times its January valuation of $1.3B; $538M raised in total.",
+    "dateAdded": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "verifiedBy": "manual",
+    "confidence": "high",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html",
+      "https://sacra.com/c/higgsfield/"
     ]
   }
 ]

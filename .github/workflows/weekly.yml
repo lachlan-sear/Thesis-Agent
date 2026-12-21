@@ -12,6 +12,10 @@ on:
         description: "Only refresh the tracker (skip scout, radar, ops, events)"
         type: boolean
         default: false
+      skip_refresh:
+        description: "Only scout and scan the market (skip the refresh, so today's edition record is kept)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -58,6 +62,7 @@ jobs:
       # before the refresh, so it shows the map as the month closed. It makes no
       # model calls and never blocks the weekly run.
       - name: Build last month's edition, if it's due
+        if: ${{ inputs.skip_refresh != true }}
         continue-on-error: true
         run: |
           month=$(python -m reports.monthly --due)
@@ -67,6 +72,7 @@ jobs:
           python -m reports.monthly "$month"
 
       - name: Refresh the tracker and publish the edition
+        if: ${{ inputs.skip_refresh != true }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -80,6 +86,7 @@ jobs:
         run: python main.py check
 
       - name: Re-check every recorded figure against its source
+        if: ${{ inputs.skip_refresh != true }}
         continue-on-error: true   # a contradicted figure shows red here but doesn't lose the edition
         run: python scripts/audit_sources.py && python main.py publish
 

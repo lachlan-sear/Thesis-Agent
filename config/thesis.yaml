@@ -72,6 +72,15 @@ thesis:
         bankers whose sign-off grants the permission are now the ones
         teaching the models.
       keywords: ["AI training data", "expert data", "RL environments", "reinforcement learning environments", "AI data labelling", "model evaluation", "human data"]
+    - id: beyond
+      name: "Beyond the thesis"
+      short: "Beyond"
+      color: "#566173"
+      outside_thesis: true   # shown on the map, but left out of the scout's searches and scoring
+      description: >
+        Companies winning without a permission gate in the way: no regulator,
+        safety case or procurement path to clear. Followed for what they
+        would prove if the thesis is wrong.
 
   # Legacy grouping some agents still read (kept in step with `sectors`).
   target_verticals:
