@@ -412,8 +412,9 @@ def build(key: str, as_of: str | None = None) -> str:
         f"<small>Reported {esc(month_name(r['change']['date'], short=True)) if r['change'].get('date') else ''} · <a href=\"{esc(r['change'].get('source'))}\">{esc(domain(r['change'].get('source')))}</a></small></td>"
         f"<td>{esc(r['reason'][0].upper() + r['reason'][1:])}.</td></tr>"
         for r in held)
-    month_rows = "".join(change_row(c, colour) for c in month_changes[:6])
-    more = len(month_changes) - 6
+    cap = max(2, 6 - len(held))  # the page also carries the held table and the chart
+    month_rows = "".join(change_row(c, colour) for c in month_changes[:cap])
+    more = len(month_changes) - cap
     more_note = f'<p class="fine" style="margin-top:2mm">And {word(more)} more, listed in full on the next page.</p>' if more > 0 else ""
     since = editions[0]["date"]
     pages.append((f"""
@@ -436,14 +437,25 @@ def build(key: str, as_of: str | None = None) -> str:
     """, ""))
 
     # 3. Everything recorded so far
-    rows = "".join(change_row(c, colour, with_edition=True) for c in history)
-    by_kind = {k: sum(1 for c in history if c["kind"] == k) for k in ("round", "exit")}
-    pages.append((f"""
-      <p class="eyebrow">The record</p>
-      <h2>{f"Every change recorded in {esc(name)}" if since[:7] == key else f"Every change since {esc(month_name(since[:7]))}"}</h2>
-      <p class="sub">{count(len(history), 'change', 'changes').capitalize()} in {count(len(editions), 'weekly check', 'weekly checks') if len(editions) < 11 else str(len(editions)) + ' weekly checks'}: {count(by_kind['round'], 'funding round', 'funding rounds')}, {count(by_kind['exit'], 'exit', 'exits')} and {count(len(history) - by_kind['round'] - by_kind['exit'], 'note or correction', 'notes and corrections')}. Newest first.</p>
-      <table style="margin-top:4mm"><tr><th>Checked</th><th>Kind</th><th>Change</th><th>Source</th></tr>{rows}</table>
-    """, ""))
+    by_kind = {k: sum(1 for c in history if c["kind"] == k) for k in ("round", "exit", "added")}
+    other = len(history) - sum(by_kind.values())
+    mix = ", ".join(x for x in (
+        count(by_kind["round"], "funding round", "funding rounds") if by_kind["round"] else "",
+        count(by_kind["exit"], "exit", "exits") if by_kind["exit"] else "",
+        count(by_kind["added"], "company joining", "companies joining") if by_kind["added"] else "",
+        count(other, "note or correction", "notes and corrections") if other else "") if x)
+    title = f"Every change recorded in {esc(name)}" if since[:7] == key else f"Every change since {esc(month_name(since[:7]))}"
+    per = 16
+    for start in range(0, max(1, len(history)), per):
+        rows = "".join(change_row(c, colour, with_edition=True) for c in history[start:start + per])
+        intro = (f'<p class="sub">{len(history)} changes in {len(editions)} weekly checks: {mix}. Newest first.</p>'
+                 if start == 0 else "")
+        pages.append((f"""
+          <p class="eyebrow">The record{", continued" if start else ""}</p>
+          <h2>{title}</h2>
+          {intro}
+          <table style="margin-top:4mm"><tr><th>Checked</th><th>Kind</th><th>Change</th><th>Source</th></tr>{rows}</table>
+        """, ""))
 
     # 4. Capital and geography
     ranked = sorted(live, key=lambda c: -(c.get("raisedUsdM") or 0))
@@ -526,12 +538,14 @@ def build(key: str, as_of: str | None = None) -> str:
         if sec_changes:
             if since[:7] != key:
                 read.append(f"{count(len(sec_changes), 'change', 'changes').capitalize()} since {month_name(since[:7])}.")
-        rows = "".join(
-            f"<tr><td><b>{esc(c['name'])}</b><small>{esc(c['description'])}</small></td>"
-            f"<td><span class='one'>{esc(c.get('stage') or '')}</span><small class='one'>{esc(c.get('geo') or '')}</small></td>"
-            f"<td><div class='one'>{esc(round_label(c))}</div><small class='one'>{esc(lead_label(c))}</small></td>"
-            f"<td>{esc(raised_label(c))}{track(c, s['color'])}</td></tr>"
-            for c in cos)
+        def row(c):
+            return (f"<tr><td><b>{esc(c['name'])}</b><small>{esc(c['description'])}</small></td>"
+                    f"<td><span class='one'>{esc(c.get('stage') or '')}</span><small class='one'>{esc(c.get('geo') or '')}</small></td>"
+                    f"<td><div class='one'>{esc(round_label(c))}</div><small class='one'>{esc(lead_label(c))}</small></td>"
+                    f"<td>{esc(raised_label(c))}{track(c, s['color'])}</td></tr>")
+        head = ('<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>'
+                '<tr><th>Company</th><th>Stage · based in</th><th>Latest round</th><th>Raised · log scale to $1B+</th></tr>')
+        first, per_page = 11, 17  # rows that fit under the orbit's header, and on a continuation page
         pages.append((f"""
           <p class="eyebrow">Orbit</p>
           <div class="orbit-head"><span class="dot" style="background:{s['color']}"></span><h2>{esc(s['name'])}</h2></div>
@@ -543,8 +557,16 @@ def build(key: str, as_of: str | None = None) -> str:
             <div><b>{eu} of {len(active)}</b><span>built in the UK or Europe</span></div>
           </div>
           <p class="sub">{esc(' '.join(read))}</p>
-          <table style="margin-top:2mm"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup><tr><th>Company</th><th>Stage · based in</th><th>Latest round</th><th>Raised · log scale to $1B+</th></tr>{rows}</table>
+          <table style="margin-top:2mm">{head}{"".join(row(c) for c in cos[:first])}</table>
         """, "orbit"))
+        rest = cos[first:]
+        while rest:
+            pages.append((f"""
+              <p class="eyebrow">Orbit, continued</p>
+              <div class="orbit-head"><span class="dot" style="background:{s['color']}"></span><h2>{esc(s['name'])}</h2></div>
+              <table style="margin-top:4mm">{head}{"".join(row(c) for c in rest[:per_page])}</table>
+            """, "orbit"))
+            rest = rest[per_page:]
 
     # Last. Method
     aud = data["audit"]

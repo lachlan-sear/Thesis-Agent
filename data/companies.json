@@ -1824,5 +1824,155 @@
         "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
       }
     ]
+  },
+  {
+    "id": 45,
+    "name": "Rogo",
+    "aliases": [],
+    "website": "https://rogo.ai",
+    "sector": "regulated",
+    "description": "AI agents for investment banks and asset managers: screening, analysis and deal materials",
+    "geo": "New York, US",
+    "founded": null,
+    "stage": "Series E",
+    "raised": "$700M+",
+    "raisedUsdM": 700.0,
+    "raisedBasis": "total",
+    "investors": [
+      "Bessemer Venture Partners",
+      "General Catalyst",
+      "Kleiner Perkins",
+      "Sequoia Capital",
+      "Thrive Capital",
+      "Khosla Ventures",
+      "J.P. Morgan Growth Equity Partners"
+    ],
+    "lastRound": {
+      "round": "Series E",
+      "amount": "$400M",
+      "date": "2026-12",
+      "leads": "Bessemer Venture Partners, General Catalyst",
+      "valuation": "$3.75B",
+      "source": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e"
+    },
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "note": "Raised a $400M Series E at $3.75B, co-led by Bessemer and General Catalyst (Dec 2026), eight months after a $160M round at about $2B; more than $700M disclosed in total.",
+    "dateAdded": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "verifiedBy": "manual",
+    "confidence": "high",
+    "sources": [
+      "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e",
+      "https://newslantern.com/news/27664/2026-12-11/rogo-ai-raises-400-million-series-e-at-3-75-billion-valuation-to"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Model ML",
+    "aliases": [
+      "ModelML"
+    ],
+    "website": "https://modelml.com",
+    "sector": "regulated",
+    "description": "Personal AI agents for bankers, consultants and asset managers",
+    "geo": "London, UK",
+    "founded": null,
+    "stage": "Series B",
+    "raised": "$350M",
+    "raisedUsdM": 350.0,
+    "raisedBasis": "total",
+    "investors": [
+      "General Atlantic",
+      "QED Investors",
+      "Evolution Equity Partners",
+      "Airtree",
+      "Forestay Capital",
+      "Y Combinator",
+      "FT Partners",
+      "Latitude"
+    ],
+    "lastRound": {
+      "round": "Series B",
+      "amount": "$250M",
+      "date": "2026-11",
+      "leads": "General Atlantic, QED Investors",
+      "valuation": "$1.5B",
+      "source": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/"
+    },
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "note": "Raised a $250M Series B at $1.5B, co-led by General Atlantic and QED Investors (Nov 2026), 18 months after leaving stealth; $350M raised in total.",
+    "dateAdded": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "verifiedBy": "manual",
+    "confidence": "high",
+    "sources": [
+      "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/",
+      "https://tech.eu/2026/11/17/model-ml-hits-15b-valuation-with-250m-raise-just-18-months-after-emerging-from-stealth/"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Devotion AI Labs",
+    "aliases": [
+      "Devotion AI",
+      "Devotion Labs"
+    ],
+    "website": "https://devotionlabs.ai",
+    "sector": "data",
+    "description": "Research lab building conditioning models that learn how a large organisation works and sit alongside frontier models",
+    "geo": "London, UK",
+    "founded": 2026,
+    "stage": "Undisclosed",
+    "raised": null,
+    "raisedUsdM": null,
+    "raisedBasis": null,
+    "investors": [],
+    "lastRound": null,
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "note": "Left stealth and named its founding team on 2 December 2026; co-founded by Mark Girolami, formerly chief scientist of the Alan Turing Institute, and Frank Faricy. No funding figure is disclosed.",
+    "dateAdded": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "verifiedBy": "manual",
+    "confidence": "medium",
+    "sources": [
+      "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/",
+      "https://theindependentai.com/news/2026-12-02/devotion-ai-labs-names-full-team"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Cypress Labs",
+    "aliases": [
+      "Cypress"
+    ],
+    "website": null,
+    "sector": "regulated",
+    "description": "AI agents for small business owners, starting with independent coffee shops",
+    "geo": "London, UK",
+    "founded": null,
+    "stage": "Undisclosed",
+    "raised": null,
+    "raisedUsdM": null,
+    "raisedBasis": null,
+    "investors": [],
+    "lastRound": null,
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "note": "London company building a living model of how a small business runs, founded by Spencer Wilson and Josh Hone. Venture-backed; no round or figure is disclosed.",
+    "dateAdded": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "verifiedBy": "manual",
+    "confidence": "medium",
+    "sources": [
+      "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965",
+      "https://freehire.me/jobs/founding-software-engineer-cypress-labs-fvnrpdtr"
+    ]
   }
 ]

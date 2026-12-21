@@ -3,13 +3,13 @@
   "date": "2026-12-21",
   "kind": "weekly",
   "checked": 41,
-  "applied": 2,
+  "applied": 6,
   "held": 1,
   "changes": [
     {
       "company": "Legora",
       "sector": "regulated",
-      "kind": "update",
+      "kind": "added",
       "headline": "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
       "date": "2026-12",
       "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/"
@@ -21,7 +21,39 @@
       "headline": "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026",
       "date": "2026-12",
       "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
+    },
+    {
+      "company": "Rogo",
+      "sector": "regulated",
+      "kind": "added",
+      "headline": "Rogo joins the map: AI agents for investment banks, after a $400M Series E at $3.75B on 10 December",
+      "date": "2026-12",
+      "source": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e"
+    },
+    {
+      "company": "Model ML",
+      "sector": "regulated",
+      "kind": "added",
+      "headline": "Model ML joins the map: personal AI agents for bankers and consultants, after a $250M Series B at $1.5B in November",
+      "date": "2026-12",
+      "source": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/"
+    },
+    {
+      "company": "Devotion AI Labs",
+      "sector": "data",
+      "kind": "added",
+      "headline": "Devotion AI Labs joins the map: a London lab building models that learn how a large organisation works, out of stealth on 2 December",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/"
+    },
+    {
+      "company": "Cypress Labs",
+      "sector": "regulated",
+      "kind": "added",
+      "headline": "Cypress Labs joins the map: AI agents for small business owners, starting with independent coffee shops",
+      "date": "2026-12",
+      "source": "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965"
     }
   ],
-  "note": "Legora and the record of acquisitions were added by hand on 21 December."
+  "note": "Five companies and the record of acquisitions were added by hand on 21 December."
 }
