@@ -342,3 +342,16 @@ def test_an_answer_cut_off_by_thinking_is_retried_with_more_room(monkeypatch):
     monkeypatch.setattr(cc.ClaudeClient, "_usage", staticmethod(lambda *a, **k: None), raising=False)
     assert client.complete_json("evaluate", "sys", "hi", max_tokens=1500) == {"keep": []}
     assert limits[0] >= 4096 and limits[1] > limits[0]
+
+
+def test_a_prompt_with_json_braces_survives_the_query_substitution():
+    """The enricher's prompt carries a JSON schema; str.format choked on its braces."""
+    from shared import claude_client as cc
+    seen = {}
+
+    class C(cc._Shared):
+        def search(self, prompt, task_type="enrich", system=""):
+            seen["prompt"] = prompt
+            return "ok", []
+    out = C().search_and_summarise("Acme", prompt_template='Research {query}. Return {"name": "string"}')
+    assert out == "ok" and seen["prompt"] == 'Research Acme. Return {"name": "string"}'

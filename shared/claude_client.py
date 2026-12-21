@@ -254,7 +254,7 @@ class ClaudeClient:
                              system: str = "You are a research analyst. Return concise, factual findings.",
                              prompt_template: Optional[str] = None) -> str:
         """Backwards-compatible wrapper used by Radar, Events and the enricher."""
-        text, _ = self.search(prompt_template.format(query=query) if prompt_template else query,
+        text, _ = self.search(prompt_template.replace("{query}", query) if prompt_template else query,
                               task_type=task_type, system=system)
         return text
 
@@ -273,7 +273,7 @@ class _Shared:
     def search_and_summarise(self, query: str, task_type: str = "enrich",
                              system: str = "You are a research analyst. Return concise, factual findings.",
                              prompt_template: Optional[str] = None) -> str:
-        text, _ = self.search(prompt_template.format(query=query) if prompt_template else query,
+        text, _ = self.search(prompt_template.replace("{query}", query) if prompt_template else query,
                               task_type=task_type, system=system)
         return text
 
