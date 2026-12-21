@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "usd": 0.88,
+  "usd": 0.92,
   "budget": 5.0,
   "by_task": [
     {
@@ -8,34 +8,34 @@
       "model": "claude-haiku-5-5",
       "calls": 14,
       "input": 1309,
-      "output": 43732,
-      "cache_write": 233925,
-      "cache_read": 94769,
+      "output": 39611,
+      "cache_write": 228710,
+      "cache_read": 91349,
       "searches": 29,
-      "usd": 0.342
+      "usd": 0.339
     },
     {
       "task": "evaluate",
       "model": "claude-haiku-5-5",
-      "calls": 32,
-      "input": 14945,
-      "output": 61211,
-      "cache_write": 359117,
-      "cache_read": 176805,
-      "searches": 42,
-      "usd": 0.499
+      "calls": 47,
+      "input": 24451,
+      "output": 94505,
+      "cache_write": 378507,
+      "cache_read": 204040,
+      "searches": 44,
+      "usd": 0.539
     },
     {
       "task": "synthesise",
       "model": "claude-sonnet-5-5",
       "calls": 1,
-      "input": 12205,
-      "output": 1733,
+      "input": 13843,
+      "output": 1802,
       "cache_write": 0,
       "cache_read": 0,
       "searches": 0,
-      "usd": 0.042
+      "usd": 0.046
     }
   ],
-  "run": "50841975509"
+  "run": "50844874217"
 }
