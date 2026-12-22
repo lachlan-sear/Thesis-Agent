@@ -515,3 +515,11 @@ def test_published_data_carries_calls_and_the_bar(monkeypatch, tmp_path):
     for c in out["calls"]:
         assert c["status"] in ("open", "early support", "played out", "wrong") and c["caveat"]
         assert c["outcome"] is None or c["outcome"]["source"]
+
+
+def test_research_prose_never_becomes_a_place():
+    from agents.scout.scout import _short_place
+    assert _short_place("HQ London, UK. Key markets: UK defence and government; expansion into Europe") == "London, UK"
+    assert _short_place("Berlin, DE") == "Berlin, DE"
+    assert _short_place("Operates across many allied nations, with offices planned in several of them over five years") is None
+    assert _short_place(None) is None

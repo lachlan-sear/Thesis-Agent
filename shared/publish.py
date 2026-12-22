@@ -70,7 +70,8 @@ def build(config: dict | None = None) -> dict:
                             {"headlines": [c["headline"] for c in e.get("changes", [])][:4]})
     latest = edition or (_read(sorted(EDITIONS.glob("*.json"))[-1], None) if list(EDITIONS.glob("*.json")) else None)
 
-    candidates = [c for c in _read(CANDIDATES, []) if c["name"].lower() not in hidden]
+    on_map = {c["name"].lower() for c in companies}
+    candidates = [c for c in _read(CANDIDATES, []) if c["name"].lower() not in hidden and c["name"].lower() not in on_map]
     if candidates:
         newest = candidates[0]["date"]
         candidates = [c for c in candidates if c["date"] == newest]

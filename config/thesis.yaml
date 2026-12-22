@@ -300,8 +300,10 @@ sources:
       signal: "European early-stage founder signal"
 
   # US private share sales. A Form D is filed within 15 days of the first sale, often before any press.
+  # Off on GitHub's runners: the SEC refuses their addresses (HTTP 403, 22 Dec 2026) whatever
+  # the client says it is. It works from a laptop or a self-hosted runner; switch it on there.
   sec_form_d:
-    enabled: true
+    enabled: false
     days_back: 14
     min_sold_usd: 2000000
     terms: ["AI", "robotics", "autonomy", "autonomous", "defense", "aerospace", "legal", "clinical", "health", "audio", "music", "video", "studios", "security"]
@@ -315,24 +317,13 @@ sources:
     enabled: true
     # Read each week and compared with the week before: a company that appears is a lead.
     portfolio_pages:
-      # Pages that list their companies in plain HTML. A page that builds its list in the browser
-      # gives no links and is logged, so it can be dropped.
+      # Pages that list their companies in plain HTML (checked 22 Dec 2026). Most funds build the
+      # list in the browser, which plain HTTP cannot read; add a page here and the run log says
+      # whether it gave any links.
+      - { name: "Seedcamp", url: "https://seedcamp.com/companies/" }
       - { name: "Project A", url: "https://www.project-a.com/portfolio" }
       - { name: "Air Street Capital", url: "https://www.airstreet.com/portfolio" }
-      - { name: "Balderton Capital", url: "https://www.balderton.com/portfolio" }
-      - { name: "Cherry Ventures", url: "https://www.cherry.vc/companies" }
-      - { name: "Seedcamp", url: "https://seedcamp.com/companies/" }
-      - { name: "Creandum", url: "https://www.creandum.com/companies/" }
-      - { name: "Atomico", url: "https://www.atomico.com/portfolio" }
-      - { name: "Northzone", url: "https://northzone.com/portfolio/" }
-      - { name: "LocalGlobe", url: "https://localglobe.vc/portfolio/" }
-      - { name: "MMC Ventures", url: "https://mmc.vc/portfolio/" }
-      - { name: "Notion Capital", url: "https://www.notion.vc/portfolio" }
       - { name: "Octopus Ventures", url: "https://octopusventures.com/portfolio/" }
-      - { name: "Amadeus Capital", url: "https://www.amadeuscapital.com/portfolio/" }
-      - { name: "firstminute capital", url: "https://www.firstminute.capital/portfolio" }
-      - { name: "Hoxton Ventures", url: "https://www.hoxtonventures.com/portfolio/" }
-      - { name: "EQT Ventures", url: "https://eqtventures.com/portfolio/" }
     queries:
       - "{investor} new investment 2026"
       - "{investor} defence robotics healthcare legal AI investment 2026"

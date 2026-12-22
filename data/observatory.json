@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T23:17:21+00:00",
+  "generatedAt": "2026-12-22T23:18:34+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -89,9 +89,9 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 20,
+    "applied": 22,
     "held": 1,
-    "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
+    "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December. Arondite and Scarlet were found and scored by the scout on 22 December; their figures were then checked by hand."
   },
   "changes": [
     {
@@ -253,6 +253,22 @@
       "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
       "date": "2026-12",
       "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
+    },
+    {
+      "company": "Arondite",
+      "sector": "defence",
+      "kind": "added",
+      "headline": "Arondite joins the map, found and scored by the scout: UK defence AI, after a $30M Series A led by HV Capital in December",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
+    },
+    {
+      "company": "Scarlet",
+      "sector": "assurance",
+      "kind": "added",
+      "headline": "Scarlet joins the map, found and scored by the scout: the certification body for AI medical devices, after a $50M Series B in October",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/"
     }
   ],
   "editions": [
@@ -261,7 +277,7 @@
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 20,
+      "applied": 22,
       "held": 1,
       "headlines": [
         "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
@@ -554,6 +570,24 @@
       "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
       "date": "2026-12",
       "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Arondite",
+      "sector": "defence",
+      "kind": "added",
+      "headline": "Arondite joins the map, found and scored by the scout: UK defence AI, after a $30M Series A led by HV Capital in December",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Scarlet",
+      "sector": "assurance",
+      "kind": "added",
+      "headline": "Scarlet joins the map, found and scored by the scout: the certification body for AI medical devices, after a $50M Series B in October",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
       "edition": "2026-12-21"
     },
     {
@@ -3090,42 +3124,89 @@
       "aliases": [],
       "website": "https://www.arondite.com",
       "sector": "defence",
-      "description": "Arondite builds software that lets UK military units switch between AI models from different suppliers on hardware they already own, including offline at the frontline, so defence users are not locked into one model vendor",
-      "geo": "HQ London, UK. Key markets: UK defence and government; expansion into Europe and allied nations, including Norway. Press reports a planned Oslo office with about GBP 35M of investment over five years (single source, unverified).",
-      "founded": null,
-      "stage": null,
-      "raised": null,
-      "raisedUsdM": null,
-      "raisedBasis": null,
-      "investors": [],
-      "lastRound": null,
+      "description": "Cobalt, an AI platform that connects drones, robots and sensors from different makers for UK defence",
+      "geo": "London, UK",
+      "founded": 2023,
+      "stage": "Series A",
+      "raised": "$42M+",
+      "raisedUsdM": 42.0,
+      "raisedBasis": "estimate",
+      "investors": [
+        "HV Capital",
+        "Index Ventures",
+        "Schroders Capital",
+        "Paladin Capital Group",
+        "Concept Ventures",
+        "Creator Fund"
+      ],
+      "lastRound": {
+        "round": "Series A",
+        "amount": "$30M",
+        "date": "2026-12",
+        "leads": "HV Capital",
+        "valuation": "",
+        "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
+      },
       "exit": null,
       "status": "tracking",
       "writeUp": null,
-      "note": "Found by the scout on 2026-12-22 and scored 6.2 of 10. Figures await the first source check.",
+      "note": "Found by the scout on 22 December 2026 and scored 6.2 of 10, the first company to join the map on the agent's own score. Raised a $30M Series A led by HV Capital (Dec 2026) after a $12M seed and pre-seed in 2025; holds contracts with the Royal Navy and the British Army, and the first defence award under the UK's Sovereign AI programme.",
       "dateAdded": "2026-12-22",
-      "lastVerified": null,
-      "verifiedBy": "pending",
-      "confidence": "low",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
-        "https://www.arondite.com"
+        "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+        "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Scarlet",
+      "aliases": [
+        "Scarlet NB",
+        "Scarlet Comply"
+      ],
+      "website": "https://www.scarlet.cc",
+      "sector": "assurance",
+      "description": "Government-designated certification body for software and AI medical devices: an EU Notified Body and UK Approved Body",
+      "geo": "London, UK",
+      "founded": 2021,
+      "stage": "Series B",
+      "raised": "$74.8M",
+      "raisedUsdM": 74.8,
+      "raisedBasis": "total",
+      "investors": [
+        "Headline",
+        "Notion Capital",
+        "Atomico",
+        "Creandum",
+        "Kindred Capital",
+        "Entrepreneurs First"
+      ],
+      "lastRound": {
+        "round": "Series B",
+        "amount": "$50M",
+        "date": "2026-10",
+        "leads": "Headline",
+        "valuation": "",
+        "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/"
+      },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "note": "Found by the scout on 22 December 2026 and scored 7.0 of 10, above all but two of the companies it was calibrated on. Raised a $50M Series B led by Headline (Oct 2026). It is the permission itself: of about 52 Notified Bodies under the EU Medical Device Regulation, the only one specialised in software and AI.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "sources": [
+        "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
+        "https://www.cbinsights.com/company/scarlet-2"
       ]
     }
   ],
   "candidates": [
-    {
-      "date": "2026-12-22",
-      "name": "Arondite",
-      "tier": "track",
-      "score": 6.2,
-      "sector": "Defence and dual-use",
-      "oneLiner": "Arondite builds software that lets UK military units switch between AI models from different suppliers on hardware they already own, including offline at the frontline, so defence users are not locked into one model vendor.",
-      "bull": "Holding a sovereign-scheme contract and an operational Royal Navy deployment gives it an approved-supplier position that a foreign or pre-accreditation competitor would take years to match. If the model-agnostic edge layer becomes standard for MOD AI, it could expand across services and into allied procurement.",
-      "bear": "The core software is a middleware layer that model providers, primes or cloud incumbents could absorb or replicate, and the sovereign scheme gives a restricted-market advantage rather than a durable certification. Revenue may be concentrated in one or two government customers, and the source gives no evidence of proprietary operating data.",
-      "website": "https://www.arondite.com",
-      "foundVia": "web_search",
-      "sourceUrl": null
-    },
     {
       "date": "2026-12-22",
       "name": "Cambridge Aerospace",

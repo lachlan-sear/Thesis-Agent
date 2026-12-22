@@ -138,6 +138,12 @@ def _sector_for(co, evaluation, config: dict) -> str | None:
     return best if best_n >= 2 else None
 
 
+def _short_place(text) -> str | None:
+    """'HQ London, UK. Key markets: ...' -> 'London, UK'. Research prose is not a place; None when unsure."""
+    first = re.sub(r"^(HQ|Headquarters|Headquartered in|Based in)[:\s]+", "", str(text or "").split(".")[0].strip(), flags=re.I)
+    return first if 0 < len(first) <= 40 and first.count(",") <= 2 else None
+
+
 def join_map(enriched: list, raw: list, config: dict, today: str) -> list[dict]:
     """
     Add the scout's strongest finds to the tracker as pending companies.
@@ -171,7 +177,7 @@ def join_map(enriched: list, raw: list, config: dict, today: str) -> list[dict]:
         companies.append({
             "id": tracker.next_id(companies), "name": co.name, "aliases": [], "website": co.url,
             "sector": sector, "description": (ev.one_liner or co.description or "").strip().rstrip("."),
-            "geo": co.geography, "founded": None, "stage": None, "raised": None, "raisedUsdM": None,
+            "geo": _short_place(co.geography), "founded": None, "stage": None, "raised": None, "raisedUsdM": None,
             "raisedBasis": None, "investors": [], "lastRound": None, "exit": None, "status": "tracking",
             "writeUp": None,
             "note": f"Found by the scout on {today} and scored {ev.composite_score:.1f} of 10. Figures await the first source check.",
@@ -319,7 +325,7 @@ def run_scout(
         print(f"\n  [Filings] Checking tracked companies...")
         try:
             from agents.scout.filings import check_tracked
-            check_tracked()
+            check_tracked(sec=bool(form_d_cfg.get("enabled")))
         except Exception as e:
             print(f"  → Failed ({e})")
 

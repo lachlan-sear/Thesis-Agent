@@ -27,12 +27,13 @@ def hold(signals: list[dict], path=REVIEW_PATH) -> int:
     return len(fresh)
 
 
-def check_tracked(companies: list[dict] | None = None) -> int:
+def check_tracked(companies: list[dict] | None = None, sec: bool = True) -> int:
     from agents.scout.sources.sec_form_d import tracked_filings
     from agents.scout.sources.companies_house import tracked_allotments
     companies = companies if companies is not None else tracker.load()
     signals = []
-    for name, func in (("SEC Form D", tracked_filings), ("Companies House", tracked_allotments)):
+    checks = ([("SEC Form D", tracked_filings)] if sec else []) + [("Companies House", tracked_allotments)]
+    for name, func in checks:
         try:
             found = func(companies)
             print(f"  [{name}] {len(found)} filing(s) by tracked companies")

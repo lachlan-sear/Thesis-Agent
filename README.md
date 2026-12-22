@@ -170,3 +170,21 @@ is in `data/reports/`. Needs `pip install playwright` and
   scout likes waits in `data/candidates.json` for a person.
 - **Leaving.** A sourced shutdown or exit changes a company's status on its own. "No longer
   fits the thesis" is never automatic: the ops review proposes it and a person decides.
+
+
+## How the scout decides (22 Dec 2026)
+
+- **Each orbit names its own permission.** `permission:` under a sector in `config/thesis.yaml` says what the gate is there (a licence from rights holders in media, a certification in health, an approved-supplier place in defence). The evaluator places a company in an orbit first, then scores `permission_moat` against that orbit's line.
+- **Every orbit is searched and shortlisted.** Search queries are read one orbit at a time, so a short run still covers all of them, and `scout.min_per_sector` reserves places on the evaluation shortlist.
+- **The bar is calibrated, not guessed.** `python main.py calibrate` (or the "Calibrate the scout" workflow) scores companies already on the map with the same thin inputs a new lead gets. On 22 Dec 2026, 18 of them ran from 2.9 to 7.5, median 5.5, upper quartile 6.2; `scout.add_threshold` is that upper quartile. Re-run it after changing the rubric.
+- **Stage-neutral.** A late-stage leader of a sector is a valid find; nothing is marked down for its stage.
+
+## Sources added
+
+- **Investor portfolio pages** (`sources.investor_tracking.portfolio_pages`): read weekly and compared with the week before; a company that appears is a lead. Only pages that list companies in plain HTML work; the run log says how many links each gave.
+- **Filings by companies already on the map** (`agents/scout/filings.py`): Companies House share allotments (needs `COMPANIES_HOUSE_API_KEY`, free) and SEC Form D. A filing shows that shares were sold but not the round or its investors, so it goes to `data/review.json` for a person.
+- **SEC Form D** (`sources.sec_form_d`): recent private share sales by issuers named for a thesis term. Off by default because the SEC refuses GitHub's hosted runners; it works from a laptop or a self-hosted runner.
+
+## Calls
+
+`data/calls.json` is the ledger shown on the Observatory: what was said, when, what has happened since, and what would make it wrong. Add a call when it is made; afterwards change only its `status` and `outcome`.

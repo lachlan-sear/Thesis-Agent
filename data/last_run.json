@@ -162,8 +162,24 @@
       "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
       "date": "2026-12",
       "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
+    },
+    {
+      "company": "Arondite",
+      "sector": "defence",
+      "kind": "added",
+      "headline": "Arondite joins the map, found and scored by the scout: UK defence AI, after a $30M Series A led by HV Capital in December",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
+    },
+    {
+      "company": "Scarlet",
+      "sector": "assurance",
+      "kind": "added",
+      "headline": "Scarlet joins the map, found and scored by the scout: the certification body for AI medical devices, after a $50M Series B in October",
+      "date": "2026-12",
+      "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/"
     }
   ],
   "held": 1,
-  "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
+  "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December. Arondite and Scarlet were found and scored by the scout on 22 December; their figures were then checked by hand."
 }
