@@ -2020,5 +2020,40 @@
       "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html",
       "https://sacra.com/c/higgsfield/"
     ]
+  },
+  {
+    "id": 50,
+    "name": "Melotech",
+    "aliases": [
+      "MeloTech"
+    ],
+    "website": "https://www.melotech.ai",
+    "sector": "beyond",
+    "description": "Generative AI media company that makes and distributes its own music, video and consumer apps",
+    "geo": "Berlin, DE",
+    "founded": 2023,
+    "stage": "Series A",
+    "raised": "$16M+",
+    "raisedUsdM": 16.0,
+    "raisedBasis": "total",
+    "investors": [
+      "Drive Capital",
+      "Cherry Ventures",
+      "Speedinvest",
+      "Global Founders Capital"
+    ],
+    "lastRound": null,
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "note": "Berlin media company founded by Soheil Mirpour in 2023 that owns the music and video it generates rather than selling tools. The company says it has raised more than $16M; round sizes are not disclosed.",
+    "dateAdded": "2026-12-22",
+    "lastVerified": "2026-12-22",
+    "verifiedBy": "manual",
+    "confidence": "medium",
+    "sources": [
+      "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb",
+      "https://www.choppingblock.ai/companies/melotech"
+    ]
   }
 ]

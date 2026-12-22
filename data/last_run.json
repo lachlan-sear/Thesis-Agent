@@ -66,8 +66,16 @@
       "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
       "date": "2026-12",
       "source": null
+    },
+    {
+      "company": "Melotech",
+      "sector": "beyond",
+      "kind": "added",
+      "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
+      "date": "2026-12",
+      "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb"
     }
   ],
   "held": 1,
-  "note": "Six companies, a sixth orbit and the record of acquisitions were added by hand on 21 December."
+  "note": "Seven companies, a sixth orbit and the record of acquisitions were added by hand on 21 and 22 December."
 }

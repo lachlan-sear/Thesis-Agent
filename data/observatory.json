@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T16:33:14+00:00",
+  "generatedAt": "2026-12-22T10:46:45+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -81,9 +81,9 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 8,
+    "applied": 9,
     "held": 1,
-    "note": "Six companies, a sixth orbit and the record of acquisitions were added by hand on 21 December."
+    "note": "Seven companies, a sixth orbit and the record of acquisitions were added by hand on 21 and 22 December."
   },
   "changes": [
     {
@@ -149,6 +149,14 @@
       "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
       "date": "2026-12",
       "source": null
+    },
+    {
+      "company": "Melotech",
+      "sector": "beyond",
+      "kind": "added",
+      "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
+      "date": "2026-12",
+      "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb"
     }
   ],
   "editions": [
@@ -157,7 +165,7 @@
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 8,
+      "applied": 9,
       "held": 1,
       "headlines": [
         "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
@@ -342,6 +350,15 @@
       "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
       "date": "2026-12",
       "source": null,
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Melotech",
+      "sector": "beyond",
+      "kind": "added",
+      "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
+      "date": "2026-12",
+      "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb",
       "edition": "2026-12-21"
     },
     {
@@ -2503,6 +2520,41 @@
       "sources": [
         "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html",
         "https://sacra.com/c/higgsfield/"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Melotech",
+      "aliases": [
+        "MeloTech"
+      ],
+      "website": "https://www.melotech.ai",
+      "sector": "beyond",
+      "description": "Generative AI media company that makes and distributes its own music, video and consumer apps",
+      "geo": "Berlin, DE",
+      "founded": 2023,
+      "stage": "Series A",
+      "raised": "$16M+",
+      "raisedUsdM": 16.0,
+      "raisedBasis": "total",
+      "investors": [
+        "Drive Capital",
+        "Cherry Ventures",
+        "Speedinvest",
+        "Global Founders Capital"
+      ],
+      "lastRound": null,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "note": "Berlin media company founded by Soheil Mirpour in 2023 that owns the music and video it generates rather than selling tools. The company says it has raised more than $16M; round sizes are not disclosed.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "medium",
+      "sources": [
+        "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb",
+        "https://www.choppingblock.ai/companies/melotech"
       ]
     }
   ],
