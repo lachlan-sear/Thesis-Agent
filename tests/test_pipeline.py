@@ -510,7 +510,7 @@ def test_published_data_carries_calls_and_the_bar(monkeypatch, tmp_path):
     monkeypatch.setattr(publish, "DATA", real)       # the repo's own ledger, whatever an earlier test pointed at
     monkeypatch.setattr(publish, "OUT", tmp_path / "observatory.json")
     out = publish.build()
-    assert out["scout"]["addThreshold"] == 6.2 and out["scout"]["requireTrack"] is True
+    assert out["scout"]["addThreshold"] == 6.2 and out["scout"]["requireTrack"] is False
     assert [c["id"] for c in out["calls"]][:1] == ["wexler-memo"]
     for c in out["calls"]:
         assert c["status"] in ("open", "early support", "played out", "wrong") and c["caveat"]

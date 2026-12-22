@@ -53,7 +53,7 @@ Return ONLY valid JSON matching the schema. No markdown, no preamble."""
 def build_schema(rubric: dict) -> str:
     dims = ",\n".join(f'    "{k}": int or null' for k in rubric)
     return """{
-  "company_name": "string",
+  "company_name": "the company's own trading name only: never a headline, a place or a description",
   "sector": "one of the sector ids in the thesis, or 'none'",
   "scores": {
 """ + dims + """

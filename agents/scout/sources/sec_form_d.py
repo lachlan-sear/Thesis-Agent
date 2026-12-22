@@ -19,6 +19,7 @@ stay under 10 requests a second.
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 import urllib.parse
@@ -28,7 +29,10 @@ from datetime import datetime, timedelta
 
 from shared.models import RawCandidate
 
-UA = "thesis-agent/1.0 (open-source research tool; https://github.com/lachlan-sear/Thesis-Agent)"
+# The SEC's fair-access rule: declare who you are, as "Name contact@address". Set SEC_CONTACT
+# (or sources.sec_form_d.contact in thesis.yaml) to your own; requests without one are refused.
+DEFAULT_CONTACT = "Thesis-Agent lachlan-sear@users.noreply.github.com"
+_state = {"contact": os.environ.get("SEC_CONTACT") or DEFAULT_CONTACT, "refused": 0}
 SEARCH = "https://efts.sec.gov/LATEST/search-index"
 ARCHIVE = "https://www.sec.gov/Archives/edgar/data"
 
@@ -39,12 +43,19 @@ SUFFIX = re.compile(r"[,.]?\s+(inc|incorporated|corp|corporation|co|company|llc|
 
 
 def _get(url: str, timeout: int = 15) -> bytes | None:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+    if _state["refused"] >= 2:
+        return None  # refused twice running: stop asking for the rest of this run
+    req = urllib.request.Request(url, headers={"User-Agent": _state["contact"], "Accept-Encoding": "identity",
+                                               "Accept": "application/json, text/xml, */*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
+            _state["refused"] = 0
             return resp.read()
     except Exception as e:
+        _state["refused"] += 1
         print(f"  [WARN] SEC request failed ({url[:70]}): {e}")
+        if _state["refused"] == 2:
+            print("  [WARN] The SEC is refusing this client; skipping Form D for the rest of the run.")
         return None
     finally:
         time.sleep(0.15)
@@ -136,8 +147,11 @@ def is_operating_company(entity: str, detail: dict | None) -> bool:
 
 
 def scan_form_d(terms: list[str] | None = None, days_back: int = 14, min_sold: float = 2e6,
-                max_candidates: int = 40, max_fetch: int = 60, today: datetime | None = None) -> list[RawCandidate]:
+                max_candidates: int = 40, max_fetch: int = 60, today: datetime | None = None,
+                contact: str | None = None) -> list[RawCandidate]:
     """Recent Form D filings by operating companies whose name carries a thesis term."""
+    if contact:
+        _state["contact"] = contact
     today = today or datetime.utcnow()
     start, end = (today - timedelta(days=days_back)).strftime("%Y-%m-%d"), today.strftime("%Y-%m-%d")
     seen, hits = set(), []

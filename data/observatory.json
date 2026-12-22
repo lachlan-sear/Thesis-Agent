@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T22:45:35+00:00",
+  "generatedAt": "2026-12-22T23:02:17+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -3260,7 +3260,7 @@
   "scout": {
     "autoAdd": true,
     "addThreshold": 6.2,
-    "requireTrack": true,
+    "requireTrack": false,
     "calibration": {
       "date": "2026-12-22",
       "n": 18,

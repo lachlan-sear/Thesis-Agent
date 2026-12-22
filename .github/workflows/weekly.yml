@@ -97,7 +97,12 @@ jobs:
           git add data/ outputs/ || true
           git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
           git commit -m "Weekly edition $(date -u +%Y-%m-%d)"
-          git pull --rebase --autostash origin main
+          # observatory.json is rebuilt from the other files, so a push that landed during the run can
+          # never conflict on it: take the incoming copy, rebuild, and commit the rebuilt file.
+          git pull --rebase --autostash -X theirs origin main || { git rebase --abort; git pull --no-rebase -X ours origin main; }
+          python main.py publish
+          git add data/observatory.json
+          git diff --cached --quiet || git commit -m "Republish after merge"
           git push
 
       # Scout, radar, ops and events: new names and market context. Saved
@@ -125,7 +130,12 @@ jobs:
           git add data/ outputs/ || true
           git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
           git commit -m "Scout and market scan $(date -u +%Y-%m-%d)"
-          git pull --rebase --autostash origin main
+          # observatory.json is rebuilt from the other files, so a push that landed during the run can
+          # never conflict on it: take the incoming copy, rebuild, and commit the rebuilt file.
+          git pull --rebase --autostash -X theirs origin main || { git rebase --abort; git pull --no-rebase -X ours origin main; }
+          python main.py publish
+          git add data/observatory.json
+          git diff --cached --quiet || git commit -m "Republish after merge"
           git push
 
       - name: Ping the Observatory to rebuild (optional)

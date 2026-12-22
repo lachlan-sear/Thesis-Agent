@@ -303,7 +303,7 @@ def run_scout(
     if _SRC["sec_form_d"] and not dry_run and form_d_cfg.get("enabled"):
         _run_source("SEC Form D", _SRC["sec_form_d"], source_counts, all_candidates,
                      terms=form_d_cfg.get("terms"), days_back=form_d_cfg.get("days_back", 14),
-                     min_sold=float(form_d_cfg.get("min_sold_usd", 2_000_000)))
+                     min_sold=float(form_d_cfg.get("min_sold_usd", 2_000_000)), contact=form_d_cfg.get("contact"))
     else:
         print(f"\n  [SEC Form D] Skipped")
 

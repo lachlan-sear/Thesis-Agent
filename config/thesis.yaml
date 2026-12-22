@@ -315,33 +315,24 @@ sources:
     enabled: true
     # Read each week and compared with the week before: a company that appears is a lead.
     portfolio_pages:
-      - { name: "Balderton Capital", url: "https://www.balderton.com/portfolio/" }
-      - { name: "General Catalyst", url: "https://www.generalcatalyst.com/portfolio" }
-      - { name: "Lux Capital", url: "https://www.luxcapital.com/companies" }
-      - { name: "Index Ventures", url: "https://www.indexventures.com/companies/" }
-      - { name: "Lakestar", url: "https://www.lakestar.com/portfolio" }
+      # Pages that list their companies in plain HTML. A page that builds its list in the browser
+      # gives no links and is logged, so it can be dropped.
       - { name: "Project A", url: "https://www.project-a.com/portfolio" }
-      - { name: "Plural", url: "https://pluralplatform.com/portfolio" }
-      - { name: "NATO Innovation Fund", url: "https://www.nif.fund/portfolio/" }
       - { name: "Air Street Capital", url: "https://www.airstreet.com/portfolio" }
-      - { name: "Cherry Ventures", url: "https://www.cherry.vc/portfolio" }
-      - { name: "Speedinvest", url: "https://www.speedinvest.com/portfolio" }
-      - { name: "Andreessen Horowitz", url: "https://a16z.com/portfolio/" }
-    watch_list:
-      - "Balderton Capital"
-      - "Plural"
-      - "Lakestar"
-      - "Project A"
-      - "Blossom Capital"
-      - "NATO Innovation Fund"
-      - "Cambridge Innovation Capital"
-      - "Index Ventures"
-      - "Accel"
-      - "General Catalyst"
-      - "Andreessen Horowitz"
-      - "Founders Fund"
-      - "Lux Capital"
-      - "Lightspeed"
+      - { name: "Balderton Capital", url: "https://www.balderton.com/portfolio" }
+      - { name: "Cherry Ventures", url: "https://www.cherry.vc/companies" }
+      - { name: "Seedcamp", url: "https://seedcamp.com/companies/" }
+      - { name: "Creandum", url: "https://www.creandum.com/companies/" }
+      - { name: "Atomico", url: "https://www.atomico.com/portfolio" }
+      - { name: "Northzone", url: "https://northzone.com/portfolio/" }
+      - { name: "LocalGlobe", url: "https://localglobe.vc/portfolio/" }
+      - { name: "MMC Ventures", url: "https://mmc.vc/portfolio/" }
+      - { name: "Notion Capital", url: "https://www.notion.vc/portfolio" }
+      - { name: "Octopus Ventures", url: "https://octopusventures.com/portfolio/" }
+      - { name: "Amadeus Capital", url: "https://www.amadeuscapital.com/portfolio/" }
+      - { name: "firstminute capital", url: "https://www.firstminute.capital/portfolio" }
+      - { name: "Hoxton Ventures", url: "https://www.hoxtonventures.com/portfolio/" }
+      - { name: "EQT Ventures", url: "https://eqtventures.com/portfolio/" }
     queries:
       - "{investor} new investment 2026"
       - "{investor} defence robotics healthcare legal AI investment 2026"
@@ -353,9 +344,11 @@ scout:
   # (22 Dec 2026): 18 companies already on the map, scored on the same thin
   # inputs a new lead gets, ran from 2.9 to 7.5 with a median of 5.5 and an
   # upper quartile of 6.2. So a newcomer must outscore three-quarters of the
-  # existing map, and the evaluator must itself say "track".
+  # existing map. The evaluator's own "track" is not also required: on a new
+  # lead's thin information it says "watch" for almost everything, including
+  # two-thirds of the companies already here.
   add_threshold: 6.2
-  require_track: true
+  require_track: false
   enrich_threshold: 6.2
   max_add: 2           # at most this many join per run
   max_evaluate: 18
