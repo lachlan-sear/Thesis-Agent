@@ -1,6 +1,45 @@
 [
   {
     "date": "2026-12-22",
+    "name": "Arondite",
+    "tier": "track",
+    "score": 6.2,
+    "sector": "Defence and dual-use",
+    "oneLiner": "Arondite builds software that lets UK military units switch between AI models from different suppliers on hardware they already own, including offline at the frontline, so defence users are not locked into one model vendor.",
+    "bull": "Holding a sovereign-scheme contract and an operational Royal Navy deployment gives it an approved-supplier position that a foreign or pre-accreditation competitor would take years to match. If the model-agnostic edge layer becomes standard for MOD AI, it could expand across services and into allied procurement.",
+    "bear": "The core software is a middleware layer that model providers, primes or cloud incumbents could absorb or replicate, and the sovereign scheme gives a restricted-market advantage rather than a durable certification. Revenue may be concentrated in one or two government customers, and the source gives no evidence of proprietary operating data.",
+    "website": "https://www.arondite.com",
+    "foundVia": "web_search",
+    "sourceUrl": null
+  },
+  {
+    "date": "2026-12-22",
+    "name": "Cambridge Aerospace",
+    "tier": "watch",
+    "score": 6.1,
+    "sector": "Defence and dual-use",
+    "oneLiner": "Cambridge Aerospace builds low-cost counter-UAS interceptors for European and allied militaries, aiming to make drone defence affordable at scale.",
+    "bull": "A reported UK MoD contract for Skyhammer, plus a $300M Series C, gives it a recognised approved-supplier position that a new entrant would take years to match. If it wins multi-nation European air-defence programmes, the counter-drone market could support a large platform outcome.",
+    "bear": "This is hardware-heavy interceptor manufacturing, which carries capital intensity and weaker software margins than the fund's thesis prefers. It also faces intense competition from primes and well-funded counter-drone rivals, and the source data is a single web search summary that has not been verified.",
+    "website": null,
+    "foundVia": "web_search",
+    "sourceUrl": null
+  },
+  {
+    "date": "2026-12-22",
+    "name": "AIUC",
+    "tier": "watch",
+    "score": 5.9,
+    "sector": "AI assurance",
+    "oneLiner": "AIUC audits AI agents, which matters because agents need a credible independent test before enterprises or regulators will let them run in production.",
+    "bull": "A $40M Series A led by Ribbit suggests investors see agent auditing as a category that buyers must pass through. If AIUC becomes the recognised test for agent deployment, it would sit on the permission layer that every regulated and physical AI deployment needs.",
+    "bear": "The only evidence is one unverified social post with no product, customer, or certification detail. Agent evaluation risks being absorbed by model providers' own evals or by large security and GRC platforms, leaving AIUC as a tool rather than a permission.",
+    "website": "https://www.aiuc.com/",
+    "foundVia": "twitter",
+    "sourceUrl": null
+  },
+  {
+    "date": "2026-12-22",
     "name": "Frankenburg Technologies",
     "tier": "watch",
     "score": 6.2,

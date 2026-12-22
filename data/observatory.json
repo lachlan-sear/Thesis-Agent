@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T23:02:17+00:00",
+  "generatedAt": "2026-12-22T23:17:20+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -985,48 +985,6 @@
       "sources": [
         "https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/",
         "https://www.legalbusiness.co.uk/in-house/harvey-hits-15-5bn-valuation-in-largest-fundraising-round-yet/"
-      ],
-      "acquisitions": [
-        {
-          "target": "Hexus",
-          "what": "AI tools for product demos, videos and guides; the team builds Harvey's products for in-house legal departments",
-          "field": "Product demo software",
-          "core": false,
-          "date": "2026-01",
-          "source": "https://techcrunch.com/2026/01/23/legal-ai-giant-harvey-acquires-hexus-as-competition-heats-up-in-legal-tech/"
-        },
-        {
-          "target": "Lume AI",
-          "what": "AI-powered customer data integration; the founders joined Harvey",
-          "field": "Data integration",
-          "core": false,
-          "date": "2026-03",
-          "source": "https://www.harvey.ai/blog/the-lume-ai-team-joins-harvey"
-        },
-        {
-          "target": "Benchmark",
-          "what": "Data and analytics platform for asset managers",
-          "field": "Asset-management software",
-          "core": false,
-          "date": "2026-07",
-          "source": "https://legaldirectoryhub.com/news/harvey-acquires-benchmark-what-legal-ais-third-2026-deal-means-for-law-firms-and-investors/"
-        },
-        {
-          "target": "Guardrails AI",
-          "what": "Security, reliability and simulation infrastructure for AI agents",
-          "field": "AI agent security",
-          "core": false,
-          "date": "2026-09",
-          "source": "https://www.harvey.ai/blog/guardrails-ai-joins-harvey"
-        },
-        {
-          "target": "Aida",
-          "what": "AI-native sales execution platform, bought for enterprise search and firm-specific context",
-          "field": "Sales software",
-          "core": false,
-          "date": "2026-10",
-          "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
-        }
       ]
     },
     {
@@ -2477,48 +2435,6 @@
         "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/",
         "https://ceoeconomy.com/article/legora-550-million-series-e-8-8-billion",
         "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
-      ],
-      "acquisitions": [
-        {
-          "target": "Walter AI",
-          "what": "Vancouver-based agentic legal AI; Legora's entry into Canada",
-          "field": "Legal AI",
-          "core": true,
-          "date": "2026-03",
-          "source": "https://thelegalengineer.com/legal-tech-is-entering-its-consolidation-era/"
-        },
-        {
-          "target": "Qura",
-          "what": "Stockholm-based AI-native legal research platform",
-          "field": "Legal research",
-          "core": true,
-          "date": "2026-04",
-          "source": "https://tech.eu/2026/04/23/legora-makes-second-acquisition-in-two-months/"
-        },
-        {
-          "target": "Graceview",
-          "what": "Melbourne-based regulatory horizon scanning across more than 100 jurisdictions",
-          "field": "Regulatory monitoring",
-          "core": true,
-          "date": "2026-05",
-          "source": "https://legora.com/newsroom/legora-acquires-graceview-to-bring-real-time-regulatory-intelligence-to-legal-compliance-and-risk-teams"
-        },
-        {
-          "target": "Cadastral",
-          "what": "AI agents for commercial real estate; anchors a New York engineering hub",
-          "field": "Commercial real estate",
-          "core": false,
-          "date": "2026-06",
-          "source": "https://legora.com/newsroom/legora-acquires-cadastral-to-bring-ai-native-legal-intelligence-to-commercial-real-estate"
-        },
-        {
-          "target": "Wexler",
-          "what": "London-based fact intelligence for litigation and investigations; founds the London engineering hub",
-          "field": "Litigation fact intelligence",
-          "core": true,
-          "date": "2026-07",
-          "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
-        }
       ]
     },
     {
@@ -2754,26 +2670,19 @@
     },
     {
       "id": 51,
+      "name": "ElevenLabs",
       "aliases": [
         "Eleven Labs"
       ],
-      "founded": 2022,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
-      "name": "ElevenLabs",
       "website": "https://elevenlabs.io",
+      "sector": "media",
       "description": "AI voice models, dubbing and voice agents, with licensed voices and a licensed music model",
       "geo": "London, UK",
+      "founded": 2022,
       "stage": "Series D",
       "raised": "$781M",
       "raisedUsdM": 781.0,
+      "raisedBasis": "total",
       "investors": [
         "Sequoia Capital",
         "Andreessen Horowitz",
@@ -2788,7 +2697,14 @@
         "valuation": "$11B",
         "source": "https://elevenlabs.io/blog/series-d"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $500M Series D at $11B led by Sequoia (Feb 2026). A sale of existing shares in September 2026 priced it at $22B; Bloomberg reported early talks for a 2027 round at $33B.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://elevenlabs.io/blog/series-d",
         "https://www.bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value"
@@ -2796,24 +2712,17 @@
     },
     {
       "id": 52,
-      "aliases": [],
-      "founded": 2022,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
       "name": "Suno",
+      "aliases": [],
       "website": "https://suno.com",
+      "sector": "media",
       "description": "AI music generation platform, moving from litigation to licensed models with the major labels",
       "geo": "Cambridge, US",
+      "founded": 2022,
       "stage": "Series D",
       "raised": "$775M+",
       "raisedUsdM": 775.0,
+      "raisedBasis": "total",
       "investors": [
         "Bond Capital",
         "IVP",
@@ -2832,7 +2741,14 @@
         "valuation": "$5.4B",
         "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $400M Series D at $5.4B led by Bond Capital (Jun 2026), more than double its November 2025 valuation. Licensed by Warner Music after a settlement; Universal and Sony were still suing at the time of the round.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/",
         "https://musically.com/2026/06/04/suno-raises-400m-funding-and-teases-its-first-licensed-model/"
@@ -2840,27 +2756,20 @@
     },
     {
       "id": 53,
+      "name": "Runway",
       "aliases": [
         "Runway AI",
         "RunwayML"
       ],
-      "founded": 2018,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
-      "name": "Runway",
       "website": "https://runwayml.com",
+      "sector": "media",
       "description": "AI video generation models and tools for film, advertising and production teams",
       "geo": "New York, US",
+      "founded": 2018,
       "stage": "Series E",
       "raised": "$860M",
       "raisedUsdM": 860.0,
+      "raisedBasis": "total",
       "investors": [
         "General Atlantic",
         "Nvidia",
@@ -2879,7 +2788,14 @@
         "valuation": "$5.3B",
         "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $315M Series E at $5.3B led by General Atlantic (Feb 2026), up from about $3.3B at its Series D in April 2025; $860M raised in total.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/",
         "https://news.crunchbase.com/?p=93107"
@@ -2887,24 +2803,17 @@
     },
     {
       "id": 54,
-      "aliases": [],
-      "founded": 2017,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "medium",
-      "raisedBasis": "total",
       "name": "Synthesia",
+      "aliases": [],
       "website": "https://www.synthesia.io",
+      "sector": "media",
       "description": "AI avatar video platform for corporate training and communications, built on consented likenesses",
       "geo": "London, UK",
+      "founded": 2017,
       "stage": "Series E",
       "raised": "$500M+",
       "raisedUsdM": 500.0,
+      "raisedBasis": "total",
       "investors": [
         "GV",
         "Kleiner Perkins",
@@ -2923,7 +2832,14 @@
         "valuation": "$4B",
         "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $200M Series E at $4B led by GV (Jan 2026), up from $2.1B a year earlier. Reports of the total raised differ; more than $500M is the figure most carry.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "medium",
       "sources": [
         "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
         "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in"
@@ -2931,27 +2847,20 @@
     },
     {
       "id": 55,
+      "name": "Luma AI",
       "aliases": [
         "Luma",
         "Luma Labs"
       ],
-      "founded": 2021,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
-      "name": "Luma AI",
       "website": "https://lumalabs.ai",
+      "sector": "media",
       "description": "Image and video generation models and creative agents for studios and advertising agencies",
       "geo": "Palo Alto, US",
+      "founded": 2021,
       "stage": "Series C",
       "raised": "$1.06B",
       "raisedUsdM": 1060.0,
+      "raisedBasis": "total",
       "investors": [
         "HUMAIN",
         "Andreessen Horowitz",
@@ -2968,7 +2877,14 @@
         "valuation": "$4B",
         "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $900M Series C led by HUMAIN at about $4B (Nov 2025); about $1.06B raised in total. A later round at a higher valuation has been reported but not announced.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/",
         "https://www.emarketer.com/content/marketers--shift-ai-video-powers-luma-s--4-billion-valuation"
@@ -2976,26 +2892,19 @@
     },
     {
       "id": 56,
+      "name": "Moonvalley",
       "aliases": [
         "Moonvalley AI"
       ],
-      "founded": 2023,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
-      "name": "Moonvalley",
       "website": "https://www.moonvalley.com",
+      "sector": "media",
       "description": "Video generation model for filmmakers trained only on licensed footage",
       "geo": "Toronto, Canada",
+      "founded": 2023,
       "stage": "Venture",
       "raised": "$154M",
       "raisedUsdM": 154.0,
+      "raisedBasis": "total",
       "investors": [
         "General Catalyst",
         "Khosla Ventures",
@@ -3013,7 +2922,14 @@
         "valuation": null,
         "source": "https://www.businesswire.com/news/home/20250714518340/en"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised $84M led by General Catalyst with CAA, Comcast Ventures and CoreWeave (Jul 2025), taking the total to $154M. Its Marey model is trained only on owned or licensed footage.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://www.businesswire.com/news/home/20250714518340/en",
         "https://www.thewrap.com/moonvalley-ai-funding-caa-comcast-ventures/"
@@ -3021,30 +2937,30 @@
     },
     {
       "id": 57,
+      "name": "Klay Vision",
       "aliases": [
         "KLAY",
         "Klay"
       ],
+      "website": "https://www.klay.vision",
+      "sector": "media",
+      "description": "Interactive music streaming built on a music model licensed by all three major labels",
+      "geo": "Los Angeles, US",
       "founded": null,
+      "stage": "Undisclosed",
+      "raised": null,
+      "raisedUsdM": null,
+      "raisedBasis": null,
+      "investors": [],
+      "lastRound": null,
       "exit": null,
       "status": "tracking",
       "writeUp": null,
-      "sector": "media",
+      "note": "The first AI music company licensed by Universal, Sony and Warner and their publishing arms (Nov 2025); its model is trained only on licensed music. No funding figure is disclosed.",
       "dateAdded": "2026-12-22",
       "lastVerified": "2026-12-22",
       "verifiedBy": "manual",
       "confidence": "medium",
-      "raisedBasis": null,
-      "name": "Klay Vision",
-      "website": "https://www.klay.vision",
-      "description": "Interactive music streaming built on a music model licensed by all three major labels",
-      "geo": "Los Angeles, US",
-      "stage": "Undisclosed",
-      "raised": null,
-      "raisedUsdM": null,
-      "investors": [],
-      "lastRound": null,
-      "note": "The first AI music company licensed by Universal, Sony and Warner and their publishing arms (Nov 2025); its model is trained only on licensed music. No funding figure is disclosed.",
       "sources": [
         "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay",
         "https://www.bloomberg.com/news/articles/2025-11-20/major-music-labels-strike-deals-with-new-ai-streaming-service"
@@ -3052,24 +2968,17 @@
     },
     {
       "id": 58,
-      "aliases": [],
-      "founded": 2020,
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
       "name": "Vermillio",
+      "aliases": [],
       "website": "https://vermill.io",
+      "sector": "media",
       "description": "Licensing and protection platform that tracks and licenses name, image, likeness and IP in AI content",
       "geo": "Chicago, US",
+      "founded": 2020,
       "stage": "Series A",
       "raised": "$16M",
       "raisedUsdM": 16.0,
+      "raisedBasis": "total",
       "investors": [
         "Sony Music",
         "DNS Capital"
@@ -3082,32 +2991,32 @@
         "valuation": null,
         "source": "https://www.businesswire.com/news/home/20250228026074/en"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $16M Series A co-led by Sony Music and DNS Capital (Mar 2025), Sony Music's first investment in AI licensing. Clients include Sony Pictures, Sony Music and WME.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://www.businesswire.com/news/home/20250228026074/en",
         "https://www.axios.com/2025/03/03/vermillio-ai-rights-licensing-sony-music"
       ]
     },
     {
-      "aliases": [],
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "high",
-      "raisedBasis": "total",
       "id": 59,
       "name": "Mozart AI",
+      "aliases": [],
       "website": "https://getmozart.ai",
+      "sector": "media",
       "description": "Generative audio workstation for making music with AI assistance, built with and for musicians",
       "geo": "London, UK",
       "founded": 2025,
       "stage": "Seed",
       "raised": "$7.1M",
       "raisedUsdM": 7.1,
+      "raisedBasis": "total",
       "investors": [
         "Balderton Capital",
         "Mercuri",
@@ -3121,34 +3030,34 @@
         "valuation": null,
         "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised a $6M seed led by Balderton Capital (Feb 2026) after a $1.1M pre-seed led by EWOR, taking the total past $7M.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
       "sources": [
         "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/",
         "https://www.musicbusinessworldwide.com/music-tech-startup-mozart-ai-raises-6m-in-oversubscribed-seed-round-led-by-balderton-capital"
       ]
     },
     {
+      "id": 60,
+      "name": "Musical AI",
       "aliases": [
         "Somms.ai"
       ],
-      "exit": null,
-      "status": "tracking",
-      "writeUp": null,
-      "sector": "media",
-      "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
-      "confidence": "medium",
-      "raisedBasis": "latest_round",
-      "id": 60,
-      "name": "Musical AI",
       "website": "https://www.wearemusical.ai",
+      "sector": "media",
       "description": "Attribution and licensing infrastructure that traces what a generated track drew on and pays the rights holders",
       "geo": "Los Angeles, US",
       "founded": 2023,
       "stage": "Seed",
       "raised": "$4.5M+",
       "raisedUsdM": 4.5,
+      "raisedBasis": "latest_round",
       "investors": [
         "Heavybit",
         "BDC",
@@ -3162,14 +3071,87 @@
         "valuation": null,
         "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
       },
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
       "note": "Raised $4.5M led by Heavybit with BDC and Build Ventures (Jan 2026). Formerly Somms.ai. Trackers differ on its base and on the total raised.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "medium",
       "sources": [
         "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/",
         "https://www.digitalmusicnews.com/2026/01/13/musical-ai-funding-january-2026/"
       ]
+    },
+    {
+      "id": 61,
+      "name": "Arondite",
+      "aliases": [],
+      "website": "https://www.arondite.com",
+      "sector": "defence",
+      "description": "Arondite builds software that lets UK military units switch between AI models from different suppliers on hardware they already own, including offline at the frontline, so defence users are not locked into one model vendor",
+      "geo": "HQ London, UK. Key markets: UK defence and government; expansion into Europe and allied nations, including Norway. Press reports a planned Oslo office with about GBP 35M of investment over five years (single source, unverified).",
+      "founded": null,
+      "stage": null,
+      "raised": null,
+      "raisedUsdM": null,
+      "raisedBasis": null,
+      "investors": [],
+      "lastRound": null,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "note": "Found by the scout on 2026-12-22 and scored 6.2 of 10. Figures await the first source check.",
+      "dateAdded": "2026-12-22",
+      "lastVerified": null,
+      "verifiedBy": "pending",
+      "confidence": "low",
+      "sources": [
+        "https://www.arondite.com"
+      ]
     }
   ],
   "candidates": [
+    {
+      "date": "2026-12-22",
+      "name": "Arondite",
+      "tier": "track",
+      "score": 6.2,
+      "sector": "Defence and dual-use",
+      "oneLiner": "Arondite builds software that lets UK military units switch between AI models from different suppliers on hardware they already own, including offline at the frontline, so defence users are not locked into one model vendor.",
+      "bull": "Holding a sovereign-scheme contract and an operational Royal Navy deployment gives it an approved-supplier position that a foreign or pre-accreditation competitor would take years to match. If the model-agnostic edge layer becomes standard for MOD AI, it could expand across services and into allied procurement.",
+      "bear": "The core software is a middleware layer that model providers, primes or cloud incumbents could absorb or replicate, and the sovereign scheme gives a restricted-market advantage rather than a durable certification. Revenue may be concentrated in one or two government customers, and the source gives no evidence of proprietary operating data.",
+      "website": "https://www.arondite.com",
+      "foundVia": "web_search",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Cambridge Aerospace",
+      "tier": "watch",
+      "score": 6.1,
+      "sector": "Defence and dual-use",
+      "oneLiner": "Cambridge Aerospace builds low-cost counter-UAS interceptors for European and allied militaries, aiming to make drone defence affordable at scale.",
+      "bull": "A reported UK MoD contract for Skyhammer, plus a $300M Series C, gives it a recognised approved-supplier position that a new entrant would take years to match. If it wins multi-nation European air-defence programmes, the counter-drone market could support a large platform outcome.",
+      "bear": "This is hardware-heavy interceptor manufacturing, which carries capital intensity and weaker software margins than the fund's thesis prefers. It also faces intense competition from primes and well-funded counter-drone rivals, and the source data is a single web search summary that has not been verified.",
+      "website": null,
+      "foundVia": "web_search",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-12-22",
+      "name": "AIUC",
+      "tier": "watch",
+      "score": 5.9,
+      "sector": "AI assurance",
+      "oneLiner": "AIUC audits AI agents, which matters because agents need a credible independent test before enterprises or regulators will let them run in production.",
+      "bull": "A $40M Series A led by Ribbit suggests investors see agent auditing as a category that buyers must pass through. If AIUC becomes the recognised test for agent deployment, it would sit on the permission layer that every regulated and physical AI deployment needs.",
+      "bear": "The only evidence is one unverified social post with no product, customer, or certification detail. Agent evaluation risks being absorbed by model providers' own evals or by large security and GRC platforms, leaving AIUC as a tool rather than a permission.",
+      "website": "https://www.aiuc.com/",
+      "foundVia": "twitter",
+      "sourceUrl": null
+    },
     {
       "date": "2026-12-22",
       "name": "Frankenburg Technologies",
