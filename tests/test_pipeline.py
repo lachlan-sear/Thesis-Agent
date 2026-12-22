@@ -503,8 +503,12 @@ def test_join_needs_the_evaluators_own_track_when_required(sandbox):
     assert len(tracker.load()) == before + 1
 
 
-def test_published_data_carries_calls_and_the_bar():
+def test_published_data_carries_calls_and_the_bar(monkeypatch, tmp_path):
+    from pathlib import Path
     from shared import publish
+    real = Path(__file__).resolve().parents[1] / "data"
+    monkeypatch.setattr(publish, "DATA", real)       # the repo's own ledger, whatever an earlier test pointed at
+    monkeypatch.setattr(publish, "OUT", tmp_path / "observatory.json")
     out = publish.build()
     assert out["scout"]["addThreshold"] == 6.2 and out["scout"]["requireTrack"] is True
     assert [c["id"] for c in out["calls"]][:1] == ["wexler-memo"]
