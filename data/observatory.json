@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T11:39:06+00:00",
+  "generatedAt": "2026-12-22T22:32:07+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
-    "coreBelief": "The next durable AI companies sell into markets where the bottleneck is permission, not the model. In regulated industries that permission is certification, liability and a buyer's trust; in physical AI it is the safety case, procurement and real-world data that cannot be scraped. The moats are the same in both: compliance work competitors must repeat, proprietary operating data, and slow buyers whose switching costs run for a decade. Both have to pass through the same layer that grants the permission: evaluation, security, simulation and certification. And before any of it, the models have to be taught the work by the people who already hold the permission.",
+    "coreBelief": "The next durable AI companies sell into markets where the bottleneck is permission, not the model. In regulated industries that permission is certification, liability and a buyer's trust; in physical AI it is the safety case, procurement and real-world data that cannot be scraped. The moats are the same in both: compliance work competitors must repeat, proprietary operating data, and slow buyers whose switching costs run for a decade. Both have to pass through the same layer that grants the permission: evaluation, security, simulation and certification. And before any of it, the models have to be taught the work by the people who already hold the permission. In media the permission is the licence: labels, studios and estates decide which models may ship.",
     "updated": "2026-10-13",
     "stage": "Seed to Series A",
     "geography": {
@@ -89,9 +89,9 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 18,
+    "applied": 20,
     "held": 1,
-    "note": "Fifteen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
+    "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
   },
   "changes": [
     {
@@ -170,7 +170,7 @@
       "company": "Media, music and film",
       "sector": "media",
       "kind": "update",
-      "headline": "New orbit: Media, music and film, where the permission is the licence (10 companies)",
+      "headline": "New orbit: Media, music and film, where the permission is the licence (12 companies)",
       "date": "2026-12",
       "source": null
     },
@@ -237,6 +237,22 @@
       "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
       "date": "2026-12",
       "source": "https://www.businesswire.com/news/home/20250228026074/en"
+    },
+    {
+      "company": "Mozart AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Mozart AI joins the map: a London generative audio workstation, after a $6M seed led by Balderton in February",
+      "date": "2026-12",
+      "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
+    },
+    {
+      "company": "Musical AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
+      "date": "2026-12",
+      "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
     }
   ],
   "editions": [
@@ -245,7 +261,7 @@
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 18,
+      "applied": 20,
       "held": 1,
       "headlines": [
         "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
@@ -445,7 +461,7 @@
       "company": "Media, music and film",
       "sector": "media",
       "kind": "update",
-      "headline": "New orbit: Media, music and film, where the permission is the licence (10 companies)",
+      "headline": "New orbit: Media, music and film, where the permission is the licence (12 companies)",
       "date": "2026-12",
       "source": null,
       "edition": "2026-12-21"
@@ -520,6 +536,24 @@
       "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
       "date": "2026-12",
       "source": "https://www.businesswire.com/news/home/20250228026074/en",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Mozart AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Mozart AI joins the map: a London generative audio workstation, after a $6M seed led by Balderton in February",
+      "date": "2026-12",
+      "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Musical AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
+      "date": "2026-12",
+      "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/",
       "edition": "2026-12-21"
     },
     {
@@ -3052,6 +3086,86 @@
       "sources": [
         "https://www.businesswire.com/news/home/20250228026074/en",
         "https://www.axios.com/2025/03/03/vermillio-ai-rights-licensing-sony-music"
+      ]
+    },
+    {
+      "aliases": [],
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "id": 59,
+      "name": "Mozart AI",
+      "website": "https://getmozart.ai",
+      "description": "Generative audio workstation for making music with AI assistance, built with and for musicians",
+      "geo": "London, UK",
+      "founded": 2025,
+      "stage": "Seed",
+      "raised": "$7.1M",
+      "raisedUsdM": 7.1,
+      "investors": [
+        "Balderton Capital",
+        "Mercuri",
+        "EWOR"
+      ],
+      "lastRound": {
+        "round": "Seed",
+        "amount": "$6M",
+        "date": "2026-02",
+        "leads": "Balderton Capital",
+        "valuation": null,
+        "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
+      },
+      "note": "Raised a $6M seed led by Balderton Capital (Feb 2026) after a $1.1M pre-seed led by EWOR, taking the total past $7M.",
+      "sources": [
+        "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/",
+        "https://www.musicbusinessworldwide.com/music-tech-startup-mozart-ai-raises-6m-in-oversubscribed-seed-round-led-by-balderton-capital"
+      ]
+    },
+    {
+      "aliases": [
+        "Somms.ai"
+      ],
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "medium",
+      "raisedBasis": "latest_round",
+      "id": 60,
+      "name": "Musical AI",
+      "website": "https://www.wearemusical.ai",
+      "description": "Attribution and licensing infrastructure that traces what a generated track drew on and pays the rights holders",
+      "geo": "Los Angeles, US",
+      "founded": 2023,
+      "stage": "Seed",
+      "raised": "$4.5M+",
+      "raisedUsdM": 4.5,
+      "investors": [
+        "Heavybit",
+        "BDC",
+        "Build Ventures"
+      ],
+      "lastRound": {
+        "round": "Venture round",
+        "amount": "$4.5M",
+        "date": "2026-01",
+        "leads": "Heavybit",
+        "valuation": null,
+        "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
+      },
+      "note": "Raised $4.5M led by Heavybit with BDC and Build Ventures (Jan 2026). Formerly Somms.ai. Trackers differ on its base and on the total raised.",
+      "sources": [
+        "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/",
+        "https://www.digitalmusicnews.com/2026/01/13/musical-ai-funding-january-2026/"
       ]
     }
   ],

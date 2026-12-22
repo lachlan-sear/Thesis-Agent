@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "kind": "weekly",
   "checked": 41,
-  "applied": 18,
+  "applied": 20,
   "held": 1,
   "changes": [
     {
@@ -82,7 +82,7 @@
       "company": "Media, music and film",
       "sector": "media",
       "kind": "update",
-      "headline": "New orbit: Media, music and film, where the permission is the licence (10 companies)",
+      "headline": "New orbit: Media, music and film, where the permission is the licence (12 companies)",
       "date": "2026-12",
       "source": null
     },
@@ -149,7 +149,23 @@
       "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
       "date": "2026-12",
       "source": "https://www.businesswire.com/news/home/20250228026074/en"
+    },
+    {
+      "company": "Mozart AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Mozart AI joins the map: a London generative audio workstation, after a $6M seed led by Balderton in February",
+      "date": "2026-12",
+      "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
+    },
+    {
+      "company": "Musical AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
+      "date": "2026-12",
+      "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
     }
   ],
-  "note": "Fifteen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
+  "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
 }

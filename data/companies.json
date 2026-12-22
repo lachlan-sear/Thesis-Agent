@@ -2391,5 +2391,85 @@
       "https://www.businesswire.com/news/home/20250228026074/en",
       "https://www.axios.com/2025/03/03/vermillio-ai-rights-licensing-sony-music"
     ]
+  },
+  {
+    "aliases": [],
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "sector": "media",
+    "dateAdded": "2026-12-22",
+    "lastVerified": "2026-12-22",
+    "verifiedBy": "manual",
+    "confidence": "high",
+    "raisedBasis": "total",
+    "id": 59,
+    "name": "Mozart AI",
+    "website": "https://getmozart.ai",
+    "description": "Generative audio workstation for making music with AI assistance, built with and for musicians",
+    "geo": "London, UK",
+    "founded": 2025,
+    "stage": "Seed",
+    "raised": "$7.1M",
+    "raisedUsdM": 7.1,
+    "investors": [
+      "Balderton Capital",
+      "Mercuri",
+      "EWOR"
+    ],
+    "lastRound": {
+      "round": "Seed",
+      "amount": "$6M",
+      "date": "2026-02",
+      "leads": "Balderton Capital",
+      "valuation": null,
+      "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
+    },
+    "note": "Raised a $6M seed led by Balderton Capital (Feb 2026) after a $1.1M pre-seed led by EWOR, taking the total past $7M.",
+    "sources": [
+      "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/",
+      "https://www.musicbusinessworldwide.com/music-tech-startup-mozart-ai-raises-6m-in-oversubscribed-seed-round-led-by-balderton-capital"
+    ]
+  },
+  {
+    "aliases": [
+      "Somms.ai"
+    ],
+    "exit": null,
+    "status": "tracking",
+    "writeUp": null,
+    "sector": "media",
+    "dateAdded": "2026-12-22",
+    "lastVerified": "2026-12-22",
+    "verifiedBy": "manual",
+    "confidence": "medium",
+    "raisedBasis": "latest_round",
+    "id": 60,
+    "name": "Musical AI",
+    "website": "https://www.wearemusical.ai",
+    "description": "Attribution and licensing infrastructure that traces what a generated track drew on and pays the rights holders",
+    "geo": "Los Angeles, US",
+    "founded": 2023,
+    "stage": "Seed",
+    "raised": "$4.5M+",
+    "raisedUsdM": 4.5,
+    "investors": [
+      "Heavybit",
+      "BDC",
+      "Build Ventures"
+    ],
+    "lastRound": {
+      "round": "Venture round",
+      "amount": "$4.5M",
+      "date": "2026-01",
+      "leads": "Heavybit",
+      "valuation": null,
+      "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
+    },
+    "note": "Raised $4.5M led by Heavybit with BDC and Build Ventures (Jan 2026). Formerly Somms.ai. Trackers differ on its base and on the total raised.",
+    "sources": [
+      "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/",
+      "https://www.digitalmusicnews.com/2026/01/13/musical-ai-funding-january-2026/"
+    ]
   }
 ]
