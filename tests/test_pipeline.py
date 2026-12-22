@@ -375,3 +375,113 @@ def test_enrichment_never_renames_a_candidate(monkeypatch):
     assert out.url == "https://acme.example"
     assert out.vertical == "Unknown"
     assert out.description == "Robots for ports"
+
+
+# ---- 22 Dec 2026: per-orbit scoring, shortlist places, filings and portfolio sources ----
+
+def test_every_orbit_is_searched_before_any_is_searched_twice():
+    from shared.config_loader import load_config, get_search_queries
+    config = load_config()
+    lanes = [s for s in config["thesis"]["sectors"] if not s.get("outside_thesis")]
+    queries = get_search_queries(config)
+    first_round = queries[:len(lanes) + 2]
+    for s in lanes:
+        own = [q.lower() for q in s.get("queries") or []]
+        kws = [k.lower() for k in s.get("keywords") or []]
+        assert any(q.lower() in own or any(k in q.lower() for k in kws) for q in first_round), s["id"]
+    assert len(queries) == len(set(q.lower() for q in queries))
+
+
+def test_thesis_text_states_each_orbits_permission():
+    from shared.config_loader import load_config, get_thesis_text
+    text = get_thesis_text(load_config())
+    assert text.count("The permission here:") == 6
+    assert "licence from the rights holders" in text
+    assert "Beyond the thesis" not in text
+
+
+def test_shortlist_gives_every_orbit_a_place():
+    from agents.scout.evaluator import pick_shortlist
+    scored = {i: (9, "defence") for i in range(10)}
+    scored.update({10: (6, "media"), 11: (6, "media"), 12: (6, "media"), 13: (7, "data")})
+    chosen = pick_shortlist(scored, keep=6, per_sector=2, sector_ids=["defence", "media", "data"])
+    assert len(chosen) == 6
+    assert sum(1 for i in chosen if scored[i][1] == "media") == 2
+    assert 13 in chosen
+    assert pick_shortlist(scored, keep=3, per_sector=0, sector_ids=["defence"]) == [0, 1, 2]
+
+
+def test_evaluator_sector_decides_the_orbit():
+    from types import SimpleNamespace
+    from agents.scout.scout import _sector_for
+    from shared.config_loader import load_config
+    co = SimpleNamespace(vertical="Something unrelated", description="", name="X")
+    assert _sector_for(co, SimpleNamespace(sector="media", one_liner=""), load_config()) == "media"
+    assert _sector_for(co, SimpleNamespace(sector="beyond", one_liner=""), load_config()) is None
+
+
+FORM_D = b"""<?xml version="1.0"?><edgarSubmission><primaryIssuer><entityName>ACME ROBOTICS, INC.</entityName>
+<issuerAddress><city>AUSTIN</city><stateOrCountry>TX</stateOrCountry></issuerAddress></primaryIssuer>
+<offeringData><industryGroup><industryGroupType>Other Technology</industryGroupType></industryGroup>
+<typeOfFiling><dateOfFirstSale><value>2026-12-03</value></dateOfFirstSale></typeOfFiling>
+<offeringSalesAmounts><totalOfferingAmount>12000000</totalOfferingAmount><totalAmountSold>9500000</totalAmountSold>
+</offeringSalesAmounts></offeringData></edgarSubmission>"""
+
+
+def test_form_d_parsing_and_filters():
+    from agents.scout.sources import sec_form_d as f
+    d = f.parse_form_d(FORM_D)
+    assert d["sold"] == 9_500_000 and d["offering"] == 12_000_000 and d["first_sale"] == "2026-12-03"
+    assert f.clean_name("ACME ROBOTICS, INC.  (CIK 0001234567)") == "Acme Robotics"
+    assert f.is_operating_company("Acme Robotics Inc", d)
+    assert not f.is_operating_company("Acme AI Opportunity Fund II LP", d)
+    assert not f.is_operating_company("Acme Robotics", {"group": "Pooled Investment Fund"})
+    assert f.usd(9_500_000) == "$9.5M"
+
+
+def test_form_d_scan_keeps_only_issuers_named_for_the_term(monkeypatch):
+    from datetime import datetime
+    from agents.scout.sources import sec_form_d as f
+    hits = [{"entity": "Acme Robotics, Inc. (CIK 1)", "cik": "1", "adsh": "0000000001-26-000001", "filed": "2026-12-15", "where": ""},
+            {"entity": "Unrelated Bakery LLC (CIK 2)", "cik": "2", "adsh": "0000000002-26-000001", "filed": "2026-12-15", "where": ""},
+            {"entity": "Robotics Growth Fund LP (CIK 3)", "cik": "3", "adsh": "0000000003-26-000001", "filed": "2026-12-15", "where": ""}]
+    monkeypatch.setattr(f, "search", lambda term, start, end, size=40: hits)
+    monkeypatch.setattr(f, "fetch_filing", lambda cik, adsh: f.parse_form_d(FORM_D))
+    out = f.scan_form_d(terms=["robotics"], today=datetime(2026, 12, 22))
+    assert [c.name for c in out] == ["Acme Robotics"]
+    assert "$9.5M sold" in out[0].description and out[0].source == "sec_form_d"
+    assert out[0].source_url.endswith("/1/000000000126000001/")
+
+
+def test_tracked_form_d_is_held_not_applied(monkeypatch, tmp_path):
+    from datetime import datetime
+    from agents.scout.sources import sec_form_d as f
+    from agents.scout import filings
+    monkeypatch.setattr(f, "search", lambda term, start, end, size=10: [
+        {"entity": "Acme Robotics, Inc. (CIK 1)", "cik": "1", "adsh": "0000000001-26-000001", "filed": "2026-12-15", "where": ""}])
+    monkeypatch.setattr(f, "fetch_filing", lambda cik, adsh: f.parse_form_d(FORM_D))
+    companies = [{"name": "Acme Robotics", "geo": "Austin, US", "status": "tracking", "aliases": []},
+                 {"name": "Londoner", "geo": "London, UK", "status": "tracking", "aliases": []}]
+    signals = f.tracked_filings(companies, today=datetime(2026, 12, 22))
+    assert len(signals) == 1 and signals[0]["company"] == "Acme Robotics"
+    assert signals[0]["change"]["amount"] == "$9.5M" and signals[0]["change"]["date"] == "2026-12"
+    path = tmp_path / "review.json"
+    path.write_text("[]")
+    assert filings.hold(signals, path) == 1
+    assert filings.hold(signals, path) == 0   # the same filing is never held twice
+
+
+def test_portfolio_diff_baseline_then_new(tmp_path):
+    from agents.scout.sources import portfolio_pages as p
+    page = [{"name": "Fund", "url": "https://fund.example/portfolio"}]
+    link = lambda d, t: f'<a class="x" href="https://www.{d}/">{t}</a>'
+    base = "".join(link(f"co{i}.com", f"Co {i}") for i in range(6)) + '<a href="https://linkedin.com/company/fund">LinkedIn</a>' \
+           + '<a href="https://fund.example/team">Team</a>'
+    state = tmp_path / "portfolios.json"
+    assert p.scan_portfolios(page, state, today="2026-12-15", fetch=lambda u: base) == []
+    leads = p.scan_portfolios(page, state, today="2026-12-22", fetch=lambda u: base + link("newco.co.uk", "<span>NewCo</span>"))
+    assert [(c.name, c.url) for c in leads] == [("NewCo", "https://newco.co.uk")]
+    assert "2026-12-15" in leads[0].description
+    redesign = "".join(link(f"other{i}.io", f"O{i}") for i in range(20))
+    assert p.scan_portfolios(page, state, today="2026-12-29", fetch=lambda u: redesign) == []
+    assert p.site("https://www.foo.co.uk/x") == "foo.co.uk"

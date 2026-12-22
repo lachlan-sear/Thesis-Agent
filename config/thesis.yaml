@@ -11,8 +11,8 @@
 thesis:
   fund: "Lachlan Sear"
   name: "Permission to operate"
-  version: "3.0"
-  updated: "2026-10-13"
+  version: "3.1"
+  updated: "2026-12-22"
 
   core_belief: >
     The next durable AI companies sell into markets where the bottleneck is
@@ -37,6 +37,7 @@ thesis:
       description: >
         AI built for licensed professions and regulated workflows: health,
         legal, tax and accounting, financial services, veterinary and dental.
+      permission: "A licence, certification or accreditation, the professional liability that goes with it, and a regulated buyer's approval to put the tool into the workflow."
       keywords: ["healthcare", "legal", "tax", "accounting", "financial services", "insurance", "veterinary", "dental", "compliance"]
     - id: defence
       name: "Defence and dual-use"
@@ -45,6 +46,7 @@ thesis:
       description: >
         Command and control, ISR, electronic warfare, uncrewed systems and
         critical-infrastructure protection, sold to ministries and primes.
+      permission: "Security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign."
       keywords: ["defence", "defense tech", "dual-use", "ISR", "command and control", "drones", "counter-UAS", "critical infrastructure"]
     - id: robotics
       name: "Robotics and autonomy"
@@ -53,6 +55,7 @@ thesis:
       description: >
         Robot learning, humanoids, autonomous vehicles and vessels, and
         software-run factories reshoring critical manufacturing.
+      permission: "The safety case and the regulator's approval to operate around people, on roads, at sea or in the air."
       keywords: ["robotics", "robot learning", "humanoid", "autonomous vehicles", "autonomous shipping", "manufacturing automation", "embodied AI"]
     - id: assurance
       name: "AI assurance"
@@ -62,6 +65,7 @@ thesis:
         The permission layer: evaluation, AI security, governance and
         compliance, simulation and certification that regulated and physical
         AI must pass through.
+      permission: "Being the test others must pass: recognised by regulators, insurers or procurement as the evidence that a system is fit to deploy."
       keywords: ["AI evaluation", "AI security", "AI governance", "GRC", "simulation", "certification", "safety case"]
     - id: data
       name: "Training data and evals"
@@ -72,6 +76,7 @@ thesis:
         frontier models on professional work. The same doctors, lawyers and
         bankers whose sign-off grants the permission are now the ones
         teaching the models.
+      permission: "Access to the licensed professionals whose judgement is the data, and their consent to teach the model."
       keywords: ["AI training data", "expert data", "RL environments", "reinforcement learning environments", "AI data labelling", "model evaluation", "human data"]
     - id: media
       name: "Media, music and film"
@@ -81,6 +86,15 @@ thesis:
         Generative voice, music, video and film. Here the permission is the
         licence: labels, studios, estates and unions decide which models are
         allowed to ship, and who gets paid when they do.
+      permission: "The licence from the rights holders: labels, publishers, studios, estates and unions. A model trained and distributed with their agreement can ship; one without it is sued."
+      queries:
+        - "AI music startup licensing deal labels raises 2026"
+        - "generative video startup studio licence deal funding 2026"
+        - "AI dubbing voice startup seed Series A 2026 Europe"
+        - "likeness rights AI startup funding 2026"
+        - "AI film studio startup raises 2026"
+        - "music attribution AI royalties startup seed 2026"
+        - "largest generative media startups valuation 2026"
       keywords: ["generative video", "AI music", "AI film production", "voice AI", "AI dubbing", "likeness licensing", "music rights", "licensed training data", "AI animation"]
     - id: beyond
       name: "Beyond the thesis"
@@ -122,6 +136,7 @@ thesis:
     range_min: "pre-seed"
     range_max: "series-b"
     sweet_spot: "Seed to Series A"
+    leaders: "The map also follows the late-stage leaders that define each sector, so a leader is a valid find at any stage."
 
   geography:
     primary: ["uk", "europe"]
@@ -284,8 +299,34 @@ sources:
       url: "https://feeds.acast.com/public/shows/riding-unicorns"
       signal: "European early-stage founder signal"
 
+  # US private share sales. A Form D is filed within 15 days of the first sale, often before any press.
+  sec_form_d:
+    enabled: true
+    days_back: 14
+    min_sold_usd: 2000000
+    terms: ["AI", "robotics", "autonomy", "autonomous", "defense", "aerospace", "legal", "clinical", "health", "audio", "music", "video", "studios", "security"]
+
+  # Filings by companies already on the map (SEC Form D; Companies House share
+  # allotments when COMPANIES_HOUSE_API_KEY is set). Held for review, never applied.
+  filings:
+    enabled: true
+
   investor_tracking:
     enabled: true
+    # Read each week and compared with the week before: a company that appears is a lead.
+    portfolio_pages:
+      - { name: "Balderton Capital", url: "https://www.balderton.com/portfolio/" }
+      - { name: "General Catalyst", url: "https://www.generalcatalyst.com/portfolio" }
+      - { name: "Lux Capital", url: "https://www.luxcapital.com/companies" }
+      - { name: "Index Ventures", url: "https://www.indexventures.com/companies/" }
+      - { name: "Lakestar", url: "https://www.lakestar.com/portfolio" }
+      - { name: "Project A", url: "https://www.project-a.com/portfolio" }
+      - { name: "Plural", url: "https://pluralplatform.com/portfolio" }
+      - { name: "NATO Innovation Fund", url: "https://www.nif.fund/portfolio/" }
+      - { name: "Air Street Capital", url: "https://www.airstreet.com/portfolio" }
+      - { name: "Cherry Ventures", url: "https://www.cherry.vc/portfolio" }
+      - { name: "Speedinvest", url: "https://www.speedinvest.com/portfolio" }
+      - { name: "Andreessen Horowitz", url: "https://a16z.com/portfolio/" }
     watch_list:
       - "Balderton Capital"
       - "Plural"
@@ -310,7 +351,8 @@ scout:
   auto_add: true       # the strongest finds join the map as pending; false keeps everything in the inbox
   add_threshold: 7.5   # composite score, out of 10, a candidate needs to join on its own
   max_add: 2           # at most this many join per run
-  max_evaluate: 15
+  max_evaluate: 18
+  min_per_sector: 2    # every in-thesis orbit gets at least this many places on the evaluation shortlist
   max_enrich: 3
 
 refresh:

@@ -1,0 +1,42 @@
+name: Calibrate the scout
+
+# Scores companies already on the map with the scout's own evaluator, so the
+# bar for joining the map (scout.add_threshold) rests on evidence. Run by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      per_sector:
+        description: "Companies per orbit (largest, middle, smallest by capital)"
+        default: "3"
+
+permissions:
+  contents: write
+
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Score the sample
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          THESIS_PROVIDER: ${{ vars.THESIS_PROVIDER }}
+          THESIS_MODEL_FAST: ${{ vars.THESIS_MODEL_FAST }}
+          THESIS_MODEL_DEEP: ${{ vars.THESIS_MODEL_DEEP }}
+        run: python main.py calibrate --per-sector "${{ inputs.per_sector }}"
+      - name: Commit the result
+        run: |
+          git config user.name "thesis-agent[bot]"
+          git config user.email "thesis-agent[bot]@users.noreply.github.com"
+          git add data/calibration.json outputs/ || true
+          git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
+          git commit -m "Calibration $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin main
+          git push

@@ -96,6 +96,62 @@ def cmd_weekly(args):
         sys.exit(1)  # the tracker is the product; a failed refresh should show red in Actions
 
 
+def cmd_calibrate(args):
+    """
+    Score companies already on the map with the same evaluator and the same
+    thin inputs the scout gives a new lead (name, site, one line). The spread
+    shows what score a company the fund already rates actually gets, which is
+    the honest place to set scout.add_threshold.
+    """
+    import json, statistics
+    from datetime import datetime
+    from pathlib import Path
+    from shared import tracker
+    from shared.models import RawCandidate
+    from agents.scout.evaluator import evaluate_candidate
+    config = load_config()
+    sectors = [s for s in config["thesis"]["sectors"] if not s.get("outside_thesis")]
+    live = [c for c in tracker.load() if c.get("status") != "exited"]
+    picks = []
+    for s in sectors:  # the largest, the middle and the smallest by capital raised: a spread, chosen by rule
+        group = sorted((c for c in live if c["sector"] == s["id"]), key=lambda c: -(c.get("raisedUsdM") or 0))
+        idx = sorted({0, len(group) // 2, len(group) - 1}) if group else []
+        picks += [group[i] for i in idx][:args.per_sector]
+    rows = []
+    for c in picks:
+        try:
+            ev = evaluate_candidate(RawCandidate(name=c["name"], url=c.get("website"), description=c.get("description") or "",
+                                                 source="calibration"), config)
+        except Exception as e:
+            print(f"  [STOP] {e}")
+            break
+        rows.append({"name": c["name"], "onMap": c["sector"], "placed": ev.sector, "score": ev.composite_score,
+                     "action": ev.action.value, "scores": ev.scores})
+        print(f"  {ev.composite_score:4.1f}  {c['name']}  (on the map: {c['sector']}; placed: {ev.sector or '?'}; {ev.action.value})")
+    scored = sorted(r["score"] for r in rows if r["score"] > 0)
+    if not scored:
+        print("  Nothing scored."); return
+    q = statistics.quantiles(scored, n=4) if len(scored) >= 4 else [scored[0], statistics.median(scored), scored[-1]]
+    today = datetime.utcnow().strftime("%Y-%m-%d")
+    summary = {"date": today, "n": len(scored), "min": scored[0], "lowerQuartile": round(q[0], 1),
+               "median": round(statistics.median(scored), 1), "upperQuartile": round(q[2], 1), "max": scored[-1],
+               "thresholdInForce": config.get("scout", {}).get("add_threshold"),
+               "sectorAgreement": sum(1 for r in rows if r["placed"] == r["onMap"]), "results": rows}
+    (tracker.DATA / "calibration.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n")
+    out = Path("outputs/weekly"); out.mkdir(parents=True, exist_ok=True)
+    lines = [f"# Calibration, {today}", "",
+             f"{len(scored)} companies already on the map, scored as the scout scores a new lead.", "",
+             f"- Lowest {scored[0]}, lower quartile {summary['lowerQuartile']}, median {summary['median']}, "
+             f"upper quartile {summary['upperQuartile']}, highest {scored[-1]}",
+             f"- Bar in force: {summary['thresholdInForce']}",
+             f"- Placed in the same orbit as the map: {summary['sectorAgreement']} of {len(rows)}", "",
+             "| Company | On the map | Placed | Score | Action |", "|---|---|---|---|---|"]
+    lines += [f"| {r['name']} | {r['onMap']} | {r['placed'] or '?'} | {r['score']} | {r['action']} |"
+              for r in sorted(rows, key=lambda r: -r["score"])]
+    (out / f"calibration_{today}.md").write_text("\n".join(lines) + "\n")
+    print(f"\n  Lower quartile {summary['lowerQuartile']}, median {summary['median']}; bar in force {summary['thresholdInForce']}")
+
+
 def cmd_publish(args):
     from shared.publish import build
     out = build()
@@ -155,8 +211,12 @@ def main():
     weekly.add_argument("--dry-run", action="store_true")
     weekly.add_argument("--refresh-only", action="store_true")
     weekly.add_argument("--skip-refresh", action="store_true", help="Scout and market scan only")
-    weekly.add_argument("--max-queries", type=int, default=12)
+    weekly.add_argument("--max-queries", type=int, default=24)
     weekly.set_defaults(func=cmd_weekly)
+
+    cal = sub.add_parser("calibrate", help="Score companies already on the map, to set the scout's bar")
+    cal.add_argument("--per-sector", type=int, default=3)
+    cal.set_defaults(func=cmd_calibrate)
 
     for name, fn in (("publish", cmd_publish), ("check", cmd_check), ("thesis", cmd_thesis), ("health", cmd_health)):
         sub.add_parser(name).set_defaults(func=fn)

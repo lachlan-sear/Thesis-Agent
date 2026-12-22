@@ -80,6 +80,7 @@ class Evaluation(BaseModel):
     exit_potential: Optional[int] = Field(None, ge=1, le=10)
     # Generic per-dimension scores keyed by the thesis rubric (evaluation_rubric in thesis.yaml).
     scores: dict[str, Optional[int]] = {}
+    sector: str = ""               # the thesis sector id the evaluator placed it in, or "none"
     moat_type: str = ""
     composite_score: float = 0.0
     one_liner: str = ""

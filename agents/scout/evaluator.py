@@ -23,6 +23,18 @@ THESIS:
 SCORE EACH DIMENSION 1-10 (null when there is not enough information):
 {rubric}
 
+SECTOR FIRST:
+Decide which sector the company belongs to (give its id) or "none". Each sector
+states what the permission is there. Judge permission_moat and thesis_fit
+against THAT sector's permission: a licence from rights holders in media counts
+exactly as a regulatory certification does in health, or an approved-supplier
+place does in defence.
+
+STAGE:
+Score the company on its merits at the stage it is at. A late-stage leader of
+its sector is not marked down for being late, and an early company is not
+marked down for what it has not published (use null).
+
 SCORING CALIBRATION:
 - 1-3 weak or off-thesis; 4-6 interesting but not meeting-ready;
 - 7 strong, clear thesis fit; 8-9 exceptional; 10 almost never.
@@ -42,6 +54,7 @@ def build_schema(rubric: dict) -> str:
     dims = ",\n".join(f'    "{k}": int or null' for k in rubric)
     return """{
   "company_name": "string",
+  "sector": "one of the sector ids in the thesis, or 'none'",
   "scores": {
 """ + dims + """
   },
@@ -96,6 +109,7 @@ Return your evaluation as JSON matching this schema:
         eval_obj = Evaluation(
             company_name=result.get("company_name", candidate.name),
             scores=scores,
+            sector=str(result.get("sector") or "").strip().lower(),
             moat_type=result.get("moat_type", ""),
             funding_detail=result.get("funding_detail", ""),
             gtm_strategy=result.get("gtm_strategy", ""),
@@ -139,7 +153,27 @@ def evaluate_batch(
     return evaluations
 
 
-def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: int = 60) -> list[RawCandidate]:
+def pick_shortlist(scored: dict[int, tuple[int, str]], keep: int, per_sector: int, sector_ids: list[str]) -> list[int]:
+    """
+    Choose which triaged leads go on to full evaluation. Every in-thesis sector
+    gets its best `per_sector` leads first, so one crowded sector cannot fill
+    the whole shortlist; the remaining places go to the best of the rest.
+    """
+    by_fit = sorted(scored, key=lambda i: (-scored[i][0], i))
+    chosen: list[int] = []
+    for sid in sector_ids:
+        chosen += [i for i in by_fit if scored[i][1] == sid][:per_sector]
+    chosen = sorted(set(chosen), key=lambda i: (-scored[i][0], i))[:keep]
+    for i in by_fit:
+        if len(chosen) >= keep:
+            break
+        if i not in chosen:
+            chosen.append(i)
+    return chosen
+
+
+def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: int = 60,
+           per_sector: int = 2) -> list[RawCandidate]:
     """
     One cheap pass over every candidate before the full evaluation. The model
     sees name, source and a line of description, 60 at a time, and returns the
@@ -151,9 +185,11 @@ def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: 
     client = get_client()
     system = ("You triage deal-sourcing leads against an investment thesis. Most leads are noise: "
               "open-source repos, VCs, articles, big incumbents, or companies outside the thesis. "
-              "Keep only real, private, early-to-growth-stage operating companies that plausibly fit.\n\n"
+              "Keep only real, private operating companies that plausibly fit, at any stage: an early company "
+              "and the late-stage leader of a sector both count.\n\n"
               + get_thesis_text(config))
-    scored: dict[int, int] = {}
+    sector_ids = [s["id"] for s in config["thesis"].get("sectors", []) if not s.get("outside_thesis")]
+    scored: dict[int, tuple[int, str]] = {}
     batches = failures = 0
     last_error = ""
     for start in range(0, len(candidates), batch):
@@ -161,14 +197,15 @@ def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: 
         chunk = candidates[start:start + batch]
         lines = "\n".join(f"{start + i}. {c.name} [{c.source}] {(c.description or '')[:160]}"
                            for i, c in enumerate(chunk))
-        prompt = (f"Leads:\n{lines}\n\nReturn JSON: {{\"keep\": [{{\"i\": <number>, \"fit\": <1-10>}}]}} "
-                  f"listing only leads with fit 6 or more. No commentary.")
+        prompt = (f"Leads:\n{lines}\n\nReturn JSON: {{\"keep\": [{{\"i\": <number>, \"fit\": <1-10>, "
+                  f"\"s\": \"<sector id>\"}}]}} listing only leads with fit 6 or more. "
+                  f"Sector ids: {', '.join(sector_ids)}. No commentary.")
         try:
             out = client.complete_json("evaluate", system, prompt, max_tokens=8000)
             for row in out.get("keep", []):
                 i, fit = int(row.get("i", -1)), int(row.get("fit", 0))
                 if start <= i < start + len(chunk) and fit >= 6:
-                    scored[i] = fit
+                    scored[i] = (fit, str(row.get("s") or "").strip().lower())
         except Exception as e:
             print(f"  [WARN] triage batch failed: {e}")
             if "budget" in str(e).lower():
@@ -178,6 +215,6 @@ def triage(candidates: list[RawCandidate], config: dict, keep: int = 15, batch: 
     if batches and failures == batches:
         # Every batch failed: that is a fault, not "nothing fits". Say so instead of reporting zero.
         raise RuntimeError(f"triage failed on every batch: {last_error}")
-    best = sorted(scored, key=lambda i: -scored[i])[:keep]
+    best = pick_shortlist(scored, keep, per_sector, sector_ids)
     print(f"  Triage: {len(candidates)} leads → {len(scored)} plausible → evaluating the top {len(best)}")
     return [candidates[i] for i in best]

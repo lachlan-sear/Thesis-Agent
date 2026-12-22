@@ -177,3 +177,44 @@ def get_officers(company_number: str) -> list[dict]:
     if data and "items" in data:
         return data["items"]
     return []
+
+
+def tracked_allotments(companies: list[dict], days_back: int = 60, today: datetime | None = None) -> list[dict]:
+    """
+    Share allotments (form SH01) filed recently by UK companies already on the map.
+
+    A UK company files an SH01 within a month of issuing new shares, so a filing
+    usually means a round has closed, announced or not. It gives no amount or
+    investor, so each one is a signal held for a person, never an applied change.
+    Needs COMPANIES_HOUSE_API_KEY (free); returns nothing without it.
+    """
+    if not os.environ.get("COMPANIES_HOUSE_API_KEY"):
+        return []
+    today = today or datetime.utcnow()
+    cutoff = (today - timedelta(days=days_back)).strftime("%Y-%m-%d")
+    norm = lambda t: "".join(ch for ch in (t or "").lower().replace("limited", "").replace("ltd", "") if ch.isalnum())
+    signals = []
+    for c in companies:
+        if c.get("status") == "exited" or not str(c.get("geo") or "").strip().endswith("UK"):
+            continue
+        number = c.get("companyNumber")
+        if not number:
+            wanted = {norm(n) for n in [c["name"], c.get("legalName") or "", *(c.get("aliases") or [])] if n}
+            match = next((i for i in search_companies(c.get("legalName") or c["name"], items_per_page=10)
+                          if norm(i.get("title")) in wanted and i.get("company_status") == "active"), None)
+            number = match.get("company_number") if match else None
+        if not number:
+            continue
+        history = _fetch(f"/company/{number}/filing-history", {"category": "capital", "items_per_page": 15}) or {}
+        recent = [f for f in history.get("items", []) if f.get("type") == "SH01" and (f.get("date") or "") >= cutoff]
+        if not recent:
+            continue
+        latest = max(recent, key=lambda f: f["date"])
+        signals.append({
+            "date": today.strftime("%Y-%m-%d"), "company": c["name"],
+            "change": {"kind": "round", "round": "Not stated (Companies House share allotment)", "amount": "",
+                       "date": latest["date"][:7], "leads": "", "valuation": "", "total_raised": "",
+                       "source": f"https://find-and-update.company-information.service.gov.uk/company/{number}/filing-history"},
+            "reason": f"{len(recent)} share allotment filing(s) since {cutoff}: new shares were issued, the amount and investors are not stated",
+        })
+    return signals

@@ -44,6 +44,8 @@ _source_imports = {
     "patents": ("agents.scout.sources.patents", "scan_patent_filings"),
     "podcasts": ("agents.scout.sources.podcasts", "scan_podcasts"),
     "twitter": ("agents.scout.sources.twitter", "scan_twitter_signals"),
+    "sec_form_d": ("agents.scout.sources.sec_form_d", "scan_form_d"),
+    "portfolio": ("agents.scout.sources.portfolio_pages", "scan_portfolios"),
 }
 
 for key, (module_path, func_name) in _source_imports.items():
@@ -98,7 +100,7 @@ def _save_candidates(brief, candidates, config) -> None:
             src = by_name.get(co.name.lower())
             rows.append({
                 "date": brief.date, "name": co.name, "tier": tier, "score": ev.composite_score,
-                "sector": co.vertical, "oneLiner": ev.one_liner, "bull": ev.bull_case, "bear": ev.bear_case,
+                "sector": _sector_label(co, ev, config), "oneLiner": ev.one_liner, "bull": ev.bull_case, "bear": ev.bear_case,
                 "website": co.url, "foundVia": src.source if src else None,
                 "sourceUrl": src.source_url if src else None,
             })
@@ -107,9 +109,21 @@ def _save_candidates(brief, candidates, config) -> None:
     CANDIDATES_PATH.write_text(json.dumps((rows + prior)[:150], indent=2, ensure_ascii=False) + "\n")
 
 
+def _sector_label(co, evaluation, config: dict) -> str:
+    """The orbit's name when the evaluator placed the company in one; otherwise the researcher's own label."""
+    sid = (getattr(evaluation, "sector", "") or "").lower()
+    for s in config["thesis"].get("sectors", []):
+        if s["id"].lower() == sid:
+            return s.get("name") or s["id"]
+    return co.vertical
+
+
 def _sector_for(co, evaluation, config: dict) -> str | None:
     """The thesis sector a scouted company belongs to, or None when it isn't clear."""
     sectors = [s for s in config["thesis"].get("sectors", []) if not s.get("outside_thesis")]
+    named = (getattr(evaluation, "sector", "") or "").strip().lower()
+    if named in {s["id"].lower() for s in sectors}:
+        return next(s["id"] for s in sectors if s["id"].lower() == named)  # the evaluator said which orbit
     vertical = (co.vertical or "").strip().lower()
     for s in sectors:
         if vertical in (s["id"].lower(), (s.get("name") or "").lower(), (s.get("short") or "").lower()):
@@ -282,6 +296,31 @@ def run_scout(
     else:
         print(f"\n  [Twitter/X] Skipped")
 
+    # 12. SEC Form D: US private share sales, usually filed before any press
+    form_d_cfg = sources_cfg.get("sec_form_d", {})
+    if _SRC["sec_form_d"] and not dry_run and form_d_cfg.get("enabled"):
+        _run_source("SEC Form D", _SRC["sec_form_d"], source_counts, all_candidates,
+                     terms=form_d_cfg.get("terms"), days_back=form_d_cfg.get("days_back", 14),
+                     min_sold=float(form_d_cfg.get("min_sold_usd", 2_000_000)))
+    else:
+        print(f"\n  [SEC Form D] Skipped")
+
+    # 13. Investor portfolio pages: what is listed now that was not last week
+    pages = sources_cfg.get("investor_tracking", {}).get("portfolio_pages") or []
+    if _SRC["portfolio"] and not dry_run and pages:
+        _run_source("Investor portfolios", _SRC["portfolio"], source_counts, all_candidates, pages=pages)
+    else:
+        print(f"\n  [Investor portfolios] Skipped")
+
+    # Filings by companies already on the map go to the review file, not the candidate list.
+    if not dry_run and sources_cfg.get("filings", {}).get("enabled", True):
+        print(f"\n  [Filings] Checking tracked companies...")
+        try:
+            from agents.scout.filings import check_tracked
+            check_tracked()
+        except Exception as e:
+            print(f"  → Failed ({e})")
+
     raw_count = len(all_candidates)
     print(f"\n  ┌─────────────────────────────────")
     print(f"  │ Total raw candidates: {raw_count}")
@@ -310,7 +349,8 @@ def run_scout(
     # --- Evaluate ---
     print(f"\n[3/5] Evaluating {len(deduped)} candidates...")
     scout_cfg = config.get("scout", {})
-    shortlist = deduped if dry_run else triage(deduped, config, keep=scout_cfg.get("max_evaluate", 15))
+    shortlist = deduped if dry_run else triage(deduped, config, keep=scout_cfg.get("max_evaluate", 15),
+                                               per_sector=scout_cfg.get("min_per_sector", 2))
     evaluations = [] if dry_run else evaluate_batch(shortlist, config)
     if dry_run:
         print("  [DRY RUN] Skipped")
