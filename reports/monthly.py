@@ -172,6 +172,8 @@ def week_bars(editions: list, w: int = 660, h: int = 104) -> str:
 def strip(sectors: list, live: list, exits: list, w: int = 660, row: int = 46) -> str:
     """One row per orbit, each company a dot by capital raised on a log scale."""
     x0, x1, top = 96, w - 16, 14
+    if len(sectors) > 6:  # keep the capital page to one sheet as orbits are added
+        row = max(34, round(row * 6 / len(sectors)) - 2)
     h = top + row * len(sectors) + 30
     out = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="Capital raised by company, one row per orbit, log scale">']
     for v, lab in ((1, "$1M"), (10, "$10M"), (100, "$100M"), (1000, "$1B")):
@@ -198,6 +200,8 @@ def strip(sectors: list, live: list, exits: list, w: int = 660, row: int = 46) -
 
 def hbars(rows: list[tuple[str, float, str, str]], w: int = 320, row: int = 26, label_w: int = 112) -> str:
     """Horizontal bars from zero: (label, value, value label, colour)."""
+    if len(rows) > 6:
+        row = max(20, round(row * 6 / len(rows)))
     h = row * len(rows) + 4
     top = max(v for _, v, _, _ in rows) or 1
     x0, x1 = label_w, w - 64

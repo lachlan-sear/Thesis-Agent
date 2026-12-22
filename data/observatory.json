@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T10:46:45+00:00",
+  "generatedAt": "2026-12-22T11:23:19+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -59,6 +59,14 @@
         "outside_thesis": null
       },
       {
+        "id": "media",
+        "name": "Media, music and film",
+        "short": "Media",
+        "description": "Generative voice, music, video and film. Here the permission is the licence: labels, studios, estates and unions decide which models are allowed to ship, and who gets paid when they do.",
+        "color": "#6E7A22",
+        "outside_thesis": null
+      },
+      {
         "id": "beyond",
         "name": "Beyond the thesis",
         "short": "Beyond",
@@ -81,9 +89,9 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 9,
+    "applied": 18,
     "held": 1,
-    "note": "Seven companies, a sixth orbit and the record of acquisitions were added by hand on 21 and 22 December."
+    "note": "Fifteen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
   },
   "changes": [
     {
@@ -136,7 +144,7 @@
     },
     {
       "company": "Higgsfield",
-      "sector": "beyond",
+      "sector": "media",
       "kind": "added",
       "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
       "date": "2026-12",
@@ -146,17 +154,89 @@
       "company": "Beyond the thesis",
       "sector": "beyond",
       "kind": "update",
-      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
+      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way",
       "date": "2026-12",
       "source": null
     },
     {
       "company": "Melotech",
-      "sector": "beyond",
+      "sector": "media",
       "kind": "added",
       "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
       "date": "2026-12",
       "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb"
+    },
+    {
+      "company": "Media, music and film",
+      "sector": "media",
+      "kind": "update",
+      "headline": "New orbit: Media, music and film, where the permission is the licence (10 companies)",
+      "date": "2026-12",
+      "source": null
+    },
+    {
+      "company": "ElevenLabs",
+      "sector": "media",
+      "kind": "added",
+      "headline": "ElevenLabs joins the map: AI voice and dubbing, after a $500M Series D at $11B in February and a share sale at $22B in September",
+      "date": "2026-12",
+      "source": "https://elevenlabs.io/blog/series-d"
+    },
+    {
+      "company": "Suno",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Suno joins the map: AI music, licensed by Warner, after a $400M Series D at $5.4B in June",
+      "date": "2026-12",
+      "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/"
+    },
+    {
+      "company": "Runway",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Runway joins the map: AI video for film and advertising, after a $315M Series E at $5.3B in February",
+      "date": "2026-12",
+      "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
+    },
+    {
+      "company": "Synthesia",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Synthesia joins the map: AI avatar video, after a $200M Series E at $4B in January",
+      "date": "2026-12",
+      "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
+    },
+    {
+      "company": "Luma AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Luma AI joins the map: image and video models for studios, with about $1.06B raised",
+      "date": "2026-12",
+      "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/"
+    },
+    {
+      "company": "Moonvalley",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Moonvalley joins the map: a video model for filmmakers trained only on licensed footage, with $154M raised",
+      "date": "2026-12",
+      "source": "https://www.businesswire.com/news/home/20250714518340/en"
+    },
+    {
+      "company": "Klay Vision",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Klay Vision joins the map: the first AI music company licensed by all three major labels",
+      "date": "2026-12",
+      "source": "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay"
+    },
+    {
+      "company": "Vermillio",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
+      "date": "2026-12",
+      "source": "https://www.businesswire.com/news/home/20250228026074/en"
     }
   ],
   "editions": [
@@ -165,7 +245,7 @@
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 9,
+      "applied": 18,
       "held": 1,
       "headlines": [
         "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
@@ -336,7 +416,7 @@
     },
     {
       "company": "Higgsfield",
-      "sector": "beyond",
+      "sector": "media",
       "kind": "added",
       "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
       "date": "2026-12",
@@ -347,18 +427,99 @@
       "company": "Beyond the thesis",
       "sector": "beyond",
       "kind": "update",
-      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
+      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way",
       "date": "2026-12",
       "source": null,
       "edition": "2026-12-21"
     },
     {
       "company": "Melotech",
-      "sector": "beyond",
+      "sector": "media",
       "kind": "added",
       "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
       "date": "2026-12",
       "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Media, music and film",
+      "sector": "media",
+      "kind": "update",
+      "headline": "New orbit: Media, music and film, where the permission is the licence (10 companies)",
+      "date": "2026-12",
+      "source": null,
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "ElevenLabs",
+      "sector": "media",
+      "kind": "added",
+      "headline": "ElevenLabs joins the map: AI voice and dubbing, after a $500M Series D at $11B in February and a share sale at $22B in September",
+      "date": "2026-12",
+      "source": "https://elevenlabs.io/blog/series-d",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Suno",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Suno joins the map: AI music, licensed by Warner, after a $400M Series D at $5.4B in June",
+      "date": "2026-12",
+      "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Runway",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Runway joins the map: AI video for film and advertising, after a $315M Series E at $5.3B in February",
+      "date": "2026-12",
+      "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Synthesia",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Synthesia joins the map: AI avatar video, after a $200M Series E at $4B in January",
+      "date": "2026-12",
+      "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Luma AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Luma AI joins the map: image and video models for studios, with about $1.06B raised",
+      "date": "2026-12",
+      "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Moonvalley",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Moonvalley joins the map: a video model for filmmakers trained only on licensed footage, with $154M raised",
+      "date": "2026-12",
+      "source": "https://www.businesswire.com/news/home/20250714518340/en",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Klay Vision",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Klay Vision joins the map: the first AI music company licensed by all three major labels",
+      "date": "2026-12",
+      "source": "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Vermillio",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
+      "date": "2026-12",
+      "source": "https://www.businesswire.com/news/home/20250228026074/en",
       "edition": "2026-12-21"
     },
     {
@@ -484,7 +645,7 @@
       "month": "2026-12",
       "through": "2026-12-21",
       "pages": 14,
-      "built": "2026-12-21"
+      "built": "2026-12-22"
     },
     {
       "month": "2026-11",
@@ -2483,7 +2644,7 @@
         "Higgsfield AI"
       ],
       "website": "https://higgsfield.ai",
-      "sector": "beyond",
+      "sector": "media",
       "description": "AI video and image generation platform for creators and marketing teams",
       "geo": "San Francisco, US",
       "founded": 2023,
@@ -2529,7 +2690,7 @@
         "MeloTech"
       ],
       "website": "https://www.melotech.ai",
-      "sector": "beyond",
+      "sector": "media",
       "description": "Generative AI media company that makes and distributes its own music, video and consumer apps",
       "geo": "Berlin, DE",
       "founded": 2023,
@@ -2555,6 +2716,342 @@
       "sources": [
         "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb",
         "https://www.choppingblock.ai/companies/melotech"
+      ]
+    },
+    {
+      "id": 51,
+      "aliases": [
+        "Eleven Labs"
+      ],
+      "founded": 2022,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "name": "ElevenLabs",
+      "website": "https://elevenlabs.io",
+      "description": "AI voice models, dubbing and voice agents, with licensed voices and a licensed music model",
+      "geo": "London, UK",
+      "stage": "Series D",
+      "raised": "$781M",
+      "raisedUsdM": 781.0,
+      "investors": [
+        "Sequoia Capital",
+        "Andreessen Horowitz",
+        "ICONIQ",
+        "NVentures"
+      ],
+      "lastRound": {
+        "round": "Series D",
+        "amount": "$500M",
+        "date": "2026-02",
+        "leads": "Sequoia Capital",
+        "valuation": "$11B",
+        "source": "https://elevenlabs.io/blog/series-d"
+      },
+      "note": "Raised a $500M Series D at $11B led by Sequoia (Feb 2026). A sale of existing shares in September 2026 priced it at $22B; Bloomberg reported early talks for a 2027 round at $33B.",
+      "sources": [
+        "https://elevenlabs.io/blog/series-d",
+        "https://www.bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value"
+      ]
+    },
+    {
+      "id": 52,
+      "aliases": [],
+      "founded": 2022,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "name": "Suno",
+      "website": "https://suno.com",
+      "description": "AI music generation platform, moving from litigation to licensed models with the major labels",
+      "geo": "Cambridge, US",
+      "stage": "Series D",
+      "raised": "$775M+",
+      "raisedUsdM": 775.0,
+      "investors": [
+        "Bond Capital",
+        "IVP",
+        "Forerunner",
+        "Union Square Ventures",
+        "Alkeon",
+        "Menlo Ventures",
+        "Lightspeed",
+        "Matrix"
+      ],
+      "lastRound": {
+        "round": "Series D",
+        "amount": "$400M",
+        "date": "2026-06",
+        "leads": "Bond Capital",
+        "valuation": "$5.4B",
+        "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/"
+      },
+      "note": "Raised a $400M Series D at $5.4B led by Bond Capital (Jun 2026), more than double its November 2025 valuation. Licensed by Warner Music after a settlement; Universal and Sony were still suing at the time of the round.",
+      "sources": [
+        "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/",
+        "https://musically.com/2026/06/04/suno-raises-400m-funding-and-teases-its-first-licensed-model/"
+      ]
+    },
+    {
+      "id": 53,
+      "aliases": [
+        "Runway AI",
+        "RunwayML"
+      ],
+      "founded": 2018,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "name": "Runway",
+      "website": "https://runwayml.com",
+      "description": "AI video generation models and tools for film, advertising and production teams",
+      "geo": "New York, US",
+      "stage": "Series E",
+      "raised": "$860M",
+      "raisedUsdM": 860.0,
+      "investors": [
+        "General Atlantic",
+        "Nvidia",
+        "Fidelity",
+        "AllianceBernstein",
+        "Mirae Asset",
+        "Adobe Ventures",
+        "AMD Ventures",
+        "Felicis"
+      ],
+      "lastRound": {
+        "round": "Series E",
+        "amount": "$315M",
+        "date": "2026-02",
+        "leads": "General Atlantic",
+        "valuation": "$5.3B",
+        "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
+      },
+      "note": "Raised a $315M Series E at $5.3B led by General Atlantic (Feb 2026), up from about $3.3B at its Series D in April 2025; $860M raised in total.",
+      "sources": [
+        "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/",
+        "https://news.crunchbase.com/?p=93107"
+      ]
+    },
+    {
+      "id": 54,
+      "aliases": [],
+      "founded": 2017,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "medium",
+      "raisedBasis": "total",
+      "name": "Synthesia",
+      "website": "https://www.synthesia.io",
+      "description": "AI avatar video platform for corporate training and communications, built on consented likenesses",
+      "geo": "London, UK",
+      "stage": "Series E",
+      "raised": "$500M+",
+      "raisedUsdM": 500.0,
+      "investors": [
+        "GV",
+        "Kleiner Perkins",
+        "Accel",
+        "NEA",
+        "NVentures",
+        "Evantic",
+        "Hedosophia",
+        "Air Street Capital"
+      ],
+      "lastRound": {
+        "round": "Series E",
+        "amount": "$200M",
+        "date": "2026-01",
+        "leads": "GV",
+        "valuation": "$4B",
+        "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
+      },
+      "note": "Raised a $200M Series E at $4B led by GV (Jan 2026), up from $2.1B a year earlier. Reports of the total raised differ; more than $500M is the figure most carry.",
+      "sources": [
+        "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
+        "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in"
+      ]
+    },
+    {
+      "id": 55,
+      "aliases": [
+        "Luma",
+        "Luma Labs"
+      ],
+      "founded": 2021,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "name": "Luma AI",
+      "website": "https://lumalabs.ai",
+      "description": "Image and video generation models and creative agents for studios and advertising agencies",
+      "geo": "Palo Alto, US",
+      "stage": "Series C",
+      "raised": "$1.06B",
+      "raisedUsdM": 1060.0,
+      "investors": [
+        "HUMAIN",
+        "Andreessen Horowitz",
+        "AMD Ventures",
+        "Amazon",
+        "Amplify Partners",
+        "Matrix Partners"
+      ],
+      "lastRound": {
+        "round": "Series C",
+        "amount": "$900M",
+        "date": "2025-11",
+        "leads": "HUMAIN",
+        "valuation": "$4B",
+        "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/"
+      },
+      "note": "Raised a $900M Series C led by HUMAIN at about $4B (Nov 2025); about $1.06B raised in total. A later round at a higher valuation has been reported but not announced.",
+      "sources": [
+        "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/",
+        "https://www.emarketer.com/content/marketers--shift-ai-video-powers-luma-s--4-billion-valuation"
+      ]
+    },
+    {
+      "id": 56,
+      "aliases": [
+        "Moonvalley AI"
+      ],
+      "founded": 2023,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "name": "Moonvalley",
+      "website": "https://www.moonvalley.com",
+      "description": "Video generation model for filmmakers trained only on licensed footage",
+      "geo": "Toronto, Canada",
+      "stage": "Venture",
+      "raised": "$154M",
+      "raisedUsdM": 154.0,
+      "investors": [
+        "General Catalyst",
+        "Khosla Ventures",
+        "Bessemer Venture Partners",
+        "CAA",
+        "Comcast Ventures",
+        "CoreWeave",
+        "Y Combinator"
+      ],
+      "lastRound": {
+        "round": "Venture round",
+        "amount": "$84M",
+        "date": "2025-07",
+        "leads": "General Catalyst",
+        "valuation": null,
+        "source": "https://www.businesswire.com/news/home/20250714518340/en"
+      },
+      "note": "Raised $84M led by General Catalyst with CAA, Comcast Ventures and CoreWeave (Jul 2025), taking the total to $154M. Its Marey model is trained only on owned or licensed footage.",
+      "sources": [
+        "https://www.businesswire.com/news/home/20250714518340/en",
+        "https://www.thewrap.com/moonvalley-ai-funding-caa-comcast-ventures/"
+      ]
+    },
+    {
+      "id": 57,
+      "aliases": [
+        "KLAY",
+        "Klay"
+      ],
+      "founded": null,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "medium",
+      "raisedBasis": null,
+      "name": "Klay Vision",
+      "website": "https://www.klay.vision",
+      "description": "Interactive music streaming built on a music model licensed by all three major labels",
+      "geo": "Los Angeles, US",
+      "stage": "Undisclosed",
+      "raised": null,
+      "raisedUsdM": null,
+      "investors": [],
+      "lastRound": null,
+      "note": "The first AI music company licensed by Universal, Sony and Warner and their publishing arms (Nov 2025); its model is trained only on licensed music. No funding figure is disclosed.",
+      "sources": [
+        "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay",
+        "https://www.bloomberg.com/news/articles/2025-11-20/major-music-labels-strike-deals-with-new-ai-streaming-service"
+      ]
+    },
+    {
+      "id": 58,
+      "aliases": [],
+      "founded": 2020,
+      "exit": null,
+      "status": "tracking",
+      "writeUp": null,
+      "sector": "media",
+      "dateAdded": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedBy": "manual",
+      "confidence": "high",
+      "raisedBasis": "total",
+      "name": "Vermillio",
+      "website": "https://vermill.io",
+      "description": "Licensing and protection platform that tracks and licenses name, image, likeness and IP in AI content",
+      "geo": "Chicago, US",
+      "stage": "Series A",
+      "raised": "$16M",
+      "raisedUsdM": 16.0,
+      "investors": [
+        "Sony Music",
+        "DNS Capital"
+      ],
+      "lastRound": {
+        "round": "Series A",
+        "amount": "$16M",
+        "date": "2025-03",
+        "leads": "Sony Music and DNS Capital",
+        "valuation": null,
+        "source": "https://www.businesswire.com/news/home/20250228026074/en"
+      },
+      "note": "Raised a $16M Series A co-led by Sony Music and DNS Capital (Mar 2025), Sony Music's first investment in AI licensing. Clients include Sony Pictures, Sony Music and WME.",
+      "sources": [
+        "https://www.businesswire.com/news/home/20250228026074/en",
+        "https://www.axios.com/2025/03/03/vermillio-ai-rights-licensing-sony-music"
       ]
     }
   ],

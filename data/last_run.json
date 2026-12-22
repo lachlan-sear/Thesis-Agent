@@ -53,7 +53,7 @@
     },
     {
       "company": "Higgsfield",
-      "sector": "beyond",
+      "sector": "media",
       "kind": "added",
       "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
       "date": "2026-12",
@@ -63,19 +63,91 @@
       "company": "Beyond the thesis",
       "sector": "beyond",
       "kind": "update",
-      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way (3 companies)",
+      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way",
       "date": "2026-12",
       "source": null
     },
     {
       "company": "Melotech",
-      "sector": "beyond",
+      "sector": "media",
       "kind": "added",
       "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
       "date": "2026-12",
       "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb"
+    },
+    {
+      "company": "Media, music and film",
+      "sector": "media",
+      "kind": "update",
+      "headline": "New orbit: Media, music and film, where the permission is the licence (10 companies)",
+      "date": "2026-12",
+      "source": null
+    },
+    {
+      "company": "ElevenLabs",
+      "sector": "media",
+      "kind": "added",
+      "headline": "ElevenLabs joins the map: AI voice and dubbing, after a $500M Series D at $11B in February and a share sale at $22B in September",
+      "date": "2026-12",
+      "source": "https://elevenlabs.io/blog/series-d"
+    },
+    {
+      "company": "Suno",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Suno joins the map: AI music, licensed by Warner, after a $400M Series D at $5.4B in June",
+      "date": "2026-12",
+      "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/"
+    },
+    {
+      "company": "Runway",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Runway joins the map: AI video for film and advertising, after a $315M Series E at $5.3B in February",
+      "date": "2026-12",
+      "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
+    },
+    {
+      "company": "Synthesia",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Synthesia joins the map: AI avatar video, after a $200M Series E at $4B in January",
+      "date": "2026-12",
+      "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
+    },
+    {
+      "company": "Luma AI",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Luma AI joins the map: image and video models for studios, with about $1.06B raised",
+      "date": "2026-12",
+      "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/"
+    },
+    {
+      "company": "Moonvalley",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Moonvalley joins the map: a video model for filmmakers trained only on licensed footage, with $154M raised",
+      "date": "2026-12",
+      "source": "https://www.businesswire.com/news/home/20250714518340/en"
+    },
+    {
+      "company": "Klay Vision",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Klay Vision joins the map: the first AI music company licensed by all three major labels",
+      "date": "2026-12",
+      "source": "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay"
+    },
+    {
+      "company": "Vermillio",
+      "sector": "media",
+      "kind": "added",
+      "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
+      "date": "2026-12",
+      "source": "https://www.businesswire.com/news/home/20250228026074/en"
     }
   ],
   "held": 1,
-  "note": "Seven companies, a sixth orbit and the record of acquisitions were added by hand on 21 and 22 December."
+  "note": "Fifteen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December."
 }

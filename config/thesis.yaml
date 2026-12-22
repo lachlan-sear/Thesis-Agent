@@ -72,6 +72,15 @@ thesis:
         bankers whose sign-off grants the permission are now the ones
         teaching the models.
       keywords: ["AI training data", "expert data", "RL environments", "reinforcement learning environments", "AI data labelling", "model evaluation", "human data"]
+    - id: media
+      name: "Media, music and film"
+      short: "Media"
+      color: "#6E7A22"
+      description: >
+        Generative voice, music, video and film. Here the permission is the
+        licence: labels, studios, estates and unions decide which models are
+        allowed to ship, and who gets paid when they do.
+      keywords: ["generative video", "AI music", "AI film production", "voice AI", "AI dubbing", "likeness licensing", "music rights", "licensed training data", "AI animation"]
     - id: beyond
       name: "Beyond the thesis"
       short: "Beyond"
@@ -86,7 +95,7 @@ thesis:
   target_verticals:
     primary: ["healthcare", "legal", "defence and dual-use", "robotics and autonomy"]
     secondary: ["tax and accounting", "financial services compliance", "veterinary", "dental", "autonomous shipping"]
-    emerging: ["expert training data and RL environments", "AI assurance and evaluation", "AI security", "software-defined manufacturing", "counter-drone systems"]
+    emerging: ["licensed generative media (voice, music, video, film)", "expert training data and RL environments", "AI assurance and evaluation", "AI security", "software-defined manufacturing", "counter-drone systems"]
 
   signals_positive:
     - "Holds or is pursuing a licence, certification, accreditation or approved-supplier status competitors must repeat"
