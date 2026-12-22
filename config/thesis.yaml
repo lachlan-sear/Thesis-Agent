@@ -349,7 +349,14 @@ sources:
 # The weekly refresh: what gets checked and how strictly.
 scout:
   auto_add: true       # the strongest finds join the map as pending; false keeps everything in the inbox
-  add_threshold: 7.5   # composite score, out of 10, a candidate needs to join on its own
+  # The bar for joining the map on its own. Set from `python main.py calibrate`
+  # (22 Dec 2026): 18 companies already on the map, scored on the same thin
+  # inputs a new lead gets, ran from 2.9 to 7.5 with a median of 5.5 and an
+  # upper quartile of 6.2. So a newcomer must outscore three-quarters of the
+  # existing map, and the evaluator must itself say "track".
+  add_threshold: 6.2
+  require_track: true
+  enrich_threshold: 6.2
   max_add: 2           # at most this many join per run
   max_evaluate: 18
   min_per_sector: 2    # every in-thesis orbit gets at least this many places on the evaluation shortlist

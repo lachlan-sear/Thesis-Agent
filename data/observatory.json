@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T22:32:07+00:00",
+  "generatedAt": "2026-12-22T22:45:15+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
     "coreBelief": "The next durable AI companies sell into markets where the bottleneck is permission, not the model. In regulated industries that permission is certification, liability and a buyer's trust; in physical AI it is the safety case, procurement and real-world data that cannot be scraped. The moats are the same in both: compliance work competitors must repeat, proprietary operating data, and slow buyers whose switching costs run for a decade. Both have to pass through the same layer that grants the permission: evaluation, security, simulation and certification. And before any of it, the models have to be taught the work by the people who already hold the permission. In media the permission is the licence: labels, studios and estates decide which models may ship.",
-    "updated": "2026-10-13",
+    "updated": "2026-12-22",
     "stage": "Seed to Series A",
     "geography": {
       "primary": [
@@ -678,7 +678,7 @@
     {
       "month": "2026-12",
       "through": "2026-12-21",
-      "pages": 15,
+      "pages": 16,
       "built": "2026-12-22"
     },
     {
@@ -3211,6 +3211,66 @@
     }
   ],
   "heldForReview": 3,
+  "calls": [
+    {
+      "id": "wexler-memo",
+      "date": "2025-12",
+      "dated": "author",
+      "title": "Wexler: vertical AI in legal, before the consolidation",
+      "company": "Wexler",
+      "sector": "regulated",
+      "call": "An investment memo on Wexler (litigation fact-intelligence AI, London), written in December 2025 and shared with a venture investor on 24 February 2026 as a second example of the vertical-AI-in-legal thesis.",
+      "status": "played out",
+      "outcome": {
+        "date": "2026-07-29",
+        "text": "Legora announced it was acquiring Wexler, its fifth acquisition of 2026. Terms were not disclosed.",
+        "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
+      },
+      "caveat": "One company and one memo. The memo is dated by its author, not by a public record, and the outcome was not his doing."
+    },
+    {
+      "id": "data-orbit",
+      "date": "2026-10-21",
+      "dated": "public record",
+      "title": "Training data and evals is its own orbit, not a service line",
+      "company": null,
+      "sector": "data",
+      "call": "Added to the map as a fifth orbit on 21 October 2026: the professionals whose sign-off grants the permission are now the ones teaching the models, so the companies that organise them hold a position the labs cannot scrape.",
+      "status": "early support",
+      "outcome": {
+        "date": "2026-11",
+        "text": "Mercor raised $750M (Series D) at a $20B valuation in November 2026.",
+        "source": "https://www.mercor.com/blog/series-d/"
+      },
+      "caveat": "One round is support, not proof. The test is whether these companies keep their margins as the labs bring the work in-house."
+    },
+    {
+      "id": "media-orbit",
+      "date": "2026-12-22",
+      "dated": "public record",
+      "title": "In media, the licence is the moat",
+      "company": null,
+      "sector": "media",
+      "call": "Added to the map as an orbit on 22 December 2026: the generative media companies that last will be the ones the rights holders have licensed, because labels, studios and estates decide which models may ship.",
+      "status": "open",
+      "outcome": null,
+      "caveat": "It is wrong if an unlicensed model wins a major market without settling, or if the courts make the licence unnecessary."
+    }
+  ],
+  "scout": {
+    "autoAdd": true,
+    "addThreshold": 6.2,
+    "requireTrack": true,
+    "calibration": {
+      "date": "2026-12-22",
+      "n": 18,
+      "min": 2.9,
+      "lowerQuartile": 4.2,
+      "median": 5.5,
+      "upperQuartile": 6.2,
+      "max": 7.5
+    }
+  },
   "audit": {
     "date": "2026-12-21",
     "passed": 34,

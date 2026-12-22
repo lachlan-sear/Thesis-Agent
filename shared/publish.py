@@ -98,6 +98,13 @@ def build(config: dict | None = None) -> dict:
         "companies": companies,
         "candidates": candidates,
         "heldForReview": len(_read(REVIEW, [])),
+        "calls": [c for c in _read(DATA / "calls.json", []) if (c.get("company") or "").lower() not in hidden],
+        "scout": {
+            "autoAdd": bool(config.get("scout", {}).get("auto_add")),
+            "addThreshold": config.get("scout", {}).get("add_threshold"),
+            "requireTrack": bool(config.get("scout", {}).get("require_track")),
+            "calibration": (lambda c: c and {k: c.get(k) for k in ("date", "n", "min", "lowerQuartile", "median", "upperQuartile", "max")})(_read(DATA / "calibration.json", None)),
+        },
         "audit": _read(DATA / "source_audit.json", None),
         "method": {
             "schedule": config.get("scheduling", {}).get("weekly", "Weekly"),

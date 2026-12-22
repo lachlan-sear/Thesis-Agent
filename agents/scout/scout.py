@@ -164,6 +164,8 @@ def join_map(enriched: list, raw: list, config: dict, today: str) -> list[dict]:
         sector = _sector_for(co, ev, config)
         if ev.composite_score < threshold or not sector or co.name.lower().strip() in known:
             continue
+        if cfg.get("require_track", False) and getattr(getattr(ev, "action", None), "value", getattr(ev, "action", "")) != "track":
+            continue  # a high score the evaluator itself would only watch stays in the inbox
         src = by_raw.get(co.name.lower())
         link = (src.source_url if src else None) or co.url
         companies.append({
@@ -362,6 +364,7 @@ def run_scout(
         _save_seen({e.company_name.lower().strip() for e in evaluations})
 
     # --- Enrich ---
+    enrich_threshold = float(config.get("scout", {}).get("enrich_threshold", enrich_threshold))
     high_scoring = [e for e in evaluations if e.composite_score >= enrich_threshold]
     print(f"\n[4/5] Enriching {len(high_scoring)} companies scoring {enrich_threshold}+...")
 

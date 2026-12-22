@@ -485,3 +485,29 @@ def test_portfolio_diff_baseline_then_new(tmp_path):
     redesign = "".join(link(f"other{i}.io", f"O{i}") for i in range(20))
     assert p.scan_portfolios(page, state, today="2026-12-29", fetch=lambda u: redesign) == []
     assert p.site("https://www.foo.co.uk/x") == "foo.co.uk"
+
+
+def test_join_needs_the_evaluators_own_track_when_required(sandbox):
+    from types import SimpleNamespace as NS
+    from agents.scout import scout
+    from shared.models import Action
+    from shared import tracker
+    config = {"thesis": {"sectors": [{"id": "media", "name": "Media, music and film", "short": "Media", "description": "voice music video film"}]},
+              "scout": {"auto_add": True, "add_threshold": 6.2, "max_add": 2, "require_track": True}}
+    mk = lambda name, score, action: NS(name=name, url=None, vertical="x", description="d", geography=None,
+                                        evaluation=NS(composite_score=score, one_liner="d", sector="media", action=action))
+    before = len(tracker.load())
+    added = scout.join_map([mk("Watched", 6.9, Action.WATCH), mk("Tracked", 6.4, Action.TRACK), mk("Low", 6.0, Action.TRACK)],
+                           [], config, "2026-12-29")
+    assert [a["company"] for a in added] == ["Tracked"]
+    assert len(tracker.load()) == before + 1
+
+
+def test_published_data_carries_calls_and_the_bar():
+    from shared import publish
+    out = publish.build()
+    assert out["scout"]["addThreshold"] == 6.2 and out["scout"]["requireTrack"] is True
+    assert [c["id"] for c in out["calls"]][:1] == ["wexler-memo"]
+    for c in out["calls"]:
+        assert c["status"] in ("open", "early support", "played out", "wrong") and c["caveat"]
+        assert c["outcome"] is None or c["outcome"]["source"]

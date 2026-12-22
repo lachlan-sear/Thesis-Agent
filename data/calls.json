@@ -1,0 +1,46 @@
+[
+  {
+    "id": "wexler-memo",
+    "date": "2025-12",
+    "dated": "author",
+    "title": "Wexler: vertical AI in legal, before the consolidation",
+    "company": "Wexler",
+    "sector": "regulated",
+    "call": "An investment memo on Wexler (litigation fact-intelligence AI, London), written in December 2025 and shared with a venture investor on 24 February 2026 as a second example of the vertical-AI-in-legal thesis.",
+    "status": "played out",
+    "outcome": {
+      "date": "2026-07-29",
+      "text": "Legora announced it was acquiring Wexler, its fifth acquisition of 2026. Terms were not disclosed.",
+      "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
+    },
+    "caveat": "One company and one memo. The memo is dated by its author, not by a public record, and the outcome was not his doing."
+  },
+  {
+    "id": "data-orbit",
+    "date": "2026-10-21",
+    "dated": "public record",
+    "title": "Training data and evals is its own orbit, not a service line",
+    "company": null,
+    "sector": "data",
+    "call": "Added to the map as a fifth orbit on 21 October 2026: the professionals whose sign-off grants the permission are now the ones teaching the models, so the companies that organise them hold a position the labs cannot scrape.",
+    "status": "early support",
+    "outcome": {
+      "date": "2026-11",
+      "text": "Mercor raised $750M (Series D) at a $20B valuation in November 2026.",
+      "source": "https://www.mercor.com/blog/series-d/"
+    },
+    "caveat": "One round is support, not proof. The test is whether these companies keep their margins as the labs bring the work in-house."
+  },
+  {
+    "id": "media-orbit",
+    "date": "2026-12-22",
+    "dated": "public record",
+    "title": "In media, the licence is the moat",
+    "company": null,
+    "sector": "media",
+    "call": "Added to the map as an orbit on 22 December 2026: the generative media companies that last will be the ones the rights holders have licensed, because labels, studios and estates decide which models may ship.",
+    "status": "open",
+    "outcome": null,
+    "caveat": "It is wrong if an unlicensed model wins a major market without settling, or if the courts make the licence unnecessary."
+  }
+]
