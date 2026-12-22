@@ -176,11 +176,19 @@ Return ONLY valid JSON matching this schema:
             "growth": Stage.GROWTH,
         }
 
+        def known(value, fallback=None):
+            """The parser writes "Not found" for a gap; treat that as no answer."""
+            if isinstance(value, str) and value.strip().lower() in ("", "not found", "unknown", "n/a", "none"):
+                return fallback
+            return value if value is not None else fallback
+
+        found_url = known(result.get("url"))
         return EnrichedCompany(
-            name=result.get("name", name),
-            url=result.get("url", url),
-            description=result.get("description", evaluation.one_liner),
-            vertical=result.get("vertical", "Unknown"),
+            # The candidate's own name always stands: the research can fill gaps but never rename it.
+            name=name,
+            url=found_url if isinstance(found_url, str) and found_url.startswith("http") else url,
+            description=known(result.get("description"), evaluation.one_liner),
+            vertical=known(result.get("vertical"), "Unknown"),
             stage=stage_map.get(result.get("stage", ""), Stage.UNKNOWN),
             geography=result.get("geography"),
             founded=result.get("founded"),

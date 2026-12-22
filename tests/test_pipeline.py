@@ -355,3 +355,23 @@ def test_a_prompt_with_json_braces_survives_the_query_substitution():
             return "ok", []
     out = C().search_and_summarise("Acme", prompt_template='Research {query}. Return {"name": "string"}')
     assert out == "ok" and seen["prompt"] == 'Research Acme. Return {"name": "string"}'
+
+
+def test_enrichment_never_renames_a_candidate(monkeypatch):
+    """A parser answer of "Not found" must not replace the candidate's name or sector."""
+    from agents.scout import enricher
+    from shared.models import Evaluation
+
+    class Fake:
+        def search_and_summarise(self, **_):
+            return "thin research"
+        def complete_json(self, **_):
+            return {"name": "Not found", "url": "Not found", "vertical": "Not found", "description": "Not found"}
+
+    monkeypatch.setattr(enricher, "get_client", lambda: Fake())
+    ev = Evaluation.model_construct(company_name="Acme Robotics", one_liner="Robots for ports", composite_score=6.0)
+    out = enricher.enrich_company("Acme Robotics", "https://acme.example", ev)
+    assert out.name == "Acme Robotics"
+    assert out.url == "https://acme.example"
+    assert out.vertical == "Unknown"
+    assert out.description == "Robots for ports"

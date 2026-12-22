@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-22",
-    "name": "Not found",
+    "name": "Frankenburg Technologies",
     "tier": "watch",
     "score": 6.2,
-    "sector": "Not found",
+    "sector": "Defence: air-defence interceptors",
     "oneLiner": "Estonian defence company building missile and air-defence interceptors for mass production, with a state-manufacturer partnership in Poland, which matters because European air-defence demand is rising and the entry barrier is qualification, not software.",
     "bull": "A PGZ partnership plus a €30M Series A positions Frankenburg to become a qualified European interceptor supplier while air-defence spend is rising. Once certified and in production, the approval barrier and state-customer switching costs could be very durable.",
     "bear": "This is a hardware-capital-intensive missile business with no visible software margin or proprietary operating data, which runs against the thesis's core signals. Mass production and certification could require far more capital than a Series A covers, and state procurement cycles are slow and politically exposed.",
@@ -14,10 +14,10 @@
   },
   {
     "date": "2026-12-22",
-    "name": "Not found",
+    "name": "OASYS NOW",
     "tier": "watch",
     "score": 6.1,
-    "sector": "Not found",
+    "sector": "Regulated: clinical data access",
     "oneLiner": "OASYS NOW lets hospitals extract insights from patient records without identifiable data leaving the building, addressing the privacy barrier that keeps clinical data locked away from analysis.",
     "bull": "If hospitals adopt the approach as the default route to using their own records for research and operations, the company becomes the governed access layer for European clinical data. That position is hard to replicate because each hospital's approval and onboarding is a multi-year barrier for competitors.",
     "bear": "The source gives no traction, customer, or revenue data, so the claimed hospital adoption cannot be verified. Hospital data governance cycles are slow and often bespoke, and the company may struggle to turn pilots into repeatable contracts.",
