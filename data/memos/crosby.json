@@ -5,19 +5,19 @@
   "date": "2026-12-23",
   "basis": "agent",
   "reviewed": false,
-  "permission": "A law firm must be licensed and carry professional liability, and its clients must trust it with contracts. The RECORD calls Crosby an AI-native law firm but names no licence, regulator approval or insurance. The public record does not say.",
-  "fit": "Regulated vertical AI sold as legal work, not a software seat. An AI-native law firm replaces outsourced legal spend. It sits in the legal vertical, though it is US-based and outside the fund's UK and Europe geography.",
-  "moat": "workflow",
+  "permission": "A buyer needs lawyers who are licensed and carry professional liability, plus the client's approval to let the work run through a new workflow. Crosby operates as a law firm rather than a software vendor. Cooley, a law firm, is among its investors.",
+  "fit": "Crosby is an AI-native law firm that handles contracts end to end. It sells the legal work as an outcome, which replaces outsourced legal service spend rather than adding software seats.",
+  "moat": "regulatory or approval",
   "mustBeTrue": [
-    "Contracts handled end to end generate proprietary matter data that general models and rival firms cannot obtain.",
-    "Clients accept a firm-model provider with liability, so the work keeps recurring rather than moving back to in-house or incumbent firms.",
-    "Margins stay software-like once lawyer review and professional liability costs are included."
+    "Clients accept a firm's AI-run contract work as legal work they can rely on, with liability sitting clearly with the firm.",
+    "Contracts completed for clients build a data set and workflow that improve speed and accuracy for each next matter.",
+    "Margins stay well above those of a traditional firm as volume grows, with lawyer review limited to what is necessary."
   ],
   "questions": [
-    "Which licence or regulatory structure lets Crosby practise, and how long would a competitor take to replicate it? The public record does not say.",
-    "Who are the customers, and how much of the work is billed by outcome rather than hours? The public record does not say.",
-    "Does the $400M valuation leave room for venture returns at Series B?"
+    "Which regulator and professional rules govern how Crosby is structured, and how does it manage liability and insurance?",
+    "Who are the customers, and how much contract volume repeats from each?",
+    "What share of each matter does the model complete before a lawyer reviews it?"
   ],
-  "acquirers": "The RECORD names no acquirer. Plausible buyers are AI-native legal leaders consolidating the category or large law firms and legal platforms seeking AI capability. The RECORD lists Cooley as an investor, but nothing on past acquisitions in this space.",
+  "acquirers": "Large legal technology platforms and AI-native legal leaders that consolidate point tools could want the contract workflow and client base. Law firms and legal service providers seeking AI-run delivery are also plausible buyers.",
   "factsHash": "bab49aecc2395ea9"
 }

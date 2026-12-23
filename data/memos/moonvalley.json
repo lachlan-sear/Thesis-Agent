@@ -5,18 +5,19 @@
   "date": "2026-12-23",
   "basis": "agent",
   "reviewed": false,
-  "permission": "Rights holders (studios, labels, estates, unions) decide which video models may ship. The RECORD shows Marey is trained only on owned or licensed footage. It does not name licensors, licence terms or union agreements.",
-  "fit": "Media sector: a video model for filmmakers built on licensed footage, so the licence is the route to market. CAA and Comcast Ventures are investors. The base is Toronto, outside the UK and Europe focus.",
+  "permission": "Studios, labels, estates and unions decide which video models may ship, so a model needs a licence from rights holders. Moonvalley's Marey model is trained only on owned or licensed footage. CAA and Comcast Ventures are among its investors.",
+  "fit": "Moonvalley builds Marey, a video generation model for filmmakers, trained only on owned or licensed footage. That licensed-only training places it in the media sector, where rights holders' agreement determines which models can be distributed.",
   "moat": "regulatory or approval",
   "mustBeTrue": [
-    "Licensed training data stays legally safe and studios will only buy models trained that way.",
-    "Licences cover broad future use and are hard for rivals to replicate on comparable terms."
+    "Licensed training data stays a requirement for studios and filmmakers, so models trained without it cannot be used in professional production.",
+    "Rights holders keep licensing footage to Moonvalley on terms that let the model improve against better-funded rivals.",
+    "Filmmakers adopt Marey inside production workflows and pay for it at a scale that supports the compute cost."
   ],
   "questions": [
-    "Who are the licensors, what do the licences cover, and when do they expire or renew?",
-    "Is revenue per project, per deployment or per seat, and does it replace production spend?",
-    "The public record does not say."
+    "Which studios, rights holders or productions have signed licences or paid contracts, and on what terms?",
+    "How much of Marey's training footage is owned versus licensed, and how long do the licences run?",
+    "Does usage by filmmakers generate data or feedback that improves the model beyond the licensed footage?"
   ],
-  "acquirers": "The RECORD names no acquirer. Comcast Ventures and CAA are investors, so a studio, media group or talent agency could want a licensed model. The RECORD does not show any prior purchase in the space.",
+  "acquirers": "Studios, talent agencies and media groups that want a licensed video model for production could buy it. CAA and Comcast Ventures are investors, and CoreWeave is an infrastructure investor, so each already has a relationship with the company.",
   "factsHash": "804c97976f006be9"
 }

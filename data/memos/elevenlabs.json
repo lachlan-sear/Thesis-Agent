@@ -5,19 +5,19 @@
   "date": "2026-12-23",
   "basis": "agent",
   "reviewed": false,
-  "permission": "In media the permission is the licence from rights holders: labels, publishers, studios, estates and unions. The RECORD shows licensed voices and a licensed music model. It does not name the licensors, terms or union agreements. The public record does not say how long a competitor would take to replicate them.",
-  "fit": "Media sector, London-based. It sells generative voice, dubbing and voice agents, and the licensed voices and licensed music model place it on the thesis line that licensed models can ship. It is a late-stage category leader, which the map accepts at any stage.",
+  "permission": "Rights holders (labels, publishers, studios, estates and unions) decide which voice and music models may ship, and a buyer needs a licensed model before deploying it. The company offers licensed voices and a licensed music model.",
+  "fit": "ElevenLabs builds AI voice models, dubbing and voice agents, and offers licensed voices and a licensed music model. Its products sit in generative media, where the rights holder's licence determines which models can be distributed.",
   "moat": "network",
   "mustBeTrue": [
-    "Rights holders keep licensing voices and music on terms that competitors without agreements cannot match",
-    "Licensed voice and music supply keeps compounding as the library grows, rather than being matched by rivals or model labs",
-    "Voice agents and dubbing earn recurring enterprise revenue that replaces outsourced production spend, not only seats"
+    "Rights holders keep licensing voices and music to the platform on terms that competitors without those agreements cannot easily match.",
+    "Voice agents and dubbing keep winning enterprise workloads against model providers' own voice offerings.",
+    "Licensed-content relationships compound into a supply of voices and catalogue that attracts both creators and buyers."
   ],
   "questions": [
-    "Who are the licensors, what are the terms and exclusivity, and what share of revenue is paid back to rights holders?",
-    "What does the public record say about revenue, margins or customer concentration? It does not say.",
-    "Can model labs ship comparable voice features on their own roadmaps, and do licences protect against that?"
+    "Which labels, publishers, studios or estates hold licences with the company, and how long do those terms run?",
+    "How is revenue split between voice agents, dubbing, and the licensed music model?",
+    "What share of voice usage runs on licensed voices rather than user-created or cloned ones?"
   ],
-  "acquirers": "The RECORD names no acquirer. At the $22B secondary price, an exit most plausibly runs through an IPO. Strategic buyers would be large platforms needing voice for AI agents, but the RECORD gives no past deals in this space.",
+  "acquirers": "Investors include Sequoia Capital, Andreessen Horowitz, ICONIQ and NVentures. At this scale an IPO is the more natural path than a sale, though large cloud, telecom or contact-centre platforms could want voice agents.",
   "factsHash": "0d3fc7b11018f475"
 }

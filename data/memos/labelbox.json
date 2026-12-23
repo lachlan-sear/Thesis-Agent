@@ -5,18 +5,19 @@
   "date": "2026-12-23",
   "basis": "agent",
   "reviewed": false,
-  "permission": "The buyer needs access to licensed professionals whose judgement is the data, and their consent to teach the model. The RECORD shows Alignerr, a network of expert trainers, and frontier labs as customers. It lists no licence or certification.",
-  "fit": "Sits in the training data and evals orbit: RL environments and evaluations for frontier labs, with experts teaching the models. It is a late-stage leader, and its US base falls outside the UK and Europe geography.",
+  "permission": "A training-data company needs access to licensed professionals whose judgement is the data, and their consent to teach the model. Labelbox runs Alignerr, a network of expert trainers, and supplies RL environments and evaluations to frontier labs.",
+  "fit": "Labelbox builds RL environments and evaluations for frontier labs and runs Alignerr, its network of expert trainers. This is the training data and evals sector, where professional expertise is turned into data that teaches and tests models.",
   "moat": "network",
   "mustBeTrue": [
-    "Alignerr's expert network stays hard to replicate and experts keep choosing to work through it rather than directly for labs",
-    "Environments and evaluations stay a purchased service as frontier labs build more of this capability in-house"
+    "Alignerr keeps attracting and retaining experts whose judgement labs cannot source elsewhere at similar cost.",
+    "Frontier labs keep buying external RL environments and evaluations rather than building them in-house.",
+    "Environments and evaluations stay valuable across model generations, giving repeat contracts rather than one-off projects."
   ],
   "questions": [
-    "How concentrated is revenue among a few frontier labs, and what do contracts look like? The public record does not say.",
-    "Does Labelbox keep rights to the environments and evaluation data, or does the customer own them? The public record does not say.",
-    "What are gross margins once expert payments are counted? The public record says only that the company is profitable in 2026."
+    "How concentrated is revenue among a few frontier labs, and how long are the contracts?",
+    "Which professions are represented in Alignerr, and how deep is the expertise in regulated fields?",
+    "Do labs or Labelbox own the environments and evaluation data produced under each contract?"
   ],
-  "acquirers": "The RECORD names no acquirer. Plausible buyers are AI labs or large platforms wanting expert-labelled data and evaluation capacity, and IT services firms. Wipro Ventures is an existing investor, but no purchase is recorded.",
+  "acquirers": "Likely buyers are AI-native leaders or large platforms that need expert data and evaluation capacity for model development. Wipro Ventures is a named investor, which points to interest from large services firms.",
   "factsHash": "616a0e94767869bc"
 }

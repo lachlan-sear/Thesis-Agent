@@ -5,19 +5,19 @@
   "date": "2026-12-23",
   "basis": "agent",
   "reviewed": false,
-  "permission": "A dental practice must accept the tool into patient-facing admin work and its handling of patient data. The RECORD shows no certification, accreditation, health-data approval or framework place held by the company. The public record does not say.",
-  "fit": "Sits in regulated vertical AI, dental, a named secondary vertical. It automates practice admin workflows with AI agents. Angel dentists on the cap table suggest some domain access. Whether it replaces outsourced labour or adds seats is not stated.",
+  "permission": "A dental practice must trust a tool before it enters patient scheduling, records and billing, and the dentist stays professionally liable for that work. The company has angel dentists on its cap table, alongside Seedcamp, 20VC, Kima Ventures and Bpifrance.",
+  "fit": "La Fraise builds AI agents that automate administrative workflows in dental practices. Dentistry is a licensed profession with its own regulated patient workflows, which places the company in regulated vertical AI. It raised a €3.2M seed in November 2025.",
   "moat": "workflow",
   "mustBeTrue": [
-    "Agents embed deeply enough in practice workflows and practice-management systems that switching costs build over years.",
-    "Deployments generate practice operating data that improves the product and that a model lab cannot obtain from the web.",
-    "Pricing tracks admin work replaced or outcomes delivered, not seats, so margins stay software-like."
+    "Dental practices let agents run admin tasks touching patient records and billing, and stay with the product once embedded.",
+    "Pricing is tied to admin work replaced, not seats, and margins hold as usage grows.",
+    "Data from practice workflows improves the agents in ways a general model or rival cannot copy."
   ],
   "questions": [
-    "What compliance or health-data requirements apply in its markets, and has the company met any of them?",
-    "Who are the founders, and have they operated inside a dental practice?",
-    "How many practices are live, and what is the revenue model? The public record does not say."
+    "Which admin workflows are live in practices today, and how many practices pay for them?",
+    "How do the agents handle patient data under European health data rules?",
+    "Do the dentist angels hold roles in the company, and do any run practices that use the product?"
   ],
-  "acquirers": "The RECORD names none. Likely buyers are dental practice-management software platforms or dental group operators seeking agent capability. Whether any has bought in the space before is not in the RECORD.",
+  "acquirers": "Dental practice management software vendors and dental group operators could want the agent layer to automate admin inside their platforms or networks. Vertical AI consolidators in healthcare administration are another possible buyer.",
   "factsHash": "ea0cb98dd8247de1"
 }

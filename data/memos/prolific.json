@@ -5,19 +5,19 @@
   "date": "2026-12-23",
   "basis": "agent",
   "reviewed": false,
-  "permission": "Access to verified people whose judgement is the data, and their consent to take part. The RECORD shows a panel of verified, fairly paid participants. It does not show licensed professionals, certifications or buyer approvals. The public record does not say.",
-  "fit": "Sits in the training data and evals orbit: human feedback and model evaluation drawn from a verified panel. The RECORD does not show whether the panel holds licensed experts in regulated professions, which is what the thesis values most.",
+  "permission": "A training-data buyer needs access to verified people whose judgement is the data, and their consent to teach or test a model. The company runs a panel of verified, fairly paid participants for research, human feedback and model evaluation.",
+  "fit": "Prolific runs a panel of verified, fairly paid people who supply research data, human feedback and model evaluation. That places it in the training data and evals sector, where human judgement is used to teach and test models.",
   "moat": "network",
   "mustBeTrue": [
-    "The verified, fairly paid panel is hard for rivals to rebuild and keeps participants returning.",
-    "Demand moves from general crowd work to expert-grade feedback and evaluation that Prolific can supply.",
-    "Verification and fair pay become a trust signal buyers require, not a cost."
+    "Verified, fairly paid participants stay on the panel and keep the quality of responses above what rival marketplaces deliver.",
+    "Labs and researchers keep buying human feedback and evaluation as models improve, rather than replacing it with synthetic data.",
+    "The panel can supply credentialed professionals, not only general participants, for expert-level evaluation work."
   ],
   "questions": [
-    "What share of the panel are credentialed professionals, and can they be recruited for regulated domains?",
-    "Who are the customers, and how concentrated is revenue among model labs? The public record does not say.",
-    "Does any proprietary data accrue to Prolific, or does all of it belong to the buyer?"
+    "How many panel members hold professional credentials such as medicine, law or finance, and can they be recruited on demand?",
+    "What share of revenue comes from AI model training and evaluation, compared with academic and market research?",
+    "Do evaluation results or participant data build a proprietary dataset that improves matching and quality over time?"
   ],
-  "acquirers": "The RECORD names no acquirers. Plausible buyers are model labs or data and evaluation platforms wanting a verified human panel for feedback and testing. The public record does not say whether any has bought in this space.",
+  "acquirers": "Frontier model labs, data-labelling platforms and evaluation providers that need a trusted supply of verified human raters would want the panel. Research and survey platforms could also buy it to add AI feedback work.",
   "factsHash": "5b9dc5a53128d6da"
 }
