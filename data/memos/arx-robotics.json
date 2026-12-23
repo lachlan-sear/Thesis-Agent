@@ -1,0 +1,23 @@
+{
+  "slug": "arx-robotics",
+  "company": "ARX Robotics",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The public record shows the NATO Innovation Fund among ARX's Series A investors.",
+  "fit": "ARX Robotics makes uncrewed ground vehicles and an operating system for military robots. It sells into defence and dual-use, where ministries and primes decide which uncrewed systems are approved for use.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Ministries and primes adopt the operating system as a standard layer across vehicles, including those from other makers.",
+    "Fielded vehicles generate operating data that improves autonomy and that competitors cannot obtain elsewhere.",
+    "Approved-supplier status and export approvals take competitors years to match."
+  ],
+  "questions": [
+    "Which ministries or primes have signed contracts, framework places or funded trials with ARX?",
+    "Does revenue come from vehicle sales, software licences, or both, and what are the margins on each?",
+    "Does the operating system run on third-party hardware, or only on ARX vehicles?"
+  ],
+  "acquirers": "Defence primes and uncrewed-systems makers wanting a ready autonomy and fleet-management layer are the likeliest buyers. The NATO Innovation Fund is a strategic investor, which points to alliance-level interest in the category.",
+  "factsHash": "c652bf1e1fa55684"
+}
