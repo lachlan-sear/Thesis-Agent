@@ -67,8 +67,8 @@ Return JSON only:
 }}"""
 
 # A memo containing any of these is not stored: the note is public and founders read it.
-BANNED = re.compile(r"\bRECORD\b|\bfund\b|fund's|geograph|\bweak|\bloose|unproven|untested|inaccurate|does not say|not stated|"
-                    r"outside the|venture returns|less likely|unclear", re.I)
+BANNED = re.compile(r"\bRECORD\b|(?i:\bfund\b|fund's|geograph|\bweak|\bloose|unproven|untested|inaccurate|does not say|"
+                    r"not stated|outside the|venture returns|less likely|unclear)")
 
 SCORES = """,
   "scores": {{{dims}}}"""

@@ -568,3 +568,10 @@ def test_memo_slug_and_by_hand():
     from shared.config_loader import load_config
     by_hand = load_config()["memos"]["by_hand"]
     assert "Mercor" in by_hand and len(by_hand) == len(set(by_hand))
+
+
+def test_memo_rules_allow_ordinary_words():
+    from agents.memo.memo import BANNED
+    assert not BANNED.search("Record labels licence the model; the public record shows three.")
+    assert BANNED.search("The RECORD shows no contracts.")
+    assert BANNED.search("It sits outside the fund's focus.")
