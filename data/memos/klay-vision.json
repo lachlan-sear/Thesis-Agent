@@ -4,8 +4,8 @@
   "sector": "media",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
-  "permission": "Rights holders (labels, publishers, studios, estates) decide which music models may ship; a model trained and distributed without their agreement is sued. Klay holds licences from Universal, Sony and Warner and their publishing arms (Nov 2025), and trains only on licensed music.",
+  "reviewed": true,
+  "permission": "Rights holders (labels, publishers, studios, estates) decide which music models may ship; a model trained and distributed without their agreement risks being sued. Klay holds licences from Universal, Sony and Warner and their publishing arms (Nov 2025), and trains only on licensed music.",
   "fit": "Klay Vision builds interactive music streaming on a music model licensed by all three major labels and their publishing arms. Its training data is restricted to licensed music, which places it in the licence-gated part of generative media.",
   "moat": "regulatory or approval",
   "mustBeTrue": [
@@ -19,5 +19,6 @@
     "Has the company launched to consumers, and what usage or revenue does it have?"
   ],
   "acquirers": "A major streaming platform or a large technology company with a music product could want a licensed interactive music model. The major labels, as licensors, could also be interested in strategic ownership or partnership.",
-  "factsHash": "57bc4073a377ecfb"
+  "factsHash": "57bc4073a377ecfb",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

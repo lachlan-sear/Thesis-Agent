@@ -4,7 +4,7 @@
   "sector": "data",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "Training data for professional work needs access to licensed professionals whose judgement is the data, and their consent to teach the model. micro1 uses an AI interviewer to find and vet experts, who then produce training data for AI labs.",
   "fit": "micro1 runs an AI interviewer that sources and vets experts, who then produce training data for AI labs. This places it in the expert-data layer, where professionals teach frontier models the work they already hold permission to do.",
   "moat": "network",
@@ -19,5 +19,6 @@
     "Does micro1 keep rights or reusable assets from the data it produces, or only deliver per project?"
   ],
   "acquirers": "AI labs and large data-services platforms that need a reliable supply of vetted expert labour could want it. Staffing and talent-marketplace operators may also value the interview and vetting system.",
-  "factsHash": "f8821c736fdbf60a"
+  "factsHash": "f8821c736fdbf60a",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

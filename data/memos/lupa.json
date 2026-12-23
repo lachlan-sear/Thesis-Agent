@@ -4,7 +4,7 @@
   "sector": "regulated",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A veterinary practice needs a tool that fits clinical workflows under professional liability, plus sign-off from the vets and practice owners who rely on it. The public record shows Lupa selling a single veterinary operating system in place of seven or more point solutions.",
   "fit": "Lupa is an AI-native operating system for veterinary practices that replaces seven or more point solutions. Veterinary is a licensed profession with regulated clinical workflows, which places it in regulated vertical AI.",
   "moat": "workflow",
@@ -19,5 +19,6 @@
     "Does Lupa hold any clinical, data-handling or professional-body approvals, and do buyers ask for them?"
   ],
   "acquirers": "Veterinary software and practice-management platforms, and corporate veterinary groups, could buy a consolidated AI-native operating system to add agent capability and an installed base of practices.",
-  "factsHash": "f821a323435168d6"
+  "factsHash": "f821a323435168d6",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

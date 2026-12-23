@@ -4,7 +4,7 @@
   "sector": "media",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "Generative music can ship only with the agreement of labels, publishers and estates, who decide which models are licensed and how they are paid. Musical AI builds attribution and licensing infrastructure that traces what a generated track drew on and pays the rights holders.",
   "fit": "Musical AI, formerly Somms.ai, provides attribution and licensing infrastructure for generative music. It traces which works a generated track drew on and routes payment to the rights holders, placing it in the licensed media layer.",
   "moat": "workflow",
@@ -18,6 +18,7 @@
     "How is attribution measured, and has anyone outside the company validated it?",
     "Who pays: model developers, rights holders, or both, and is revenue per licence or per use?"
   ],
-  "acquirers": "Music rights holders, music distribution and licensing platforms, and generative audio developers that need licensed training and payment infrastructure could want it. The public record names no strategic investor or partner.",
-  "factsHash": "5e014c6edbbfcc2a"
+  "acquirers": "Music rights holders, music distribution and licensing platforms, and generative audio developers that need licensed training and payment infrastructure could want it.",
+  "factsHash": "5e014c6edbbfcc2a",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

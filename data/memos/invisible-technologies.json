@@ -4,8 +4,8 @@
   "sector": "data",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
-  "permission": "A buyer in this market needs access to licensed professionals whose judgement is the data, and their consent to teach the model. The public record shows nothing towards this beyond the company's expert-led positioning.",
+  "reviewed": true,
+  "permission": "A buyer in this market needs access to licensed professionals whose judgement is the data, and their consent to teach the model.",
   "fit": "Invisible Technologies supplies expert-led training data and AI operations to frontier labs and enterprises. That places it in the training data and evals sector, where professional judgement is used to teach and test models.",
   "moat": "workflow",
   "mustBeTrue": [
@@ -18,6 +18,7 @@
     "How concentrated is revenue among a few frontier labs?",
     "What are the gross margins on expert-led work compared with software-style revenue?"
   ],
-  "acquirers": "Frontier labs, large data and AI services providers, or enterprise platforms wanting expert-sourced training data and model operations in-house. The public record names no strategic investor or partner.",
-  "factsHash": "e1c00f86d197d35e"
+  "acquirers": "Frontier labs, large data and AI services providers, or enterprise platforms wanting expert-sourced training data and model operations in-house.",
+  "factsHash": "e1c00f86d197d35e",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

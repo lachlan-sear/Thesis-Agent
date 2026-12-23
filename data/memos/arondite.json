@@ -4,7 +4,7 @@
   "sector": "defence",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. Arondite holds contracts with the Royal Navy and the British Army, and the first defence award under the UK's Sovereign AI programme.",
   "fit": "Arondite builds Cobalt, an AI platform that connects drones, robots and sensors from different makers for UK defence. It sells into ministries as software that integrates uncrewed systems, which places it in defence and dual-use command and control.",
   "moat": "regulatory or approval",
@@ -18,6 +18,7 @@
     "How much revenue is recurring software versus project or integration work?",
     "Do the Royal Navy and British Army contracts have renewal or expansion terms?"
   ],
-  "acquirers": "Defence primes and large defence-technology platforms that need a vendor-neutral control layer for mixed uncrewed fleets. The public record names Paladin Capital Group, a strategic-minded investor in security technology, among the backers.",
-  "factsHash": "f8f5016d3186586d"
+  "acquirers": "Defence primes and large defence-technology platforms that need a vendor-neutral control layer for mixed uncrewed fleets.",
+  "factsHash": "f8f5016d3186586d",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

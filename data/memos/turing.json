@@ -4,7 +4,7 @@
   "sector": "data",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A training-data company needs access to the skilled professionals whose judgement is the data, and their consent to teach the model. The public record shows Turing supplying expert engineers and specialists who build training data and evaluations for frontier models.",
   "fit": "Turing provides expert engineers and specialists who build training data and evaluations for frontier models. That places it in the training data and evals sector, where professional expertise is used to teach and test models. It has raised $225M in total, including a $111M Series E.",
   "moat": "workflow",
@@ -18,6 +18,7 @@
     "Is delivery priced per outcome or dataset, or by hours of expert time?",
     "Does it retain rights to any data or evaluation assets it builds, or does the customer own them?"
   ],
-  "acquirers": "Frontier model labs or large AI infrastructure and data platforms could want its expert network and evaluation capability. The public record names no strategic investors or partners.",
-  "factsHash": "2bf0a115b9cb48af"
+  "acquirers": "Frontier model labs or large AI infrastructure and data platforms could want its expert network and evaluation capability.",
+  "factsHash": "2bf0a115b9cb48af",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

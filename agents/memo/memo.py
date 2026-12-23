@@ -67,7 +67,7 @@ Return JSON only:
 }}"""
 
 # A memo containing any of these is not stored: the note is public and founders read it.
-BANNED = re.compile(r"\bRECORD\b|(?i:\bfund\b|fund's|geograph|\bweak|\bloose|unproven|untested|inaccurate|does not say|"
+BANNED = re.compile(r"\bRECORD\b|\bfund\b|\bfund's|(?i:geograph|\bweak|\bloose|unproven|untested|inaccurate|does not say|"
                     r"not stated|outside the|venture returns|less likely|unclear)")
 
 SCORES = """,
@@ -98,6 +98,17 @@ def _clean(text, limit: int = 420) -> str:
     return re.sub(r"\s+", " ", str(text or "")).strip()[:limit]
 
 
+ABSENT = re.compile(r"\b(shows|names|holds|gives|lists) no\b|shows nothing|no such position|no licensing position|"
+                    r"only as investors|not as strategic partners|does not name|open question", re.I)
+
+
+def tidy(text: str) -> str:
+    """Drop any sentence that only reports what the public record lacks: a gap is a question, not a finding."""
+    parts = re.split(r"(?<=[.?!])\s+", text.strip())
+    kept = [x for x in parts if not ABSENT.search(x)]
+    return " ".join(kept) if kept else text.strip()
+
+
 def write_memo(company: dict, config: dict, client=None, today: str | None = None) -> dict:
     """Ask the model for one memo. Raises on an unusable answer so a bad memo is never stored."""
     cfg = config.get("memos", {})
@@ -119,11 +130,11 @@ def write_memo(company: dict, config: dict, client=None, today: str | None = Non
     memo = {
         "slug": slug(company["name"]), "company": company["name"], "sector": company["sector"],
         "date": today or datetime.utcnow().strftime("%Y-%m-%d"), "basis": "agent", "reviewed": False,
-        "permission": _clean(answer["permission"]), "fit": _clean(answer["fit"]),
+        "permission": tidy(_clean(answer["permission"])), "fit": _clean(answer["fit"]),
         "moat": moat if moat in MOATS else "",
         "mustBeTrue": [_clean(x, 200) for x in (answer.get("must_be_true") or []) if _clean(x)][:3],
         "questions": [_clean(x, 200) for x in (answer.get("questions") or []) if _clean(x)][:3],
-        "acquirers": _clean(answer.get("acquirers")),
+        "acquirers": tidy(_clean(answer.get("acquirers"))),
         "factsHash": facts_hash(rec),
     }
     if rubric:

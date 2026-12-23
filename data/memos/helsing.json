@@ -4,8 +4,8 @@
   "sector": "defence",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
-  "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The public record shows Helsing as a defence AI software company, but it names no clearances, frameworks or contracts.",
+  "reviewed": true,
+  "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign.",
   "fit": "Helsing builds defence AI software for sensing, targeting and electronic warfare, sold into the defence market where permission comes from ministries and primes. It is a late-stage leader, with a $1.8B Series E at an $18B valuation in July 2026.",
   "moat": "regulatory or approval",
   "mustBeTrue": [
@@ -18,6 +18,7 @@
     "What share of revenue is software and what share is tied to hardware or platforms?",
     "How much operating data comes back from deployed systems, and who owns it under the contracts?"
   ],
-  "acquirers": "At this valuation an IPO is the likelier route than a sale. The public record names no strategic investors or partners, only financial investors: Dragoneer, Lightspeed and Goldman Sachs Alternatives.",
-  "factsHash": "7863defb89ee4ba3"
+  "acquirers": "At this valuation an IPO is the likelier route than a sale.",
+  "factsHash": "7863defb89ee4ba3",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

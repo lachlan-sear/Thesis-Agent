@@ -4,7 +4,7 @@
   "sector": "robotics",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A buyer putting robots to work around people needs a safety case, regulatory approval to operate, and a procurement route inside industrial sites. The company has Bosch as its contract manufacturer, and Bosch and Schaeffler, both industrial groups, are among its investors.",
   "fit": "Humanoid builds general-purpose humanoid robots for industrial work. It sits in robotics and autonomy, where deployment depends on safety approval and on operating data from real sites. Bosch will manufacture its robots.",
   "moat": "data",
@@ -19,5 +19,6 @@
     "Is revenue per robot sold, leased, or tied to work completed?"
   ],
   "acquirers": "Industrial and automation groups wanting humanoid capability for factories and logistics would be natural buyers. Bosch and Schaeffler are already investors, and Bosch is its manufacturing partner.",
-  "factsHash": "abcbae9ff5d49152"
+  "factsHash": "abcbae9ff5d49152",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

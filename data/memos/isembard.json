@@ -4,7 +4,7 @@
   "sector": "robotics",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "Aerospace and defence buyers need a supplier approved to make precision parts to their quality and security standards, with a prime or ministry willing to sign. The public record shows software-run machining factories aimed at aerospace and defence, and a plan to open 25 factories.",
   "fit": "Isembard runs precision machining factories on software for aerospace and defence customers. It sells manufactured parts, which replaces outsourced machining spend, and sits in the software-defined manufacturing orbit of critical-supply reshoring.",
   "moat": "workflow",
@@ -19,5 +19,6 @@
     "What share of factory cost is machinery, and how does the build-out affect margins?"
   ],
   "acquirers": "Aerospace and defence primes and large tier-one suppliers could want secured domestic machining capacity and the software that runs it. Industrial manufacturing groups consolidating precision supply are another possible buyer.",
-  "factsHash": "97c81295fa5c44c5"
+  "factsHash": "97c81295fa5c44c5",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

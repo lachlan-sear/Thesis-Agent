@@ -4,8 +4,8 @@
   "sector": "media",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
-  "permission": "Generative music can ship at scale only with licences from labels, publishers and estates; a model trained or distributed without their agreement is sued. Suno is licensed by Warner Music after a settlement, and is moving from litigation to licensed models with the major labels.",
+  "reviewed": true,
+  "permission": "Generative music can ship at scale only with licences from labels, publishers and estates; a model trained or distributed without their agreement risks being sued. Suno is licensed by Warner Music after a settlement, and is moving from litigation to licensed models with the major labels.",
   "fit": "Suno runs an AI music generation platform and is converting from litigation to licensed models with the major labels. Its Series D of $400M at $5.4B was led by Bond Capital in June 2026.",
   "moat": "regulatory or approval",
   "mustBeTrue": [
@@ -19,5 +19,6 @@
     "What share of revenue goes to rights holders, and what does that do to gross margin?"
   ],
   "acquirers": "Few buyers could absorb a company at this valuation. Likely interest comes from a major label group, a large streaming or audio platform, or a big technology company seeking a licensed music generation capability.",
-  "factsHash": "6b2e53c69465c424"
+  "factsHash": "6b2e53c69465c424",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

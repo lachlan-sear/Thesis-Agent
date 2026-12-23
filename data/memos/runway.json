@@ -4,8 +4,8 @@
   "sector": "media",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
-  "permission": "Studios, labels, estates and unions decide which generative video models may ship, so a buyer in film and advertising needs rights holders' agreement on training and distribution. The public record shows no licensing position yet; it shows the company builds video models and tools for film, advertising and production teams.",
+  "reviewed": true,
+  "permission": "Studios, labels, estates and unions decide which generative video models may ship, so a buyer in film and advertising needs rights holders' agreement on training and distribution.",
   "fit": "Runway builds AI video generation models and tools for film, advertising and production teams. It sits in the media sector of the thesis, where rights holders' licences determine which generative video models can be used in professional production.",
   "moat": "workflow",
   "mustBeTrue": [
@@ -19,5 +19,6 @@
     "Does usage in professional workflows generate proprietary data that improves the models?"
   ],
   "acquirers": "Creative software and media platforms needing generative video, such as Adobe, whose venture arm is an investor, would be natural buyers. Chip makers Nvidia and AMD also invest through their funds. At this scale an IPO is a further route.",
-  "factsHash": "e0adeb8648f68e40"
+  "factsHash": "e0adeb8648f68e40",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

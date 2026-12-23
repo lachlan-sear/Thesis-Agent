@@ -4,7 +4,7 @@
   "sector": "data",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A training-data company needs access to licensed professionals whose judgement is the data, and their consent to teach the model. Labelbox runs Alignerr, a network of expert trainers, and supplies RL environments and evaluations to frontier labs.",
   "fit": "Labelbox builds RL environments and evaluations for frontier labs and runs Alignerr, its network of expert trainers. This is the training data and evals sector, where professional expertise is turned into data that teaches and tests models.",
   "moat": "network",
@@ -19,5 +19,6 @@
     "Do labs or Labelbox own the environments and evaluation data produced under each contract?"
   ],
   "acquirers": "Likely buyers are AI-native leaders or large platforms that need expert data and evaluation capacity for model development. Wipro Ventures is a named investor, which points to interest from large services firms.",
-  "factsHash": "616a0e94767869bc"
+  "factsHash": "616a0e94767869bc",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

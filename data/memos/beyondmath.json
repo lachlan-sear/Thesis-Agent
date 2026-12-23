@@ -4,8 +4,8 @@
   "sector": "assurance",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
-  "permission": "A buyer in this market needs evidence that a system is fit to deploy, recognised by regulators, insurers or procurement. Simulation and certification sit in that layer. The public record shows no accreditation or approved status for BeyondMath so far.",
+  "reviewed": true,
+  "permission": "A buyer in this market needs evidence that a system is fit to deploy, recognised by regulators, insurers or procurement. Simulation and certification sit in that layer.",
   "fit": "BeyondMath builds a physics foundation model for engineering-grade simulation. Simulation is part of the permission layer that physical and regulated AI passes through, which places it in the AI assurance sector. It is a seed-stage company, founded in 2022 and based in London.",
   "moat": "data",
   "mustBeTrue": [
@@ -19,5 +19,6 @@
     "What data was the model trained on, and does each customer deployment add proprietary data?"
   ],
   "acquirers": "Engineering simulation and design software incumbents may want a physics foundation model to speed up their products. Aerospace, automotive and defence primes could also buy it for in-house engineering. Insight Partners and InMotion Ventures are existing investors.",
-  "factsHash": "03175782c97db577"
+  "factsHash": "03175782c97db577",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

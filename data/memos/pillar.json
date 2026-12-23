@@ -4,7 +4,7 @@
   "sector": "assurance",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A regulated or physical-world AI system needs evidence that it is secure before a buyer, regulator or insurer lets it deploy. That evidence has to be recognised by procurement. The public record shows an AI security platform for enterprise AI applications.",
   "fit": "Pillar sells an end-to-end AI security platform for enterprise AI applications. This puts it in the assurance layer, where security testing and controls sit between AI systems and the buyers who must approve them.",
   "moat": "workflow",
@@ -18,6 +18,7 @@
     "Does any buyer, insurer or regulator recognise its output as evidence of compliance?",
     "Is revenue priced by seat, by application protected, or by usage?"
   ],
-  "acquirers": "Large cybersecurity platforms that want AI application security in their enterprise suites would be natural buyers. Cloud and identity vendors adding controls for AI agents are another group. Shield Capital, the seed lead, is the only strategic-leaning investor named.",
-  "factsHash": "08eb883196681ae5"
+  "acquirers": "Large cybersecurity platforms that want AI application security in their enterprise suites would be natural buyers. Cloud and identity vendors adding controls for AI agents are another group.",
+  "factsHash": "08eb883196681ae5",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

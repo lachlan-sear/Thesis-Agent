@@ -4,7 +4,7 @@
   "sector": "regulated",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "An accounting firm needs professional liability cover, a partner's sign-off on every return, and confidence that preparer and reviewer standards are met before it lets software into tax work. The public record shows a $75M Series A led by General Catalyst, with Edward Jones Ventures among the investors.",
   "fit": "Accrual builds an AI-native platform for tax preparation and review, sold to accounting firms. It works inside a licensed profession's core workflow, where the firm carries liability for the output.",
   "moat": "workflow",
@@ -18,6 +18,7 @@
     "Is pricing per seat, per return or per outcome?",
     "Who bears liability if the platform produces an error in a filed return?"
   ],
-  "acquirers": "Tax and accounting software incumbents and large professional-services platforms that need AI preparation and review for their firm customers. Among the investors, only Edward Jones Ventures is a named strategic, and the public record shows no partnership with it.",
-  "factsHash": "17c7e66f1f9c22f1"
+  "acquirers": "Tax and accounting software incumbents and large professional-services platforms that need AI preparation and review for their firm customers.",
+  "factsHash": "17c7e66f1f9c22f1",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

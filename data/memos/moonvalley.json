@@ -4,7 +4,7 @@
   "sector": "media",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "Studios, labels, estates and unions decide which video models may ship, so a model needs a licence from rights holders. Moonvalley's Marey model is trained only on owned or licensed footage. CAA and Comcast Ventures are among its investors.",
   "fit": "Moonvalley builds Marey, a video generation model for filmmakers, trained only on owned or licensed footage. That licensed-only training places it in the media sector, where rights holders' agreement determines which models can be distributed.",
   "moat": "regulatory or approval",
@@ -19,5 +19,6 @@
     "Does usage by filmmakers generate data or feedback that improves the model beyond the licensed footage?"
   ],
   "acquirers": "Studios, talent agencies and media groups that want a licensed video model for production could buy it. CAA and Comcast Ventures are investors, and CoreWeave is an infrastructure investor, so each already has a relationship with the company.",
-  "factsHash": "804c97976f006be9"
+  "factsHash": "804c97976f006be9",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

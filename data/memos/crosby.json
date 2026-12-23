@@ -4,7 +4,7 @@
   "sector": "regulated",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A buyer needs lawyers who are licensed and carry professional liability, plus the client's approval to let the work run through a new workflow. Crosby operates as a law firm rather than a software vendor. Cooley, a law firm, is among its investors.",
   "fit": "Crosby is an AI-native law firm that handles contracts end to end. It sells the legal work as an outcome, which replaces outsourced legal service spend rather than adding software seats.",
   "moat": "regulatory or approval",
@@ -19,5 +19,6 @@
     "What share of each matter does the model complete before a lawyer reviews it?"
   ],
   "acquirers": "Large legal technology platforms and AI-native legal leaders that consolidate point tools could want the contract workflow and client base. Law firms and legal service providers seeking AI-run delivery are also plausible buyers.",
-  "factsHash": "bab49aecc2395ea9"
+  "factsHash": "bab49aecc2395ea9",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

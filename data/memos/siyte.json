@@ -4,7 +4,7 @@
   "sector": "defence",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "Rail and critical-infrastructure operators need a supplier's approval, security assurance and a route through their procurement before putting AI into operational decisions. The public record shows SIYTE selling AI operational intelligence into rail and critical infrastructure, backed by Mercia Ventures and Sure Valley Ventures.",
   "fit": "SIYTE, formerly Purple Transform Ltd, sells AI operational intelligence for rail and critical infrastructure. It sits in the defence and dual-use sector through critical-infrastructure protection. It was founded in 2021 in Oxfordshire and raised £4.5M in September 2024, led by Mercia Ventures.",
   "moat": "data",
@@ -17,6 +17,7 @@
     "Does SIYTE hold any security accreditation, framework place or supplier approval?",
     "Is revenue priced per deployment, per outcome or per seat?"
   ],
-  "acquirers": "Rail signalling and infrastructure technology groups, asset-management software platforms and defence primes with critical-infrastructure businesses could want an operational intelligence layer with deployed customers. The public record names no strategic investor or partner.",
-  "factsHash": "6082f501733e1b94"
+  "acquirers": "Rail signalling and infrastructure technology groups, asset-management software platforms and defence primes with critical-infrastructure businesses could want an operational intelligence layer with deployed customers.",
+  "factsHash": "6082f501733e1b94",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

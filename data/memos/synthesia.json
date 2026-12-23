@@ -4,7 +4,7 @@
   "sector": "media",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "Rights holders decide which generative video models may ship, so a buyer needs likenesses used with consent and a licence to deploy them. Synthesia builds its avatar video platform on consented likenesses.",
   "fit": "Synthesia makes AI avatar video for corporate training and communications. Its avatars use consented likenesses, which places it in licensed generative media, where agreement with the people depicted decides what can be distributed.",
   "moat": "workflow",
@@ -19,5 +19,6 @@
     "Do deployments produce proprietary data that improves the avatars, or does quality depend on general video models?"
   ],
   "acquirers": "Enterprise software platforms for learning, communications and content creation could want it to add video generation to their products. Large AI-native video and creative-tool companies could also buy it to gain consented avatars and enterprise accounts.",
-  "factsHash": "4de0d7d634979c75"
+  "factsHash": "4de0d7d634979c75",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

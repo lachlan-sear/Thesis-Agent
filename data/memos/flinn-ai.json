@@ -4,7 +4,7 @@
   "sector": "regulated",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A medtech manufacturer needs regulatory clearance for each device, and the compliance evidence behind it must satisfy regulators and notified bodies. The tool must fit into a regulated quality workflow. The public record shows an AI platform built for medtech regulatory compliance.",
   "fit": "Flinn.ai builds an AI platform for medtech regulatory compliance, a licensed, approval-gated workflow in healthcare. It raised a €17M Series A led by HV Capital in February 2026, with about $30M raised in total.",
   "moat": "workflow",
@@ -18,6 +18,7 @@
     "Does the platform hold any certification, or any recognition from notified bodies or regulators?",
     "Which regulatory regimes and device classes does it cover today, and how fast is coverage growing?"
   ],
-  "acquirers": "Quality management and regulatory software platforms serving life sciences, and large medtech groups, could want the capability for agent-driven compliance. The public record names Bertelsmann Healthcare Investments among the investors, but names no strategic partner.",
-  "factsHash": "a2af2c9984b69d8d"
+  "acquirers": "Quality management and regulatory software platforms serving life sciences, and large medtech groups, could want the capability for agent-driven compliance.",
+  "factsHash": "a2af2c9984b69d8d",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }

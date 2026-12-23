@@ -4,7 +4,7 @@
   "sector": "regulated",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A financial services firm needs compliance and risk sign-off, and approval from its own governance process, before an AI system touches client onboarding and servicing. Avantos counts Guardian Life, SEI, Vanguard and Mercer Advisors among its investors, all of them financial services firms.",
   "fit": "Avantos builds an AI operating system for client onboarding and servicing in financial services. It targets a regulated workflow where firms spend heavily on operations labour. It raised a $25M Series A led by Bessemer in February 2026.",
   "moat": "workflow",
@@ -19,5 +19,6 @@
     "What audit, security or regulatory attestations does the product hold or have under way?"
   ],
   "acquirers": "Wealth and asset-management technology platforms, and custodians or insurers that need AI agents in onboarding and servicing. SEI and Guardian Life are investors, so they are the natural first parties to ask.",
-  "factsHash": "f8e519737432b17e"
+  "factsHash": "f8e519737432b17e",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }
