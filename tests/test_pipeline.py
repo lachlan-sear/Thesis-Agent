@@ -655,3 +655,21 @@ def test_scout_ledger_has_outcomes_and_no_scores(tmp_path, monkeypatch):
     rows = _j.loads((tmp_path / "decisions.json").read_text())
     assert [r["outcome"] for r in rows] == ["joined", "radar", "passed"]
     assert all("score" not in r and r["brief"].endswith("scout_2026-12-28.md") for r in rows)
+
+
+def test_a_later_closing_adds_to_the_record_and_replaces_nothing():
+    from agents.refresh.refresh import apply
+    c = {"name": "Tekever", "raised": "$580M", "raisedUsdM": 580, "raisedBasis": "latest_round", "stage": "Series D", "note": "First close of a $580M Series D.",
+         "lastRound": {"round": "Series D", "amount": "$580M", "date": "2026-09"}, "sources": []}
+    e = apply(c, {"kind": "round", "round": "Series D (new closing)", "amount": "$15M", "date": "2026-11", "source": "https://s"}, "2026-12-23")
+    assert c["raised"] == "$580M" and c["lastRound"]["amount"] == "$580M" and "later closing" in c["note"] and "https://s" in c["sources"]
+    assert "added $15M" in e["headline"]
+
+
+def test_a_new_round_on_a_sourced_total_gives_a_marked_sum_and_no_placeholder_round():
+    from agents.refresh.refresh import apply
+    c = {"name": "PI", "raised": "$1.07B", "raisedUsdM": 1070.0, "raisedBasis": "total", "stage": "Series B",
+         "lastRound": {"round": "Series B", "amount": "$600M", "date": "2025-11"}, "sources": []}
+    e = apply(c, {"kind": "round", "round": "Not stated", "amount": "$1.5B", "date": "2026-12", "source": "https://s"}, "2026-12-23")
+    assert c["raised"] == "$2.57B" and c["raisedBasis"] == "estimate" and c["lastRound"]["round"] == ""
+    assert "Not stated" not in e["headline"]

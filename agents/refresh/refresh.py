@@ -92,6 +92,19 @@ def _usd_m(amount: str | None) -> float | None:
     return round(val * rate, 1) if rate else None
 
 
+_CLOSING = re.compile(r"\b(new|second|final|later|additional) clos|extension|tranche|top-up", re.I)
+
+
+def _is_later_closing(company: dict, change: dict) -> bool:
+    """A further closing of the round already recorded, smaller than it: Tekever's EUR 13M added to a $580M Series D."""
+    lr = company.get("lastRound") or {}
+    old, new = _usd_m(lr.get("amount")), _usd_m(change.get("amount"))
+    if not (old and new and new < old):
+        return False
+    same = bool(lr.get("round")) and lr["round"].lower() in str(change.get("round") or "").lower()
+    return bool(_CLOSING.search(str(change.get("round") or ""))) or same
+
+
 def research(client, company: dict) -> tuple[dict, list[dict]]:
     pending = company.get("verifiedBy") == "pending"
     lr = company.get("lastRound") or {}
@@ -166,7 +179,9 @@ def recover(client, company: dict, change: dict, reason: str, fetch=verify.fetch
             reason = "no second source found"
             break                            # no new evidence: another identical attempt would not help
         tried.append(src)
-        candidate = {**change, **{k: v for k, v in found.items() if v}, "kind": change["kind"]}
+        # The claim stays as it was reported; the new page only supplies the source and fills what was blank.
+        blank = lambda v: not v or str(v).strip().lower() in ("not stated", "unknown", "undisclosed")
+        candidate = {**change, **{k: v for k, v in found.items() if v and blank(change.get(k))}, "source": src, "kind": change["kind"]}
         ok, why, _ = verify.check(company["name"], candidate, citations, fetch, aliases=company.get("aliases") or [])
         if ok:
             return candidate, why, tried
@@ -191,7 +206,17 @@ def apply(company: dict, change: dict, today: str) -> dict:
     company.setdefault("sources", [])
     if src and src not in company["sources"]:
         company["sources"].insert(0, src)
+    if kind == "round" and _is_later_closing(company, change):
+        # More money into a round already on the record: it adds to the note and the sources, and replaces nothing.
+        rnd = (company.get("lastRound") or {}).get("round") or "last round"
+        headline = f"{company['name']} added {change.get('amount')} to its {rnd} in a later closing"
+        company["note"] = f"{(company.get('note') or '').rstrip()} Added {change.get('amount')} in a later closing ({change.get('date') or today}).".strip()
+        return {"company": company["name"], "sector": company.get("sector"), "kind": kind,
+                "headline": headline, "date": change.get("date") or today, "source": src}
     if kind == "round":
+        if str(change.get("round") or "").strip().lower() in ("not stated", "unknown", "undisclosed"):
+            change = {**change, "round": ""}
+        before_usd = company.get("raisedUsdM") if company.get("raisedBasis") == "total" else None
         company["lastRound"] = {k: change.get(k, "") for k in ("round", "amount", "date", "leads", "valuation")}
         company["lastRound"]["leads"] = _named_leads(change.get("leads"))
         company["lastRound"]["source"] = src
@@ -205,6 +230,12 @@ def apply(company: dict, change: dict, today: str) -> dict:
             company["raised"] = change.get("amount") or company.get("raised")
             company["raisedUsdM"] = _usd_m(change.get("amount")) or company.get("raisedUsdM")
             company["raisedBasis"] = "latest_round"
+        elif before_usd and _usd_m(change.get("amount")):
+            # a sourced total plus a sourced round: the sum, marked as worked out and not as reported
+            total = before_usd + _usd_m(change["amount"])
+            company["raised"] = f"${total / 1000:.2f}B" if total >= 1000 else f"${total:.0f}M"
+            company["raisedUsdM"] = total
+            company["raisedBasis"] = "estimate"
         # otherwise a sourced total stands until a source states the new total
         lead = f", led by {_named_leads(change.get('leads'))}" if _named_leads(change.get("leads")) else ""
         val = f" at {change['valuation']}" if change.get("valuation") else ""
