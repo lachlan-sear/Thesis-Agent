@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T06:06:28+00:00",
+  "generatedAt": "2026-12-23T13:26:50+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -89,8 +89,8 @@
     "date": "2026-12-21",
     "kind": "weekly",
     "checked": 41,
-    "applied": 22,
-    "held": 1,
+    "applied": 24,
+    "held": 0,
     "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December. Arondite and Scarlet were found and scored by the scout on 22 December; their figures were then checked by hand."
   },
   "changes": [
@@ -269,6 +269,22 @@
       "headline": "Scarlet joins the map, found and scored by the scout: the certification body for AI medical devices, after a $50M Series B in October",
       "date": "2026-12",
       "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/"
+    },
+    {
+      "company": "Physical Intelligence",
+      "sector": "robotics",
+      "kind": "round",
+      "headline": "Physical Intelligence raised $1.5B (Not stated) at $20.6 billion, led by Avenir and Lux Capital (existing backers)",
+      "date": "2026-12",
+      "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+    },
+    {
+      "company": "Tekever",
+      "sector": "defence",
+      "kind": "round",
+      "headline": "Tekever raised €13 million from EIFO (Series D (new closing)) at €5.7 billion ($6.4 billion)",
+      "date": "2026-11",
+      "source": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/"
     }
   ],
   "editions": [
@@ -277,8 +293,8 @@
       "date": "2026-12-21",
       "kind": "weekly",
       "checked": 41,
-      "applied": 22,
-      "held": 1,
+      "applied": 24,
+      "held": 0,
       "headlines": [
         "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
         "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026",
@@ -588,6 +604,24 @@
       "headline": "Scarlet joins the map, found and scored by the scout: the certification body for AI medical devices, after a $50M Series B in October",
       "date": "2026-12",
       "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Physical Intelligence",
+      "sector": "robotics",
+      "kind": "round",
+      "headline": "Physical Intelligence raised $1.5B (Not stated) at $20.6 billion, led by Avenir and Lux Capital (existing backers)",
+      "date": "2026-12",
+      "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "edition": "2026-12-21"
+    },
+    {
+      "company": "Tekever",
+      "sector": "defence",
+      "kind": "round",
+      "headline": "Tekever raised €13 million from EIFO (Series D (new closing)) at €5.7 billion ($6.4 billion)",
+      "date": "2026-11",
+      "source": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/",
       "edition": "2026-12-21"
     },
     {
@@ -1287,22 +1321,23 @@
         "Index Ventures"
       ],
       "lastRound": {
-        "round": "Series B",
-        "amount": "$600M",
-        "date": "2025-11",
-        "leads": "CapitalG",
-        "valuation": "$5.6B",
-        "source": "https://salestools.io/es/report/physical-intelligence-raises-600-million-series-b"
+        "round": "Not stated",
+        "amount": "$1.5B",
+        "date": "2026-12",
+        "leads": "Avenir and Lux Capital (existing backers)",
+        "valuation": "$20.6 billion",
+        "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
       },
       "exit": null,
       "status": "leader",
       "writeUp": null,
-      "note": "Raised a $600M Series B at $5.6B led by CapitalG (Nov 2025). Reported in talks to raise about $1B at $11B (Bloomberg, Mar 2026); no close confirmed.",
+      "note": "Physical Intelligence raised $1.5B (Not stated) at $20.6 billion, led by Avenir and Lux Capital (existing backers).",
       "dateAdded": "2026-03-31",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
+        "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
         "https://salestools.io/es/report/physical-intelligence-raises-600-million-series-b",
         "https://news.bloomberglaw.com/private-equity/robotics-startup-physical-intelligence-valued-at-5-6-billion",
         "https://news.bloomberglaw.com/artificial-intelligence/ai-robotics-lab-in-talks-to-nab-1-billion-at-11-billion-value"
@@ -1711,30 +1746,31 @@
       "geo": "Lisbon, Portugal",
       "founded": null,
       "stage": "Series D",
-      "raised": "$580M",
-      "raisedUsdM": 580,
+      "raised": "€13 million from EIFO",
+      "raisedUsdM": 14.0,
       "raisedBasis": "latest_round",
       "investors": [
         "UC Investments",
         "Baillie Gifford"
       ],
       "lastRound": {
-        "round": "Series D",
-        "amount": "$580M",
-        "date": "2026-09",
-        "leads": "UC Investments, Baillie Gifford",
-        "valuation": "$6.4B",
-        "source": "https://pulse2.com/tekever-raises-580-million-series-d-at-6-4-billion-valuation/"
+        "round": "Series D (new closing)",
+        "amount": "€13 million from EIFO",
+        "date": "2026-11",
+        "leads": "",
+        "valuation": "€5.7 billion ($6.4 billion)",
+        "source": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/"
       },
       "exit": null,
       "status": "tracking",
       "writeUp": null,
-      "note": "First close of a $580M Series D at $6.4B (Sep 2026), led by UC Investments and Baillie Gifford.",
+      "note": "Tekever raised €13 million from EIFO (Series D (new closing)) at €5.7 billion ($6.4 billion).",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
+        "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/",
         "https://pulse2.com/tekever-raises-580-million-series-d-at-6-4-billion-valuation/"
       ]
     },
@@ -3273,7 +3309,7 @@
       "sourceUrl": null
     }
   ],
-  "heldForReview": 3,
+  "heldForReview": 0,
   "memos": {},
   "writtenMemos": {
     "wexler": {

@@ -557,22 +557,23 @@
       "Index Ventures"
     ],
     "lastRound": {
-      "round": "Series B",
-      "amount": "$600M",
-      "date": "2025-11",
-      "leads": "CapitalG",
-      "valuation": "$5.6B",
-      "source": "https://salestools.io/es/report/physical-intelligence-raises-600-million-series-b"
+      "round": "Not stated",
+      "amount": "$1.5B",
+      "date": "2026-12",
+      "leads": "Avenir and Lux Capital (existing backers)",
+      "valuation": "$20.6 billion",
+      "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
     },
     "exit": null,
     "status": "leader",
     "writeUp": null,
-    "note": "Raised a $600M Series B at $5.6B led by CapitalG (Nov 2025). Reported in talks to raise about $1B at $11B (Bloomberg, Mar 2026); no close confirmed.",
+    "note": "Physical Intelligence raised $1.5B (Not stated) at $20.6 billion, led by Avenir and Lux Capital (existing backers).",
     "dateAdded": "2026-03-31",
-    "lastVerified": "2026-12-21",
+    "lastVerified": "2026-12-23",
     "verifiedBy": "weekly-run",
     "confidence": "medium",
     "sources": [
+      "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
       "https://salestools.io/es/report/physical-intelligence-raises-600-million-series-b",
       "https://news.bloomberglaw.com/private-equity/robotics-startup-physical-intelligence-valued-at-5-6-billion",
       "https://news.bloomberglaw.com/artificial-intelligence/ai-robotics-lab-in-talks-to-nab-1-billion-at-11-billion-value"
@@ -981,30 +982,31 @@
     "geo": "Lisbon, Portugal",
     "founded": null,
     "stage": "Series D",
-    "raised": "$580M",
-    "raisedUsdM": 580,
+    "raised": "€13 million from EIFO",
+    "raisedUsdM": 14.0,
     "raisedBasis": "latest_round",
     "investors": [
       "UC Investments",
       "Baillie Gifford"
     ],
     "lastRound": {
-      "round": "Series D",
-      "amount": "$580M",
-      "date": "2026-09",
-      "leads": "UC Investments, Baillie Gifford",
-      "valuation": "$6.4B",
-      "source": "https://pulse2.com/tekever-raises-580-million-series-d-at-6-4-billion-valuation/"
+      "round": "Series D (new closing)",
+      "amount": "€13 million from EIFO",
+      "date": "2026-11",
+      "leads": "",
+      "valuation": "€5.7 billion ($6.4 billion)",
+      "source": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/"
     },
     "exit": null,
     "status": "tracking",
     "writeUp": null,
-    "note": "First close of a $580M Series D at $6.4B (Sep 2026), led by UC Investments and Baillie Gifford.",
+    "note": "Tekever raised €13 million from EIFO (Series D (new closing)) at €5.7 billion ($6.4 billion).",
     "dateAdded": "2026-10-13",
-    "lastVerified": "2026-12-21",
+    "lastVerified": "2026-12-23",
     "verifiedBy": "weekly-run",
     "confidence": "high",
     "sources": [
+      "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/",
       "https://pulse2.com/tekever-raises-580-million-series-d-at-6-4-billion-valuation/"
     ]
   },
