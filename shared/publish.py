@@ -51,6 +51,24 @@ def write_edition(run: dict) -> dict:
     return edition
 
 
+def _memos(config: dict, hidden: set) -> dict:
+    """Reviewed agent memos, keyed by slug. Unreviewed ones, and companies left to a person, stay out."""
+    if not config.get("memos", {}).get("enabled"):
+        return {}
+    by_hand = {n.lower() for n in config.get("memos", {}).get("by_hand", [])}
+    out = {}
+    for path in sorted((DATA / "memos").glob("*.json")):
+        if path.name == "human.json":
+            continue
+        m = _read(path, None)
+        if not m or not m.get("reviewed") or m["company"].lower() in hidden or m["company"].lower() in by_hand:
+            continue
+        out[m["slug"]] = {k: m[k] for k in ("company", "date", "permission", "fit", "moat", "mustBeTrue", "questions", "acquirers") if k in m}
+        if config["memos"].get("show_scores") and m.get("scores"):
+            out[m["slug"]]["scores"] = m["scores"]
+    return out
+
+
 def build(config: dict | None = None) -> dict:
     config = config or load_config()
     thesis = config["thesis"]
@@ -99,6 +117,9 @@ def build(config: dict | None = None) -> dict:
         "companies": companies,
         "candidates": candidates,
         "heldForReview": len(_read(REVIEW, [])),
+        "memos": _memos(config, hidden),
+        "writtenMemos": {k: v for k, v in _read(DATA / "memos" / "human.json", {}).items()},
+        "contact": config.get("contact") or {},
         "calls": [c for c in _read(DATA / "calls.json", []) if (c.get("company") or "").lower() not in hidden],
         "scout": {
             "autoAdd": bool(config.get("scout", {}).get("auto_add")),

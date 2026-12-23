@@ -49,6 +49,7 @@ MODELS = {
     "refresh": FAST,      # weekly company refresh (web search)
     "synthesise": DEEP,   # trend synthesis, brief writing
     "promote": DEEP,      # calibrated recommendations
+    "memo": DEEP,         # one short memo per company, from its sourced record
 }
 
 # ── Usage meter ──────────────────────────────────────────────────────────────

@@ -1,0 +1,44 @@
+name: Write mini-memos
+
+# One short memo per company, from its sourced record. Only companies whose
+# record has changed are rewritten. A memo is not published until a person
+# sets "reviewed": true in its file. Run by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rewrite every memo, changed or not"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  memos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Write the memos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          THESIS_PROVIDER: ${{ vars.THESIS_PROVIDER }}
+          THESIS_MODEL_FAST: ${{ vars.THESIS_MODEL_FAST }}
+          THESIS_MODEL_DEEP: ${{ vars.THESIS_MODEL_DEEP }}
+        run: python main.py memo ${{ inputs.force && '--force' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "thesis-agent[bot]"
+          git config user.email "thesis-agent[bot]@users.noreply.github.com"
+          git add data/memos || true
+          git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
+          git commit -m "Mini-memos $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash -X theirs origin main
+          git push

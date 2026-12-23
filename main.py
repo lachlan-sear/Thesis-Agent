@@ -125,8 +125,8 @@ def cmd_calibrate(args):
         except Exception as e:
             print(f"  [STOP] {e}")
             break
-        rows.append({"name": c["name"], "onMap": c["sector"], "placed": ev.sector, "score": ev.composite_score,
-                     "action": ev.action.value, "scores": ev.scores})
+        # The file is public: keep the spread, not who scored what.
+        rows.append({"onMap": c["sector"], "placed": ev.sector, "score": ev.composite_score, "action": ev.action.value})
         print(f"  {ev.composite_score:4.1f}  {c['name']}  (on the map: {c['sector']}; placed: {ev.sector or '?'}; {ev.action.value})")
     scored = sorted(r["score"] for r in rows if r["score"] > 0)
     if not scored:
@@ -145,8 +145,8 @@ def cmd_calibrate(args):
              f"upper quartile {summary['upperQuartile']}, highest {scored[-1]}",
              f"- Bar in force: {summary['thresholdInForce']}",
              f"- Placed in the same orbit as the map: {summary['sectorAgreement']} of {len(rows)}", "",
-             "| Company | On the map | Placed | Score | Action |", "|---|---|---|---|---|"]
-    lines += [f"| {r['name']} | {r['onMap']} | {r['placed'] or '?'} | {r['score']} | {r['action']} |"
+             "| On the map | Placed | Score | Action |", "|---|---|---|---|"]
+    lines += [f"| {r['onMap']} | {r['placed'] or '?'} | {r['score']} | {r['action']} |"
               for r in sorted(rows, key=lambda r: -r["score"])]
     (out / f"calibration_{today}.md").write_text("\n".join(lines) + "\n")
     print(f"\n  Lower quartile {summary['lowerQuartile']}, median {summary['median']}; bar in force {summary['thresholdInForce']}")
@@ -213,6 +213,11 @@ def main():
     weekly.add_argument("--skip-refresh", action="store_true", help="Scout and market scan only")
     weekly.add_argument("--max-queries", type=int, default=24)
     weekly.set_defaults(func=cmd_weekly)
+
+    memo = sub.add_parser("memo", help="Write mini-memos for companies whose record has changed")
+    memo.add_argument("--company", default=None)
+    memo.add_argument("--force", action="store_true")
+    memo.set_defaults(func=lambda a: __import__("agents.memo.memo", fromlist=["run"]).run(only=a.company, force=a.force))
 
     cal = sub.add_parser("calibrate", help="Score companies already on the map, to set the scout's bar")
     cal.add_argument("--per-sector", type=int, default=3)

@@ -10,364 +10,112 @@
   "sectorAgreement": 16,
   "results": [
     {
-      "name": "Harvey",
       "onMap": "regulated",
       "placed": "regulated",
       "score": 6.9,
-      "action": "track",
-      "scores": {
-        "thesis_fit": 6,
-        "permission_moat": 6,
-        "data_advantage": 5,
-        "customer_durability": 8,
-        "founder_quality": 7,
-        "growth_inflection": 9,
-        "unit_economics": 5,
-        "funding_stage_score": 8,
-        "tam_score": 9,
-        "gtm_score": 7,
-        "exit_potential": 8
-      }
+      "action": "track"
     },
     {
-      "name": "Avantos",
       "onMap": "regulated",
       "placed": "regulated",
       "score": 4.9,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 5,
-        "permission_moat": 4,
-        "data_advantage": null,
-        "customer_durability": 5,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": 5,
-        "funding_stage_score": null,
-        "tam_score": 6,
-        "gtm_score": null,
-        "exit_potential": 5
-      }
+      "action": "watch"
     },
     {
-      "name": "Burst",
       "onMap": "regulated",
       "placed": "none",
       "score": 2.9,
-      "action": "skip",
-      "scores": {
-        "thesis_fit": 2,
-        "permission_moat": 3,
-        "data_advantage": null,
-        "customer_durability": 4,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 3,
-        "gtm_score": 3,
-        "exit_potential": 3
-      }
+      "action": "skip"
     },
     {
-      "name": "Helsing",
       "onMap": "defence",
       "placed": "defence",
       "score": 7.3,
-      "action": "track",
-      "scores": {
-        "thesis_fit": 7,
-        "permission_moat": 8,
-        "data_advantage": 5,
-        "customer_durability": 8,
-        "founder_quality": 7,
-        "growth_inflection": 8,
-        "unit_economics": 4,
-        "funding_stage_score": 9,
-        "tam_score": 9,
-        "gtm_score": 8,
-        "exit_potential": 7
-      }
+      "action": "track"
     },
     {
-      "name": "Comand AI",
       "onMap": "defence",
       "placed": "defence",
       "score": 5.7,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 7,
-        "permission_moat": 5,
-        "data_advantage": 4,
-        "customer_durability": 7,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 6,
-        "gtm_score": 4,
-        "exit_potential": 6
-      }
+      "action": "watch"
     },
     {
-      "name": "Vizgard",
       "onMap": "defence",
       "placed": "defence",
       "score": 5.3,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 5,
-        "permission_moat": null,
-        "data_advantage": null,
-        "customer_durability": null,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 6,
-        "gtm_score": null,
-        "exit_potential": 5
-      }
+      "action": "watch"
     },
     {
-      "name": "Wayve",
       "onMap": "robotics",
       "placed": "robotics",
       "score": 7.5,
-      "action": "track",
-      "scores": {
-        "thesis_fit": 8,
-        "permission_moat": 7,
-        "data_advantage": 8,
-        "customer_durability": 7,
-        "founder_quality": 8,
-        "growth_inflection": 7,
-        "unit_economics": null,
-        "funding_stage_score": 8,
-        "tam_score": 9,
-        "gtm_score": 6,
-        "exit_potential": 7
-      }
+      "action": "track"
     },
     {
-      "name": "Orca.AI",
       "onMap": "robotics",
       "placed": "robotics",
       "score": 5.5,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 6,
-        "permission_moat": 5,
-        "data_advantage": null,
-        "customer_durability": 6,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 5,
-        "gtm_score": null,
-        "exit_potential": 5
-      }
+      "action": "watch"
     },
     {
-      "name": "Neuracore",
       "onMap": "robotics",
       "placed": "robotics",
       "score": 3.8,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 4,
-        "permission_moat": 3,
-        "data_advantage": 3,
-        "customer_durability": 4,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": 5,
-        "funding_stage_score": null,
-        "tam_score": 5,
-        "gtm_score": 3,
-        "exit_potential": 4
-      }
+      "action": "watch"
     },
     {
-      "name": "Cogent Security",
       "onMap": "assurance",
       "placed": "none",
       "score": 3.0,
-      "action": "skip",
-      "scores": {
-        "thesis_fit": 2,
-        "permission_moat": 2,
-        "data_advantage": null,
-        "customer_durability": 4,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 5,
-        "gtm_score": null,
-        "exit_potential": 4
-      }
+      "action": "skip"
     },
     {
-      "name": "BeyondMath",
       "onMap": "assurance",
       "placed": "assurance",
       "score": 4.7,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 4,
-        "permission_moat": null,
-        "data_advantage": null,
-        "customer_durability": null,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 6,
-        "gtm_score": null,
-        "exit_potential": 5
-      }
+      "action": "watch"
     },
     {
-      "name": "Pillar",
       "onMap": "assurance",
       "placed": "assurance",
       "score": 5.4,
-      "action": "skip",
-      "scores": {
-        "thesis_fit": 5,
-        "permission_moat": 4,
-        "data_advantage": null,
-        "customer_durability": 6,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 7,
-        "gtm_score": 5,
-        "exit_potential": 7
-      }
+      "action": "skip"
     },
     {
-      "name": "Mercor",
       "onMap": "data",
       "placed": "data",
       "score": 5.9,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 7,
-        "permission_moat": 5,
-        "data_advantage": 6,
-        "customer_durability": 5,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": 5,
-        "funding_stage_score": null,
-        "tam_score": 7,
-        "gtm_score": 6,
-        "exit_potential": 6
-      }
+      "action": "watch"
     },
     {
-      "name": "Halluminate",
       "onMap": "data",
       "placed": "data",
       "score": 4.1,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 5,
-        "permission_moat": 3,
-        "data_advantage": 4,
-        "customer_durability": 4,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": 4,
-        "funding_stage_score": null,
-        "tam_score": 5,
-        "gtm_score": 4,
-        "exit_potential": 4
-      }
+      "action": "watch"
     },
     {
-      "name": "Surge AI",
       "onMap": "data",
       "placed": "data",
       "score": 5.7,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 6,
-        "permission_moat": 4,
-        "data_advantage": 6,
-        "customer_durability": 5,
-        "founder_quality": null,
-        "growth_inflection": 7,
-        "unit_economics": 5,
-        "funding_stage_score": null,
-        "tam_score": 8,
-        "gtm_score": 6,
-        "exit_potential": 6
-      }
+      "action": "watch"
     },
     {
-      "name": "Luma AI",
       "onMap": "media",
       "placed": "media",
       "score": 4.3,
-      "action": "skip",
-      "scores": {
-        "thesis_fit": 4,
-        "permission_moat": 3,
-        "data_advantage": 3,
-        "customer_durability": 5,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": null,
-        "funding_stage_score": null,
-        "tam_score": 7,
-        "gtm_score": 4,
-        "exit_potential": 6
-      }
+      "action": "skip"
     },
     {
-      "name": "Moonvalley",
       "onMap": "media",
       "placed": "media",
       "score": 6.4,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 8,
-        "permission_moat": 7,
-        "data_advantage": 7,
-        "customer_durability": 6,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": 4,
-        "funding_stage_score": null,
-        "tam_score": 6,
-        "gtm_score": 5,
-        "exit_potential": 6
-      }
+      "action": "watch"
     },
     {
-      "name": "Klay Vision",
       "onMap": "media",
       "placed": "media",
       "score": 6.2,
-      "action": "watch",
-      "scores": {
-        "thesis_fit": 8,
-        "permission_moat": 8,
-        "data_advantage": 5,
-        "customer_durability": 5,
-        "founder_quality": null,
-        "growth_inflection": null,
-        "unit_economics": 4,
-        "funding_stage_score": null,
-        "tam_score": 6,
-        "gtm_score": 5,
-        "exit_potential": 5
-      }
+      "action": "watch"
     }
   ]
 }

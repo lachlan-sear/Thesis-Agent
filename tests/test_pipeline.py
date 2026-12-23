@@ -523,3 +523,48 @@ def test_research_prose_never_becomes_a_place():
     assert _short_place("Berlin, DE") == "Berlin, DE"
     assert _short_place("Operates across many allied nations, with offices planned in several of them over five years") is None
     assert _short_place(None) is None
+
+
+# ---- 23 Dec 2026: mini-memos ----
+
+def test_memo_is_written_from_the_record_and_held_until_reviewed(sandbox, monkeypatch):
+    from agents.memo import memo
+    from shared import tracker, publish
+    from shared.config_loader import load_config
+    config = load_config()
+    config["memos"] = {"enabled": True, "show_scores": False, "by_hand": ["Hand Written Co"]}
+    companies = tracker.load()
+    first = next(c for c in companies if c.get("status") != "exited")
+    monkeypatch.setattr(memo, "MEMOS", sandbox / "memos")
+    seen = {}
+
+    class Fake:
+        def complete_json(self, task_type, system, prompt, max_tokens=0):
+            seen["task"], seen["system"], seen["prompt"] = task_type, system, prompt
+            return {"permission": "A certificate.  It holds one.", "fit": "It sells where permission is the gate.",
+                    "moat": "Regulatory or approval", "must_be_true": ["a", "b", "c", "d"], "questions": ["q"],
+                    "acquirers": "An incumbent platform.", "scores": {"thesis_fit": 9}}
+
+    counts = memo.run(only=first["name"], config=config, client=Fake())
+    assert counts["written"] == 1 and seen["task"] == "memo"
+    assert "State no figure" in seen["system"] and '"scores"' not in seen["system"]
+    assert first["name"] in seen["prompt"] and "http" not in seen["prompt"]      # sources are not fed back as text
+    m = json.loads((sandbox / "memos" / f"{memo.slug(first['name'])}.json").read_text())
+    assert m["reviewed"] is False and m["moat"] == "regulatory or approval" and len(m["mustBeTrue"]) == 3
+    assert "scores" not in m and m["permission"] == "A certificate. It holds one."
+    # unchanged record: not rewritten
+    assert memo.run(only=first["name"], config=config, client=Fake())["current"] == 1
+    # unpublished until reviewed
+    monkeypatch.setattr(publish, "DATA", sandbox)
+    assert publish._memos(config, set()) == {}
+    m["reviewed"] = True
+    (sandbox / "memos" / f"{m['slug']}.json").write_text(json.dumps(m))
+    assert list(publish._memos(config, set())) == [m["slug"]]
+
+
+def test_memo_slug_and_by_hand():
+    from agents.memo import memo
+    assert memo.slug("Orca.AI") == "orca-ai" and memo.slug("Model ML") == "model-ml"
+    from shared.config_loader import load_config
+    by_hand = load_config()["memos"]["by_hand"]
+    assert "Mercor" in by_hand and len(by_hand) == len(set(by_hand))

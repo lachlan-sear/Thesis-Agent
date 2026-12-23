@@ -329,6 +329,20 @@ sources:
       - "{investor} defence robotics healthcare legal AI investment 2026"
 
 # The weekly refresh: what gets checked and how strictly.
+# Mini-memos: one short reading of each company's sourced record (python main.py memo).
+memos:
+  enabled: true
+  # Rubric scores are left out of memos by default: a number worked out from a
+  # few public lines reads as a verdict the record cannot support.
+  show_scores: false
+  # Written by a person, never by the model.
+  by_hand: ["Artificial Societies", "Model ML", "Rogo", "Devotion AI Labs", "Cypress Labs", "Melotech",
+            "Legora", "Halluminate", "Mercor", "Symbal", "Higgsfield"]
+
+# How a reader asks for a written memo. Add `email:` to make the button open a ready-made email.
+contact:
+  linkedin: "https://www.linkedin.com/in/lachlan-sear-41b84b131/"
+
 scout:
   auto_add: true       # the strongest finds join the map as pending; false keeps everything in the inbox
   # The bar for joining the map on its own. Set from `python main.py calibrate`
