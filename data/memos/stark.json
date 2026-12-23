@@ -4,7 +4,7 @@
   "sector": "defence",
   "date": "2026-12-23",
   "basis": "agent",
-  "reviewed": false,
+  "reviewed": true,
   "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The public record shows Sequoia and Founders Fund backing a reported €500M round in June 2026.",
   "fit": "Stark builds autonomous strike and surveillance drones, which are uncrewed systems sold to defence customers. It is based in Berlin. A reported €500M round at €3.2–3.5B places it among the better-funded companies in defence and dual-use.",
   "moat": "regulatory or approval",
@@ -19,5 +19,6 @@
     "How much of its autonomy stack is proprietary, and what data do fielded systems return?"
   ],
   "acquirers": "European and US defence primes seeking autonomous strike and surveillance capability would be natural buyers.",
-  "factsHash": "09db867076fc1b40"
+  "factsHash": "09db867076fc1b40",
+  "reviewedBy": "checked against the record, 23 Dec 2026"
 }
