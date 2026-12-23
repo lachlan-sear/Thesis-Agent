@@ -365,6 +365,7 @@ refresh:
   max_companies: 60            # cost cap per run
   stale_after_days: 30
   require_source_match: true   # a change is applied only if its source page contains it
+  second_source_attempts: 2    # when a source fails the check, look for another page this many times, then hold
   hold_low_confidence: true    # low-confidence findings go to data/review.json, not the tracker
 
 scheduling:

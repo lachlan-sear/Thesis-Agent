@@ -112,6 +112,68 @@ def research(client, company: dict) -> tuple[dict, list[dict]]:
 
 
 
+RECOVER = """A report says this about {name} ({description}):
+  {claim}
+The page it came from could not be used: {reason}.
+Pages already tried (do not return these): {tried}
+
+Find ONE other public page that states this event next to the company's name: the company's own announcement,
+or a news report. Do not guess, and do not return a page you have not read.
+
+Return JSON only:
+{{"found": true or false,
+  "change": {{"kind": "{kind}", "round": "", "amount": "as that page states it", "date": "YYYY-MM", "leads": "",
+             "valuation": "", "total_raised": "", "acquirer": "", "type": "", "state": "", "source": "the page's URL"}}}}"""
+
+# Why a check failed, as a code: the two a second source can fix, and the one it cannot.
+UNREADABLE = "source could not be read"
+NOT_STATED = "does not state this change"
+
+
+def _claim(change: dict) -> str:
+    if change.get("kind") == "exit":
+        return f"acquired by {change.get('acquirer') or 'an unnamed buyer'} ({change.get('date') or 'date unknown'})"
+    if change.get("kind") == "shutdown":
+        return f"shut down ({change.get('date') or 'date unknown'})"
+    bits = [change.get("amount") or "an undisclosed amount", change.get("round") or "funding round", change.get("date") or ""]
+    lead = f", led by {change['leads']}" if change.get("leads") else ""
+    return "raised " + " ".join(b for b in bits if b and b.lower() != "not stated") + lead
+
+
+def recover(client, company: dict, change: dict, reason: str, fetch=verify.fetch_text,
+            attempts: int = 2, tried: list[str] | None = None) -> tuple[dict | None, str, list[str]]:
+    """
+    A change failed its source check. Look for another page that states it, at most `attempts` times,
+    each time told which pages have already failed. The same check decides; nothing is taken on trust.
+    Returns (the change with its new source, or None; the last reason; every page tried).
+    """
+    from shared.claude_client import _extract_json
+    tried = list(dict.fromkeys([*(tried or []), *([change["source"]] if change.get("source") else [])]))
+    if not (UNREADABLE in reason or NOT_STATED in reason):
+        return None, reason, tried          # nothing a second source would fix
+    for _ in range(max(0, attempts)):
+        prompt = RECOVER.format(name=company["name"], description=company.get("description", ""), claim=_claim(change),
+                                reason=reason, tried=", ".join(tried) or "none", kind=change["kind"])
+        try:
+            text, citations = client.search(prompt, task_type="refresh", system=SYSTEM)
+            answer = _extract_json(text)
+        except Exception as e:
+            reason = f"second-source search failed ({type(e).__name__})"
+            continue
+        found = (answer or {}).get("change") or {}
+        src = (found.get("source") or "").strip()
+        if not (answer or {}).get("found") or not src or verify._norm_url(src) in {verify._norm_url(u) for u in tried}:
+            reason = "no second source found"
+            break                            # no new evidence: another identical attempt would not help
+        tried.append(src)
+        candidate = {**change, **{k: v for k, v in found.items() if v}, "kind": change["kind"]}
+        ok, why, _ = verify.check(company["name"], candidate, citations, fetch, aliases=company.get("aliases") or [])
+        if ok:
+            return candidate, why, tried
+        reason = why
+    return None, reason, tried
+
+
 _NO_LEAD = re.compile(r"^\s*(not named|none|n/?a|unknown|undisclosed|not disclosed|no lead|unnamed)\b", re.I)
 
 
@@ -227,7 +289,15 @@ def run_refresh(config: dict | None = None, client=None, dry_run: bool = False,
                     ok_any = True
                     print(f"    ✓ {ch['kind']}: {reason}")
                 else:
-                    held.append({"date": today_s, "company": c["name"], "change": ch, "reason": reason})
+                    fixed, reason2, tried = (recover(client, c, ch, reason, fetch, attempts=rcfg.get("second_source_attempts", 2))
+                                             if rcfg.get("require_source_match", True) else (None, reason, []))
+                    if fixed and not (fixed["kind"] == "round" and (_already_known(c, fixed) or _older_than_last_round(c, fixed))):
+                        accepted.append(apply(c, fixed, today_s))
+                        ok_any = True
+                        print(f"    ✓ {fixed['kind']}: {reason2} (second source)")
+                        continue
+                    held.append({"date": today_s, "company": c["name"], "change": ch, "reason": reason,
+                                 "tried": tried, "status": "exhausted" if len(tried) > 1 else "held"})
                     print(f"    ✗ held: {ch['kind']} — {reason}")
             c["lastVerified"] = today_s
             if ok_any or c.get("verifiedBy") != "pending":
@@ -245,3 +315,49 @@ def run_refresh(config: dict | None = None, client=None, dry_run: bool = False,
         (tracker.DATA / "last_run.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
     print(f"\n  REFRESH COMPLETE — {checked} checked | {len(accepted)} applied | {len(held)} held for review\n")
     return result
+
+
+def run_recheck(config: dict | None = None, client=None, fetch=verify.fetch_text, today: date | None = None) -> dict:
+    """
+    Go back over what is held for review and look for a second source for each. What now passes the
+    check is applied and added to the current edition's record; the rest stays held, marked with what was tried.
+    """
+    config = config or load_config()
+    today_s = (today or datetime.now(timezone.utc).date()).isoformat()
+    attempts = config.get("refresh", {}).get("second_source_attempts", 2)
+    companies = tracker.load()
+    by_name = {c["name"].lower(): c for c in companies}
+    held = json.loads(REVIEW_PATH.read_text()) if REVIEW_PATH.exists() else []
+    if client is None and held:
+        from shared.claude_client import get_client
+        client = get_client()
+    applied, still = [], []
+    print(f"\n  RECHECK — {len(held)} held for review")
+    for item in held:
+        c, ch = by_name.get(item["company"].lower()), dict(item["change"])
+        if not c or c.get("status") in ("exited", "shut_down"):
+            still.append(item)
+            continue
+        fixed, reason, tried = recover(client, c, ch, item.get("reason", ""), fetch, attempts=attempts, tried=item.get("tried"))
+        if fixed and fixed["kind"] == "round" and _already_known(c, fixed):
+            print(f"    = {c['name']}: already on the record")      # the tracker caught up by another route
+            continue
+        if fixed and not (fixed["kind"] == "round" and _older_than_last_round(c, fixed)):
+            applied.append(apply(c, fixed, today_s))
+            c["lastVerified"] = today_s
+            print(f"    ✓ {c['name']}: {reason} (second source)")
+        else:
+            still.append({**item, "reason": reason if not fixed else "older than the round already recorded; check by hand",
+                          "tried": tried, "status": "exhausted", "rechecked": today_s})
+            print(f"    ✗ {c['name']}: still held — {reason}")
+    if applied:
+        tracker.save(companies)
+        run_path = tracker.DATA / "last_run.json"
+        run = json.loads(run_path.read_text()) if run_path.exists() else {"date": today_s, "kind": "manual", "checked": 0, "applied": []}
+        if isinstance(run.get("applied"), list):
+            run["applied"] = run["applied"] + applied
+        run["held"] = len(still)
+        run_path.write_text(json.dumps(run, indent=2, ensure_ascii=False) + "\n")
+    REVIEW_PATH.write_text(json.dumps(still, indent=2, ensure_ascii=False) + "\n")
+    print(f"  RECHECK COMPLETE — {len(applied)} applied | {len(still)} still held\n")
+    return {"applied": applied, "held": len(still)}

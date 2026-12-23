@@ -86,6 +86,31 @@ def _save_seen(names: set[str]) -> None:
     SEEN_PATH.write_text(json.dumps(sorted(_load_seen() | names), indent=1) + "\n")
 
 
+DECISIONS_PATH = Path(__file__).parent.parent.parent / "data" / "decisions.json"
+
+
+def _save_decisions(date: str, evaluations: list, joined: set[str], radar: set[str], config: dict) -> None:
+    """
+    What the scout scored and what became of each: joined the map, kept on the radar, or passed.
+    Scores and reasons are left out on purpose: this file is public, and a low number worked out from
+    a few search results is not a fair thing to publish about a company.
+    """
+    try:
+        prior = json.loads(DECISIONS_PATH.read_text())
+    except Exception:
+        prior = []
+    excluded = exclusions(config)
+    rows = []
+    for ev in evaluations:
+        key = ev.company_name.lower().strip()
+        if key in excluded:
+            continue
+        rows.append({"date": date, "name": ev.company_name,
+                     "outcome": "joined" if key in joined else "radar" if key in radar else "passed",
+                     "brief": f"outputs/weekly/scout_{date}.md"})
+    DECISIONS_PATH.write_text(json.dumps((rows + prior)[:2000], indent=1, ensure_ascii=False) + "\n")
+
+
 def _save_candidates(brief, candidates, config) -> None:
     """Scout's track and watch recommendations: the inbox a partner reviews. Never auto-added to the tracker."""
     try:
@@ -411,7 +436,10 @@ def run_scout(
 
     if not dry_run:
         _save_candidates(brief, deduped, config)
-        join_map(enriched_track, deduped, config, brief.date)
+        joined = join_map(enriched_track, deduped, config, brief.date) or []
+        _save_decisions(brief.date, evaluations,
+                        joined={str(j.get("company") or j.get("name") or "").lower().strip() for j in joined},
+                        radar={c.name.lower().strip() for c in enriched_track + enriched_watch}, config=config)
 
     output_path = Path(output_dir)
     output_path.mkdir(parents=True, exist_ok=True)

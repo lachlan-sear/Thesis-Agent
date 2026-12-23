@@ -219,6 +219,9 @@ def main():
     memo.add_argument("--force", action="store_true")
     memo.set_defaults(func=lambda a: __import__("agents.memo.memo", fromlist=["run"]).run(only=a.company, force=a.force))
 
+    sub.add_parser("recheck", help="Look for a second source for each change held for review").set_defaults(
+        func=lambda a: (__import__("agents.refresh.refresh", fromlist=["run_recheck"]).run_recheck(), cmd_publish(a)))
+
     cal = sub.add_parser("calibrate", help="Score companies already on the map, to set the scout's bar")
     cal.add_argument("--per-sector", type=int, default=3)
     cal.set_defaults(func=cmd_calibrate)

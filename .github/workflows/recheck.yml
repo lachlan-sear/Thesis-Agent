@@ -1,0 +1,42 @@
+name: Recheck held changes
+
+# For each change held for review, look for a second public page that states it
+# (twice at most). What passes the same source check is applied; the rest stays
+# held, marked with the pages tried. Run by hand.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Recheck
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          THESIS_PROVIDER: ${{ vars.THESIS_PROVIDER }}
+          THESIS_MODEL_FAST: ${{ vars.THESIS_MODEL_FAST }}
+          THESIS_MODEL_DEEP: ${{ vars.THESIS_MODEL_DEEP }}
+        run: python main.py recheck
+      - name: Commit
+        run: |
+          git config user.name "thesis-agent[bot]"
+          git config user.email "thesis-agent[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
+          git commit -m "Recheck of held changes $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash -X theirs origin main
+          python main.py publish
+          git add data
+          git diff --cached --quiet || git commit -m "Published data rebuilt after merge"
+          git push

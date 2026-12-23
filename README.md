@@ -188,3 +188,18 @@ is in `data/reports/`. Needs `pip install playwright` and
 ## Calls
 
 `data/calls.json` is the ledger shown on the Observatory: what was said, when, what has happened since, and what would make it wrong. Add a call when it is made; afterwards change only its `status` and `outcome`.
+
+## When a source fails the check
+
+A change is applied only when its source page states it next to the company's name. When the page cannot be read, or
+does not say so, the agent no longer stops there: it looks for another public page that states the same event, at most
+`refresh.second_source_attempts` times (2), each time told which pages have already failed. The same check decides.
+What still fails is held in `data/review.json` with the pages tried and `"status": "exhausted"`, for a person.
+
+`python main.py recheck` (workflow: "Recheck held changes") runs that search over everything already held.
+
+## What the scout looked at
+
+`data/decisions.json` lists every company the scout has scored and what became of it: `joined`, `radar` or `passed`,
+with the weekly brief that holds the reasoning. Scores are not in that file.
+

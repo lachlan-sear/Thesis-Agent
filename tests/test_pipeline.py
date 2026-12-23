@@ -575,3 +575,83 @@ def test_memo_rules_allow_ordinary_words():
     assert not BANNED.search("Record labels licence the model; the public record shows three.")
     assert BANNED.search("The RECORD shows no contracts.")
     assert BANNED.search("It sits outside the fund's focus.")
+
+
+class _SecondSource:
+    """Stands in for the model: hands back the pages it is told to, one per search, and records what it was asked."""
+    def __init__(self, answers):
+        self.answers, self.prompts = list(answers), []
+
+    def search(self, prompt, task_type="refresh", system=""):
+        import json as _j
+        self.prompts.append(prompt)
+        a = self.answers.pop(0)
+        return _j.dumps(a), [{"url": (a.get("change") or {}).get("source", ""), "cited_text": ""}]
+
+
+def test_second_source_rescues_an_unreadable_page():
+    from agents.refresh.refresh import recover
+    co = {"name": "Acme Robotics", "description": "robots"}
+    ch = {"kind": "round", "round": "Series B", "amount": "$40M", "date": "2026-12", "source": "https://paywalled.example/a"}
+    pages = {"https://acme.example/news": "Acme Robotics has raised $40M in a Series B round."}
+    client = _SecondSource([{"found": True, "change": {"kind": "round", "amount": "$40M", "source": "https://acme.example/news"}}])
+    fixed, why, tried = recover(client, co, ch, "source could not be read and the search retrieved nothing from it", fetch=pages.get)
+    assert fixed and fixed["source"] == "https://acme.example/news" and fixed["round"] == "Series B"
+    assert tried == ["https://paywalled.example/a", "https://acme.example/news"]
+
+
+def test_second_source_is_checked_bounded_and_told_what_failed():
+    from agents.refresh.refresh import recover
+    co = {"name": "Acme Robotics", "description": "robots"}
+    ch = {"kind": "round", "amount": "$40M", "source": "https://paywalled.example/a"}
+    pages = {"https://blog.example/1": "Robotics funding hit $40M somewhere.", "https://blog.example/2": "Nothing about it."}
+    client = _SecondSource([{"found": True, "change": {"kind": "round", "amount": "$40M", "source": f"https://blog.example/{i}"}} for i in (1, 2, 3)])
+    fixed, why, tried = recover(client, co, ch, "source could not be read", fetch=pages.get, attempts=2)
+    assert fixed is None and len(client.prompts) == 2            # two tries, then stop
+    assert "https://blog.example/1" in client.prompts[1]           # the second try knows what already failed
+    assert len(tried) == 3
+
+
+def test_second_source_stops_when_nothing_new_and_skips_other_failures():
+    from agents.refresh.refresh import recover
+    co = {"name": "Acme Robotics"}
+    ch = {"kind": "round", "amount": "$40M", "source": "https://a.example/x"}
+    client = _SecondSource([{"found": True, "change": {"source": "https://a.example/x"}}, {"found": True, "change": {"source": "https://b.example"}}])
+    assert recover(client, co, ch, "source could not be read", fetch=lambda u: None)[0] is None and len(client.prompts) == 1
+    assert recover(client, co, ch, "older than the round already recorded; check by hand", fetch=lambda u: None)[0] is None and len(client.prompts) == 1
+
+
+def test_recheck_applies_what_passes_and_keeps_the_edition(sandbox):
+    import json as _j
+    from agents.refresh import refresh
+    from shared import tracker
+    cos = tracker.load()
+    c = next(x for x in cos if x.get("status") not in ("exited", "shut_down"))
+    held = [{"date": "2026-12-01", "company": c["name"], "reason": "source could not be read and the search retrieved nothing from it",
+             "change": {"kind": "round", "round": "Series Z", "amount": "$987M", "date": "2027-01", "source": "https://paywalled.example/a"}},
+            {"date": "2026-12-01", "company": c["name"], "reason": "the source does not state this change next to the company's name",
+             "change": {"kind": "round", "round": "Series Y", "amount": "$1M", "date": "2027-01", "source": "https://x.example/b"}}]
+    refresh.REVIEW_PATH.write_text(_j.dumps(held))
+    run_path = tracker.DATA / "last_run.json"
+    run_path.write_text(_j.dumps({"date": "2026-12-21", "kind": "weekly", "checked": 5, "applied": [{"company": "Kept"}], "held": 2, "note": "by hand"}))
+    pages = {"https://news.example/z": f"{c['name']} has raised $987M in a Series Z round."}
+    client = _SecondSource([{"found": True, "change": {"kind": "round", "amount": "$987M", "source": "https://news.example/z"}}, {"found": False}])
+    out = refresh.run_recheck(config={"refresh": {}}, client=client, fetch=pages.get)
+    assert len(out["applied"]) == 1 and out["held"] == 1
+    run = _j.loads(run_path.read_text())
+    assert run["applied"][0] == {"company": "Kept"} and len(run["applied"]) == 2 and run["note"] == "by hand" and run["held"] == 1
+    left = _j.loads(refresh.REVIEW_PATH.read_text())
+    assert left[0]["status"] == "exhausted" and left[0]["change"]["amount"] == "$1M"
+    assert next(x for x in tracker.load() if x["name"] == c["name"])["lastRound"]["amount"] == "$987M"
+
+
+def test_scout_ledger_has_outcomes_and_no_scores(tmp_path, monkeypatch):
+    import json as _j
+    from types import SimpleNamespace as NS
+    from agents.scout import scout
+    monkeypatch.setattr(scout, "DECISIONS_PATH", tmp_path / "decisions.json")
+    evs = [NS(company_name=n, composite_score=5.1) for n in ("Alpha", "Beta", "Gamma")]
+    scout._save_decisions("2026-12-28", evs, joined={"alpha"}, radar={"alpha", "beta"}, config={})
+    rows = _j.loads((tmp_path / "decisions.json").read_text())
+    assert [r["outcome"] for r in rows] == ["joined", "radar", "passed"]
+    assert all("score" not in r and r["brief"].endswith("scout_2026-12-28.md") for r in rows)
