@@ -331,7 +331,8 @@ sources:
 # The weekly refresh: what gets checked and how strictly.
 # Mini-memos: one short reading of each company's sourced record (python main.py memo).
 memos:
-  enabled: true
+  # Off: no agent memo is written or published until Lachlan has read the first batch and says so.
+  enabled: false
   # Rubric scores are left out of memos by default: a number worked out from a
   # few public lines reads as a verdict the record cannot support.
   show_scores: false

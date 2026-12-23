@@ -8,3 +8,6 @@ dist/
 build/
 .venv/
 venv/
+# Agent memos stay out of the public repo until approved
+data/memos/*.json
+!data/memos/human.json

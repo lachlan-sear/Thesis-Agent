@@ -147,6 +147,9 @@ def run(only: str | None = None, force: bool = False, config: dict | None = None
     """Write memos that are missing or whose company's record has changed. Returns counts."""
     config = config or load_config()
     cfg = config.get("memos", {})
+    if not cfg.get("enabled"):
+        print("  Memos are switched off in thesis.yaml (memos.enabled). Nothing written.")
+        return {"written": 0, "current": 0, "by_hand": 0, "failed": 0}
     by_hand = {n.lower() for n in cfg.get("by_hand", [])}
     MEMOS.mkdir(parents=True, exist_ok=True)
     counts = {"written": 0, "current": 0, "by_hand": 0, "failed": 0}
