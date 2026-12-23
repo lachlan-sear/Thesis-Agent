@@ -1,0 +1,23 @@
+{
+  "slug": "mozart-ai",
+  "company": "Mozart AI",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Rights holders (labels, publishers, estates and unions) decide which music models may ship, so a product needs their agreement on training and distribution. The public record shows no licence or rights-holder agreement. It does show a product built with and for musicians.",
+  "fit": "Mozart AI makes a generative audio workstation in which musicians make music with AI assistance. It sits in licensed generative media, in the music segment, where rights holders' agreement decides which models can be distributed.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Musicians adopt the workstation as their main place to make music, so switching costs build up in projects and habits.",
+    "Rights holders license or accept the models behind it, so the product can ship without litigation risk.",
+    "Usage inside the workstation yields data and loyalty that general-purpose music models cannot match."
+  ],
+  "questions": [
+    "Which models power the workstation, and were they trained on licensed material?",
+    "Has the company signed any agreements with labels, publishers or artist groups?",
+    "Who pays: individual musicians by subscription, studios, or rights holders?"
+  ],
+  "acquirers": "Music software and distribution platforms that want a musician-facing creation tool, and major labels or publishers building licensed AI offerings. The public record names no strategic investor or partner among them.",
+  "factsHash": "b631bc02d8d8be70"
+}

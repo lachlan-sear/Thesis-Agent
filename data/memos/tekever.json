@@ -1,0 +1,23 @@
+{
+  "slug": "tekever",
+  "company": "Tekever",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The public record shows a $580M Series D led by UC Investments and Baillie Gifford, but no approvals or contracts.",
+  "fit": "Tekever builds uncrewed aircraft systems for maritime and land surveillance, which is ISR and uncrewed systems sold to ministries and primes. It sits in the defence and dual-use sector and is a late-stage leader.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Approved-supplier status and export approvals with allied ministries are hard for new entrants to replicate and keep renewing.",
+    "Surveillance data from deployed aircraft improves the product in ways a competitor cannot buy or scrape.",
+    "Revenue grows from multi-year programme and service contracts, not one-off hardware sales."
+  ],
+  "questions": [
+    "Which ministries, primes or frameworks are the customers, and how much revenue is under multi-year contracts?",
+    "What share of revenue is hardware, and what share is software, data or surveillance-as-a-service?",
+    "Which export approvals and security accreditations does the company hold?"
+  ],
+  "acquirers": "Large defence primes and European defence groups would want an established uncrewed ISR supplier with fielded systems and ministry relationships. The public record names no strategic investor or partner.",
+  "factsHash": "1730ed5d99660bc1"
+}

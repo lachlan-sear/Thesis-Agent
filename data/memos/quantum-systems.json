@@ -1,0 +1,23 @@
+{
+  "slug": "quantum-systems",
+  "company": "Quantum Systems",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The public record shows Airbus as a co-lead and investor in the Series D, alongside Blackstone and Advent.",
+  "fit": "Quantum Systems makes long-range drones for reconnaissance and mapping, an uncrewed ISR product in defence and dual-use. It raised a $1.2B Series D at over $8B in July 2026, which places it among the sector's late-stage leaders.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Approved-supplier status and ministry contracts are hard for competitors to replicate and renew over a decade.",
+    "Operating data from deployed drones improves reconnaissance and mapping products in ways rivals cannot match.",
+    "Revenue from software and services grows alongside airframe sales, so margins are not set by hardware alone."
+  ],
+  "questions": [
+    "Which ministries and primes have signed contracts or framework places, and how much revenue do they represent?",
+    "What share of revenue is hardware, and what share is software, data or services?",
+    "What is Airbus's commercial role beyond being an investor?"
+  ],
+  "acquirers": "Airbus is named as a Series D co-lead and investor, so it is a strategic holder. Defence primes and large aerospace groups wanting uncrewed ISR capability are the other natural buyers. An IPO is also plausible at this scale.",
+  "factsHash": "3eac85689fea263f"
+}

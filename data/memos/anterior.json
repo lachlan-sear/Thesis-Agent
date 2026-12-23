@@ -1,0 +1,23 @@
+{
+  "slug": "anterior",
+  "company": "Anterior",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A health insurer needs clinical and regulatory sign-off, and confidence in the accuracy and liability of automated decisions, before putting AI into prior authorisation and clinical review. The public record shows no certification or approval held by Anterior.",
+  "fit": "Anterior builds AI for health-insurance prior authorisation and clinical review, a regulated workflow where licensed clinical judgement and payer approval govern what a tool may do. It is a regulated vertical AI company.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Payers keep clinical review decisions inside a system their clinicians and regulators have approved, making replacement slow",
+    "Each reviewed case adds proprietary clinical and payer data that improves accuracy beyond what a general model achieves",
+    "Pricing is tied to reviews completed, replacing outsourced clinical review labour rather than adding software seats"
+  ],
+  "questions": [
+    "Which insurers use the product in production, and how many reviews does it handle?",
+    "What audit, accuracy or regulatory evidence do payers require before approving its use?",
+    "Is revenue priced per case, per contract or per seat?"
+  ],
+  "acquirers": "Large health insurers, payer technology platforms and healthcare-services groups that run utilisation management could want the capability to automate clinical review. The public record names no strategic investor or partner.",
+  "factsHash": "975bfeda1fa5078d"
+}

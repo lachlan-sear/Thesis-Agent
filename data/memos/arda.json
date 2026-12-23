@@ -1,0 +1,23 @@
+{
+  "slug": "arda",
+  "company": "Arda",
+  "sector": "robotics",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A buyer in robotics and autonomy needs a safety case and regulatory approval to operate software-run production around people, plus procurement approval from the customer. The public record shows no certification, safety case or approved-supplier status held by Arda.",
+  "fit": "Arda builds an AI platform for autonomous manufacturing and the reshoring of Western supply chains. That places it in software-run factories, the part of robotics and autonomy concerned with returning critical manufacturing to Western countries.",
+  "moat": "data",
+  "mustBeTrue": [
+    "Each factory deployment yields process and operating data that improves the platform and cannot be obtained from the web.",
+    "Manufacturers adopt the platform for critical production and face high switching costs once it runs their lines.",
+    "Reshoring demand turns into paid, repeat contracts rather than one-off pilots."
+  ],
+  "questions": [
+    "Who are Arda's first customers, and are they signed contracts or pilots?",
+    "Does Arda run factories itself or sell software to existing manufacturers?",
+    "Which products or sectors is the platform aimed at, and does any need defence or safety approval?"
+  ],
+  "acquirers": "Large industrial automation vendors, defence primes and manufacturing platforms may want software that runs factories autonomously, to support reshoring demand. The public record names no strategic investor or partner.",
+  "factsHash": "63886df97fdf123b"
+}

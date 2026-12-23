@@ -1,0 +1,23 @@
+{
+  "slug": "vermillio",
+  "company": "Vermillio",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Generative media ships only with a licence from labels, studios, estates and unions. Rights holders need a way to track likeness and IP in AI content and to license it. Vermillio counts Sony Pictures, Sony Music and WME as clients, and Sony Music co-led its Series A.",
+  "fit": "Vermillio runs a platform that tracks and licenses name, image, likeness and IP in AI-generated content. It sits at the licensing layer of media, where rights holders decide which models may ship and who gets paid.",
+  "moat": "network",
+  "mustBeTrue": [
+    "Rights holders keep choosing one shared platform to track and license likeness and IP, rather than building the capability in-house.",
+    "Tracking data across clients improves detection and licensing in ways a new entrant cannot copy.",
+    "AI developers and platforms accept its licences as the route to ship models."
+  ],
+  "questions": [
+    "How much revenue comes from licensing fees or usage, and how much from protection subscriptions?",
+    "Are AI model developers or platforms paying customers, or only rights holders?",
+    "Does the Sony Music investment come with exclusivity or limit work with rival labels and studios?"
+  ],
+  "acquirers": "Major labels and studios, talent agencies, or content platforms and rights-management businesses could want the licensing and tracking layer. Sony Music is already an investor and Sony Pictures and Sony Music are clients.",
+  "factsHash": "a843d79f60c559c0"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "luma-ai",
+  "company": "Luma AI",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Studios and advertising agencies need rights holders' agreement (labels, studios, estates, unions) before a generative video model can ship in commercial work. The public record shows Luma AI sells image and video models and creative agents to studios and agencies.",
+  "fit": "Luma AI builds image and video generation models and creative agents for studios and advertising agencies. That puts it in generative video, where rights holders decide which models may ship. It has raised about $1.06B in total, including a $900M Series C led by HUMAIN.",
+  "moat": "data",
+  "mustBeTrue": [
+    "Studios and agencies adopt its models and agents in paid production work, not only in experiments.",
+    "Its training data and outputs are cleared with rights holders well enough for studios to rely on them.",
+    "Its own models stay ahead of general video models from large model labs."
+  ],
+  "questions": [
+    "What licences or agreements with rights holders cover the data its models are trained on?",
+    "Which studios and agencies are paying customers, and how is revenue split between subscriptions and project work?",
+    "Does usage in studio workflows generate data that improves the next model?"
+  ],
+  "acquirers": "HUMAIN, Amazon, AMD Ventures and Andreessen Horowitz are already investors. A cloud or chip platform wanting a video model franchise, or a large creative software or studio technology company wanting production-grade generation, could be a buyer.",
+  "factsHash": "3398149e1272c4e0"
+}

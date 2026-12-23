@@ -1,0 +1,23 @@
+{
+  "slug": "burst",
+  "company": "Burst",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A retailer needs approval to accept FSA/HSA health-account spending, which means distinguishing eligible from ineligible items and meeting the rules of health-account payments. The public record shows a payments platform built to let retailers accept this spending.",
+  "fit": "Burst, formerly Float, is a payments platform that lets retailers accept FSA/HSA health-account spending. It sits in regulated vertical AI through health-account payments, where eligibility rules govern what can be sold and paid for.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Retailers keep using Burst because FSA/HSA acceptance is hard and slow for a competitor to rebuild.",
+    "Eligibility and transaction data from retailers compounds into a source competitors cannot easily obtain.",
+    "Payment revenue grows with retailer volume at software-like margins."
+  ],
+  "questions": [
+    "Where does AI sit in the product, and what does it do beyond standard payments processing?",
+    "Which approvals or certifications does Burst hold for FSA/HSA acceptance, and how long did they take?",
+    "Which retailers are live, and how is revenue earned: per transaction, per retailer or a software fee?"
+  ],
+  "acquirers": "Payment processors, health-benefit administrators and retail commerce platforms that want FSA/HSA acceptance without building it. Rock Health Capital is a health-focused investor on the cap table.",
+  "factsHash": "206eb556fc6c6270"
+}

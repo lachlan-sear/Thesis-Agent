@@ -1,0 +1,23 @@
+{
+  "slug": "vizgard",
+  "company": "Vizgard",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A defence buyer needs security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The public record shows no such position held by Vizgard yet.",
+  "fit": "Vizgard builds edge-based visual AI for defence and surveillance. Running vision models on the device, not in the cloud, places it in the defence and dual-use sector, where ministries and primes buy ISR and sensing capability.",
+  "moat": "data",
+  "mustBeTrue": [
+    "Edge deployments in defence settings generate operating data that improves the models and cannot be sourced from the web.",
+    "Vizgard reaches an approved-supplier or framework position that competitors would need years to replicate.",
+    "Defence and surveillance buyers keep Vizgard embedded in their systems for many years."
+  ],
+  "questions": [
+    "Which defence or security customers, pilots or primes is Vizgard working with, if any?",
+    "Does Vizgard hold or pursue security clearance, DASA, DIANA or framework access?",
+    "Does it run on commodity edge hardware, or does it depend on bespoke devices?"
+  ],
+  "acquirers": "Defence primes and sensor or surveillance platform makers that want embedded visual AI at the edge. Midwich Ignite, an existing investor, may also have a distribution interest, though the public record does not name it as a partner.",
+  "factsHash": "77cafb45fdb33d54"
+}

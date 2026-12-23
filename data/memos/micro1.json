@@ -1,0 +1,23 @@
+{
+  "slug": "micro1",
+  "company": "micro1",
+  "sector": "data",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Training data for professional work needs access to licensed professionals whose judgement is the data, and their consent to teach the model. micro1 uses an AI interviewer to find and vet experts, who then produce training data for AI labs.",
+  "fit": "micro1 runs an AI interviewer that sources and vets experts, who then produce training data for AI labs. This places it in the expert-data layer, where professionals teach frontier models the work they already hold permission to do.",
+  "moat": "network",
+  "mustBeTrue": [
+    "Vetted experts stay on the platform and keep producing data that labs value over cheaper alternatives.",
+    "AI labs keep buying expert data from outside suppliers rather than building their own expert networks.",
+    "The vetting process stays a measurable quality edge as competitors copy it."
+  ],
+  "questions": [
+    "Which professions and domains make up the expert pool, and how many are licensed practitioners?",
+    "Who are the customer labs, and how concentrated is revenue among them?",
+    "Does micro1 keep rights or reusable assets from the data it produces, or only deliver per project?"
+  ],
+  "acquirers": "AI labs and large data-services platforms that need a reliable supply of vetted expert labour could want it. Staffing and talent-marketplace operators may also value the interview and vetting system.",
+  "factsHash": "f8821c736fdbf60a"
+}

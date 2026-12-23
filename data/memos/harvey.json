@@ -1,0 +1,23 @@
+{
+  "slug": "harvey",
+  "company": "Harvey",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A law firm or legal department needs professional-liability comfort and client and partner trust before putting an AI tool into live legal work. The public record shows Harvey has raised over $1.5B, including $550M in September 2026 led by Lightspeed and Diffusion.",
+  "fit": "Harvey is an AI platform for legal professionals, covering research, contracts and document review. It sells into a licensed profession and is a late-stage leader in regulated vertical AI.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Law firms and legal departments embed Harvey so deeply in daily work that switching costs run for years.",
+    "Usage inside client matters builds domain data and workflow depth that general model providers cannot match.",
+    "Harvey keeps the trust of firms on confidentiality and professional liability as AI-native rivals multiply."
+  ],
+  "questions": [
+    "How much revenue replaces outsourced legal service spend, and how much comes from per-seat licences?",
+    "Does usage generate proprietary data that improves the product, or does the advantage rest on model access?",
+    "What contractual or regulatory approvals have large firms required before rolling Harvey out firm-wide?"
+  ],
+  "acquirers": "At this scale an IPO is the more likely path than a sale. Legal-information and workflow platforms or large enterprise software groups wanting legal AI agents are the natural strategic buyers, though the public record names none.",
+  "factsHash": "e23a1d64a1323e04"
+}

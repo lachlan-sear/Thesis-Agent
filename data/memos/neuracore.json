@@ -1,0 +1,23 @@
+{
+  "slug": "neuracore",
+  "company": "Neuracore",
+  "sector": "robotics",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A robotics buyer needs a safety case and regulatory approval before a robot can operate around people, plus procurement sign-off. The public record shows no certification or approval held by Neuracore; it shows a $3M pre-seed round.",
+  "fit": "Neuracore is a London company, founded in 2024, building a unified cloud-native robot learning platform. It sits in robotics and autonomy, in the software layer that teaches robots their tasks.",
+  "moat": "data",
+  "mustBeTrue": [
+    "Data collected on the platform from customers' robots becomes proprietary and improves the models for each later customer.",
+    "Robot makers adopt a shared learning platform rather than building the tooling in-house.",
+    "The platform becomes embedded in customers' development and deployment workflows, making it costly to replace."
+  ],
+  "questions": [
+    "Who are the paying customers or pilots, and are they robot makers, integrators or end users?",
+    "Does Neuracore keep any rights to learn from customer data, or does the customer own it?",
+    "How is revenue charged: by seat, by usage, or by robots deployed?"
+  ],
+  "acquirers": "Robot makers, cloud and AI platform providers, or robotics foundation-model companies wanting a ready-made data and training pipeline could buy it. The public record names Earlybird Venture Capital and Clem Delangue as investors, not as strategic partners.",
+  "factsHash": "a4702bd4584f2db3"
+}
