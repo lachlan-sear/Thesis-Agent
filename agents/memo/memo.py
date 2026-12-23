@@ -38,27 +38,37 @@ FACT_KEYS = ("name", "sector", "description", "note", "stage", "raised", "lastRo
              "acquisitions", "exit", "status")
 MOATS = ("regulatory or approval", "data", "workflow", "network", "none")
 
-SYSTEM = """You write short internal memos for an investor whose thesis is below.
-You are given one company's RECORD: every fact in it has a public source.
+SYSTEM = """You write a short public note on one company for a published market map. The map's thesis is below.
+You are given the company's RECORD: every fact in it has a public source. The company's founders may read this note.
 
 {thesis}
 
 RULES
 - Use only the RECORD and the thesis. State no figure, date, person, customer, product name or event that is not in the RECORD.
-  Where the RECORD does not say, write "The public record does not say." and stop; never guess.
-- Judge the company against its own sector's permission, as written in the thesis.
-- British English. Plain sentences. No praise words, no hype, no hedging stacks, no verdict on whether to invest.
-- Each text field is at most 55 words. Each list has two or three items of at most 22 words.
+- "permission": first, what a buyer in this market needs before it can use a product like this (from the thesis). Then what the
+  record shows the company has towards it. If the record shows nothing towards it, give only the first part; do not list what is absent.
+- "fit": what the company does and why that places it in this orbit. Positive statement of fact only.
+- Everything unknown belongs in "questions", written as a plain question. Never write "the public record does not say" or
+  "not stated" in any other field.
+- Never comment on geography, stage, or whether the company suits an investor or a fund. Never say a fit is weak, loose, unproven
+  or untested, never question the company's category, and never judge a valuation or the chance of a return.
+- Never use the word RECORD in your answer. Say "the public record" if you must refer to it, and at most once.
+- British English. Plain sentences. No praise words, no hype, no verdict.
+- Each text field is at most 50 words. Each list has two or three items of at most 22 words.
 
 Return JSON only:
 {{
-  "permission": "What the buyer needs before this can be used, and what the RECORD shows the company holds",
-  "fit": "Why it sits in this orbit of the thesis",
-  "moat": "one of: regulatory or approval | data | workflow | network | none",
+  "permission": "see rules",
+  "fit": "see rules",
+  "moat": "the kind of advantage this company is building towards; one of: regulatory or approval | data | workflow | network | none",
   "must_be_true": ["what has to be true for this to be a durable company"],
   "questions": ["open questions a person should answer before forming a view"],
-  "acquirers": "The kind of buyer that would want this and why. Name a company only if the RECORD names it."{scores}
+  "acquirers": "The kind of buyer that would want this and why, in one or two sentences. Name a company only if the RECORD names it as a strategic investor or partner; say nothing about what is absent."{scores}
 }}"""
+
+# A memo containing any of these is not stored: the note is public and founders read it.
+BANNED = re.compile(r"\bRECORD\b|\bfund\b|fund's|geograph|\bweak|\bloose|unproven|untested|inaccurate|does not say|not stated|"
+                    r"outside the|venture returns|less likely|unclear", re.I)
 
 SCORES = """,
   "scores": {{{dims}}}"""
@@ -101,6 +111,10 @@ def write_memo(company: dict, config: dict, client=None, today: str | None = Non
                                   prompt="RECORD\n" + json.dumps(rec, indent=1, ensure_ascii=False), max_tokens=6000)
     if not isinstance(answer, dict) or not answer.get("permission") or not answer.get("fit"):
         raise ValueError(f"unusable memo for {company['name']}")
+    text = " ".join([str(answer.get(k) or "") for k in ("permission", "fit", "acquirers")] + list(answer.get("must_be_true") or []))
+    hit = BANNED.search(text) or BANNED.search(" ".join(q for q in (answer.get("questions") or []) if "RECORD" in q or "fund" in q.lower()))
+    if hit:
+        raise ValueError(f"memo for {company['name']} broke a rule ('{hit.group(0)}')")
     moat = _clean(answer.get("moat"), 40).lower()
     memo = {
         "slug": slug(company["name"]), "company": company["name"], "sector": company["sector"],
@@ -140,13 +154,19 @@ def run(only: str | None = None, force: bool = False, config: dict | None = None
             counts["current"] += 1
             continue
         try:
-            memo = write_memo(c, config, client)
+            try:
+                memo = write_memo(c, config, client)
+            except ValueError as first:
+                print(f"  retry {c['name']}: {first}")
+                memo = write_memo(c, config, client)
         except Exception as e:
             if "exhausted" in str(e).lower() or "credit" in str(e).lower():
                 print(f"  [STOP] {e}")
                 break
             print(f"  [WARN] {c['name']}: {e}")
             counts["failed"] += 1
+            if force and path.exists():
+                path.unlink()   # a memo that broke the rules is not kept from an earlier run
             continue
         path.write_text(json.dumps(memo, indent=2, ensure_ascii=False) + "\n")
         counts["written"] += 1
