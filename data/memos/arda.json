@@ -1,0 +1,23 @@
+{
+  "slug": "arda",
+  "company": "Arda",
+  "sector": "robotics",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Robotics and autonomy buyers need a safety case and regulator approval to operate around people. For a factory platform, the RECORD names no certification, safety case, approved-supplier status or customer contract. The public record does not say what Arda holds.",
+  "fit": "Sits in software-run factories reshoring critical manufacturing, within robotics and autonomy. The RECORD gives only a one-line description and a reported $70M raise at a $700M valuation. Geography is San Francisco, outside the fund's UK and Europe focus.",
+  "moat": "none",
+  "mustBeTrue": [
+    "Deployed factories generate operating data that competitors and model labs cannot scrape, and it improves each later deployment.",
+    "Reshoring demand turns into multi-year manufacturing contracts that are costly for buyers to switch away from.",
+    "Revenue comes from outcomes or deployments, with software-like margins rather than capital-heavy hardware."
+  ],
+  "questions": [
+    "Which customers, pilots or contracts exist? The public record does not say.",
+    "Does Arda own factory hardware or use commodity equipment? The public record does not say.",
+    "Who are the founders and what manufacturing experience do they have? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirers. The likely buyer type is an industrial automation or manufacturing platform wanting AI-run production, or a defence prime reshoring supply chains. The public record does not say whether any has bought in this space.",
+  "factsHash": "63886df97fdf123b"
+}

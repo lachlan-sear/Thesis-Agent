@@ -1,0 +1,23 @@
+{
+  "slug": "musical-ai",
+  "company": "Musical AI",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Rights holders (labels, publishers, estates) must agree before a generative music model ships. The RECORD shows no licences, rights-holder agreements or partnerships held by Musical AI. The public record does not say.",
+  "fit": "Sits in the media orbit as licensing and attribution infrastructure: it traces what a generated track drew on and pays rights holders. That is the layer that decides who gets paid when models ship.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Labels, publishers and model builders accept its attribution as the basis for payment, so it becomes the standard.",
+    "Attribution stays accurate enough to hold up in licensing disputes and in rights-holder audits.",
+    "Payment flows through its system, giving it revenue tied to usage rather than seats."
+  ],
+  "questions": [
+    "Which rights holders or model developers are signed customers or licensors? The public record does not say.",
+    "How is attribution validated, and does any rights holder accept it as evidence? The public record does not say.",
+    "Is the base Los Angeles or elsewhere, and what is the total raised? Trackers differ."
+  ],
+  "acquirers": "The RECORD names none. Likely buyers are generative music platforms or rights-management and licensing companies that need attribution to secure label deals. The RECORD does not show prior purchases.",
+  "factsHash": "5e014c6edbbfcc2a"
+}

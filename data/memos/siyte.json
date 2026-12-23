@@ -1,0 +1,23 @@
+{
+  "slug": "siyte",
+  "company": "SIYTE",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Rail and critical-infrastructure operators need assurance, security approval and a buyer willing to sign before putting AI into operations. The public record does not say what approvals, frameworks, clearances or contracts SIYTE holds.",
+  "fit": "Sits in defence and dual-use through critical-infrastructure protection, applied to rail operations. The record gives no customers or deployments, so the fit rests on the description alone.",
+  "moat": "none",
+  "mustBeTrue": [
+    "Rail and infrastructure operators buy outcomes, not seats, and renew through long procurement cycles.",
+    "Each deployment yields operating data that competitors and model labs cannot scrape or buy.",
+    "Approvals or supplier status that take rivals years to match are gained or on the way."
+  ],
+  "questions": [
+    "Which operators, ministries or primes are customers, and under what contract or framework? The public record does not say.",
+    "What revenue, margins and deployment count sit behind the £4.5M raised in September 2024? The public record does not say.",
+    "Has any new funding followed Mercia Ventures' round, given the record shows none since September 2024?"
+  ],
+  "acquirers": "The record names no acquirers. Plausible buyers would be rail signalling and infrastructure-technology suppliers, or defence primes needing infrastructure-protection analytics. The record shows no prior deals.",
+  "factsHash": "6082f501733e1b94"
+}

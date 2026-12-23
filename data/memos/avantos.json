@@ -1,0 +1,23 @@
+{
+  "slug": "avantos",
+  "company": "Avantos",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A financial services buyer needs compliance and risk approval to put AI into client onboarding and servicing. The RECORD shows no licence, certification or framework place held by Avantos. It lists Guardian Life, SEI, Vanguard and Mercer Advisors as investors, which does not confirm they are customers.",
+  "fit": "Regulated vertical AI in financial services, covering onboarding and servicing workflows. It is US-based (New York), outside the UK and Europe geography focus. Financial services is a secondary vertical in the thesis, and the RECORD gives no evidence of deployments.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Onboarding and servicing sit inside regulated workflows where compliance sign-off makes switching slow and costly.",
+    "Each client deployment yields operating data that improves the next, and that a model lab cannot obtain from the web.",
+    "Revenue replaces onboarding operations labour or outsourced service spend rather than adding software seats."
+  ],
+  "questions": [
+    "Are Guardian Life, SEI, Vanguard or Mercer Advisors paying customers, and under what contract terms? The public record does not say.",
+    "What compliance or audit evidence does the product hold, and how long would a competitor take to match it? The public record does not say.",
+    "Is there a UK or European plan, given the geography focus? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirer. Likely buyers would be financial services technology platforms and wealth or insurance software incumbents seeking AI onboarding capability. Strategic investors SEI and Guardian Life are on the cap table. The RECORD does not show any past acquisitions in this space.",
+  "factsHash": "f8e519737432b17e"
+}

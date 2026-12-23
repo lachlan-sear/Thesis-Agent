@@ -1,0 +1,23 @@
+{
+  "slug": "wayve",
+  "company": "Wayve",
+  "sector": "robotics",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Regulatory approval to operate driverless on public roads, backed by a safety case, plus buyers (carmakers, fleet operators) willing to deploy. The RECORD shows no approvals, safety case or deployment contracts. It shows Uber milestone-based funding, which may relate to deployment.",
+  "fit": "Robotics and autonomy: embodied AI for autonomous driving, a leader at late stage. The permission is the regulator's approval to operate around people and on roads. Thesis follows sector leaders at any stage; the company is London-based.",
+  "moat": "data",
+  "mustBeTrue": [
+    "Regulators approve driving by a learned model, and the safety case carries across cities and vehicle platforms.",
+    "Fleet and vehicle data from deployments improves the model in ways rivals and model labs cannot copy.",
+    "Uber milestone payments convert into live deployments that bring recurring revenue, not only funding."
+  ],
+  "questions": [
+    "What approvals, pilots or safety certifications does the company hold today? The public record does not say.",
+    "What are the commercial terms, revenue and gross margin per vehicle? The public record does not say.",
+    "What milestones sit behind the Uber funding, and who bears the hardware and operating cost?"
+  ],
+  "acquirers": "The RECORD names no acquirer. At $8.6B, likeliest paths are an IPO or a strategic purchase by a carmaker or mobility platform. Uber, Microsoft and NVIDIA are investors, and the RECORD does not say whether any wants to buy.",
+  "factsHash": "e47c3bf090c12515"
+}

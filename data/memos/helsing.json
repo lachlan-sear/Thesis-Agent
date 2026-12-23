@@ -1,0 +1,23 @@
+{
+  "slug": "helsing",
+  "company": "Helsing",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Defence buyers need security clearance, an approved-supplier or framework place, export approval and a ministry or prime willing to sign. The RECORD shows none of these. It gives the product (sensing, targeting, electronic warfare software) and the funding. The public record does not say.",
+  "fit": "Defence and dual-use software for sensing, targeting and electronic warfare, sold into a market gated by ministries and primes. It is a late-stage sector leader, which the thesis treats as a valid find at any stage.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Ministry approvals and supplier positions are slow for rivals to replicate and keep Helsing's programmes in place for a decade.",
+    "Deployed systems return operating data that improves later models and cannot be scraped or bought.",
+    "Revenue from signed defence contracts supports an $18B valuation."
+  ],
+  "questions": [
+    "Which ministries, primes or frameworks has Helsing signed with, and what share of revenue do they represent?",
+    "What are revenue, gross margin and the software-to-hardware mix? The public record does not say.",
+    "Which export approvals and clearances does it hold, and do they limit which markets it can sell into?"
+  ],
+  "acquirers": "The RECORD names no acquirer. At $18B the likelier exit is an IPO. Defence primes or large platforms wanting sensing and electronic warfare software are possible buyers, but the RECORD gives no precedent.",
+  "factsHash": "7863defb89ee4ba3"
+}

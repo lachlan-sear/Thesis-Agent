@@ -1,0 +1,23 @@
+{
+  "slug": "quantum-systems",
+  "company": "Quantum Systems",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Ministry or prime willing to sign, an approved-supplier or framework place, export approval and security clearance. The RECORD shows a $1.2B Series D with Airbus as co-lead, but no contracts, frameworks, clearances or approvals. The public record does not say.",
+  "fit": "Defence and dual-use sector leader building long-range reconnaissance and mapping drones, based in Germany. The thesis follows late-stage leaders, so a Series D is a valid find. Airbus as co-lead points to a strategic prime relationship.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Ministry and prime approvals, once won, take competitors years to repeat and renew across a decade-long buyer relationship.",
+    "Operating data from deployed drones improves the product and cannot be obtained by newer entrants.",
+    "Value sits in software, data and mapping outputs, not only in capital-intensive airframe production."
+  ],
+  "questions": [
+    "Which ministries, primes or frameworks have signed, and what share of revenue do they represent?",
+    "What are revenue, gross margin and the hardware-to-software mix? The public record does not say.",
+    "Does the company own the operating data from deployments, or does the customer?"
+  ],
+  "acquirers": "Airbus is a co-lead investor and a strategic prime, so it is the obvious candidate. Other defence primes could want the capability. The RECORD names no past acquisitions. At over $8B, an IPO is more likely than a sale.",
+  "factsHash": "3eac85689fea263f"
+}

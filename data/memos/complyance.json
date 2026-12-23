@@ -1,0 +1,23 @@
+{
+  "slug": "complyance",
+  "company": "Complyance",
+  "sector": "assurance",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Buyers need evidence that compliance controls meet the frameworks they answer to, and trust in an agent that touches audit work. The RECORD shows no certification, accreditation, framework place or named customer. The public record does not say.",
+  "fit": "Sits in the AI assurance orbit as a governance, risk and compliance agent. The RECORD gives only a one-line description, so it is unclear whether it is the test others must pass or a tool for internal compliance teams.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Agents take over compliance labour spend rather than add seats, with outcome-linked revenue.",
+    "Regulators, insurers or auditors accept its output as evidence, which competitors would need time to repeat.",
+    "Customer deployments produce control and audit data that a general model lab cannot reach."
+  ],
+  "questions": [
+    "Which customers, sectors and regulated buyers does it serve? The public record does not say.",
+    "Is revenue priced per seat, per outcome or per deployment? The public record does not say.",
+    "Does it hold any certification or recognition that a competitor must repeat? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirer. Likely buyers are incumbent governance, risk and compliance or security platforms wanting agent capability, or AI-native compliance leaders consolidating point tools. The public record does not say whether any has bought here.",
+  "factsHash": "d6ae04d8fa4037bd"
+}

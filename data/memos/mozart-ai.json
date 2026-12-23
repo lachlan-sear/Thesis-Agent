@@ -1,0 +1,23 @@
+{
+  "slug": "mozart-ai",
+  "company": "Mozart AI",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Rights holders (labels, publishers, estates, unions) decide which music models may ship. The RECORD shows no licence, rights-holder agreement or training-data deal. It describes a tool 'built with and for musicians', which is not a licence.",
+  "fit": "Sits in licensed generative media, where the licence gates distribution. It is a London seed-stage audio workstation for musicians. The RECORD gives no evidence of the permission layer the thesis centres on.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Musicians adopt the workstation as their main working environment, which creates switching costs.",
+    "It secures rights-holder licences or uses training data that withstands challenge from labels and publishers.",
+    "Usage produces proprietary creative workflow data that general music models cannot obtain."
+  ],
+  "questions": [
+    "What was the model trained on, and does any licence or agreement with labels, publishers or unions exist? The public record does not say.",
+    "How does it earn revenue: seats, subscriptions or usage? The public record does not say.",
+    "What is the founders' background in music or audio production? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirers. Plausible buyers are digital audio workstation or music-software incumbents, and licensed AI music platforms consolidating creator tools. The RECORD does not show any prior purchases by them.",
+  "factsHash": "b631bc02d8d8be70"
+}

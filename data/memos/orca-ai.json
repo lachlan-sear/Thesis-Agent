@@ -1,0 +1,23 @@
+{
+  "slug": "orca-ai",
+  "company": "Orca.AI",
+  "sector": "robotics",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Shipowners and flag states need a safety case and regulatory approval before collision-avoidance software can steer or advise on commercial ships. The RECORD shows no certification, class approval or approved-supplier status held by Orca.AI. The public record does not say.",
+  "fit": "Sits in robotics and autonomy, in autonomous shipping. It sells navigation and collision avoidance to commercial vessels, where approval to operate at sea is the bottleneck. London-based, founded 2018, Series B stage.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Safety case and class or flag approval take competitors years to repeat and are recognised by shipowners and insurers.",
+    "Each vessel deployment yields sea data that improves the next, and that model labs cannot scrape.",
+    "Revenue scales per vessel or outcome on commodity sensors, with software margins."
+  ],
+  "questions": [
+    "Which approvals, class notations or regulator sign-offs does it hold, and how many vessels run its software?",
+    "Who pays, and on what terms: subscription, per-vessel fee, or outcome-linked?",
+    "What does the $111M total raised fund, given no round since May 2025? The public record does not say on runway."
+  ],
+  "acquirers": "The RECORD names none. Likely buyers would be marine electronics and bridge-systems suppliers or ship managers needing autonomy capability. The RECORD does not say whether any has bought in this space.",
+  "factsHash": "65e7097c8c4bc13a"
+}

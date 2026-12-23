@@ -1,0 +1,23 @@
+{
+  "slug": "micro1",
+  "company": "micro1",
+  "sector": "data",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Access to licensed professionals whose judgement is the data, and their consent to teach the model. The RECORD shows an AI interviewer that finds and vets experts who produce training data for AI labs. It names no licences, certifications or lab contracts.",
+  "fit": "It sits in the training data and evals sector, where the people who grant permission in regulated fields also teach the models. It supplies the expert layer. The RECORD does not say which professions it covers.",
+  "moat": "network",
+  "mustBeTrue": [
+    "Its vetted expert pool is hard to rebuild and experts stay on the platform rather than working for rival data vendors.",
+    "AI labs keep buying expert data externally and do not bring vetting and collection in-house.",
+    "Vetting quality produces data that labs value above commodity labelling, which supports margin."
+  ],
+  "questions": [
+    "Which professions and credentials are in the expert pool, and are they verified licence holders? The public record does not say.",
+    "Which labs are customers, and how concentrated is revenue? The public record does not say.",
+    "What are gross margins after expert payouts, and who owns the data produced? The public record does not say."
+  ],
+  "acquirers": "AI labs or large data-labelling and workforce platforms that want a vetted expert supply. The RECORD names no acquirer and no past deals. The company is San Francisco-based, outside the UK and Europe focus.",
+  "factsHash": "f8821c736fdbf60a"
+}

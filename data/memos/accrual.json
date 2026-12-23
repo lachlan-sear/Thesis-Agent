@@ -1,0 +1,23 @@
+{
+  "slug": "accrual",
+  "company": "Accrual",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Accounting firms need professional sign-off, liability cover and partner trust before AI touches tax returns or review. The RECORD shows no certification, accreditation or approved-supplier status held by Accrual. The public record does not say.",
+  "fit": "Tax and accounting is a secondary vertical in the thesis. Accrual sells AI tax preparation and review to accounting firms, a licensed profession. It is based in San Francisco, outside the UK and Europe geography focus.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Firms embed Accrual in preparation and review so deeply that switching mid-season costs more than any saving.",
+    "Accrual earns revenue from tax work done, replacing outsourced or staff labour, not from per-seat licences.",
+    "Firm-held return data improves accuracy in ways general models and rival tools cannot match."
+  ],
+  "questions": [
+    "Who carries liability for errors in AI-prepared returns, and has Accrual taken on any of it?",
+    "How many firms are live, and what is the pricing basis? The public record does not say.",
+    "Does Accrual have any presence or plan for the UK or Europe?"
+  ],
+  "acquirers": "The RECORD names no acquirer. Likely buyers would be incumbent tax and accounting software platforms needing AI-native preparation and review, or AI-native leaders consolidating point tools. The public record does not say whether any has bought here.",
+  "factsHash": "17c7e66f1f9c22f1"
+}

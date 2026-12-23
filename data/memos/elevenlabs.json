@@ -1,0 +1,23 @@
+{
+  "slug": "elevenlabs",
+  "company": "ElevenLabs",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "In media the permission is the licence from rights holders: labels, publishers, studios, estates and unions. The RECORD shows licensed voices and a licensed music model. It does not name the licensors, terms or union agreements. The public record does not say how long a competitor would take to replicate them.",
+  "fit": "Media sector, London-based. It sells generative voice, dubbing and voice agents, and the licensed voices and licensed music model place it on the thesis line that licensed models can ship. It is a late-stage category leader, which the map accepts at any stage.",
+  "moat": "network",
+  "mustBeTrue": [
+    "Rights holders keep licensing voices and music on terms that competitors without agreements cannot match",
+    "Licensed voice and music supply keeps compounding as the library grows, rather than being matched by rivals or model labs",
+    "Voice agents and dubbing earn recurring enterprise revenue that replaces outsourced production spend, not only seats"
+  ],
+  "questions": [
+    "Who are the licensors, what are the terms and exclusivity, and what share of revenue is paid back to rights holders?",
+    "What does the public record say about revenue, margins or customer concentration? It does not say.",
+    "Can model labs ship comparable voice features on their own roadmaps, and do licences protect against that?"
+  ],
+  "acquirers": "The RECORD names no acquirer. At the $22B secondary price, an exit most plausibly runs through an IPO. Strategic buyers would be large platforms needing voice for AI agents, but the RECORD gives no past deals in this space.",
+  "factsHash": "0d3fc7b11018f475"
+}

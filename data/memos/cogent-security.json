@@ -1,0 +1,23 @@
+{
+  "slug": "cogent-security",
+  "company": "Cogent Security",
+  "sector": "assurance",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Buyers need security teams to trust an AI agent to triage and fix vulnerabilities in their environments. The RECORD shows no certification, accreditation, framework place or named customer. The public record does not say whether the company holds any.",
+  "fit": "Sits in the AI assurance sector as AI security, labelled 'autonomous vulnerability management'. It is US-based, outside the UK and Europe focus. The RECORD gives no regulated or physical-domain link beyond the security category.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Agents embedded in remediation workflows create switching costs that general security platforms or model providers cannot easily replicate.",
+    "Deployments yield proprietary vulnerability and remediation data that improves outcomes and is not available from the web.",
+    "Buyers pay for completed remediation work, replacing labour spend, not per-seat tooling."
+  ],
+  "questions": [
+    "The public record does not say who the customers are, how many, or whether any contracts are signed.",
+    "Does it hold, or pursue, any certification or approved-supplier status that competitors would have to repeat?",
+    "The public record does not say whether pricing is tied to outcomes or seats, or what the founders' security backgrounds are."
+  ],
+  "acquirers": "The RECORD names Datadog and Abnormal Security as investors, but no acquirer. Likely buyers are security or observability platforms wanting autonomous remediation agents. The public record does not say whether any has bought in this space.",
+  "factsHash": "586703bfc97cf898"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "burst",
+  "company": "Burst",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Retailers need the ability to accept FSA/HSA health-account spending, which normally requires eligibility handling and payments compliance. The RECORD shows no licence, certification or approved status held by Burst. The public record does not say.",
+  "fit": "Sector is listed as regulated vertical AI, but the RECORD describes a payments platform for health-account spending and mentions no AI. The company is New York-based, outside the UK and Europe focus. Fit to the thesis is loose.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Health-account eligibility and payments compliance is hard for retailers to build, and Burst's position in it takes competitors years to repeat.",
+    "Transaction data from health-account spending becomes proprietary and improves product or pricing in ways others cannot copy.",
+    "Revenue scales with transaction volume at software-like margins, not through processing costs paid to others."
+  ],
+  "questions": [
+    "Does Burst use AI in a material way, or is the regulated-vertical AI label inaccurate?",
+    "Which approvals, partnerships or networks does Burst hold to process FSA/HSA spending? The public record does not say.",
+    "Are there live retailers or revenue? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirers. Plausible buyers would be payments processors or health-benefit platforms wanting retail acceptance of health accounts. The RECORD gives no history of such purchases.",
+  "factsHash": "206eb556fc6c6270"
+}

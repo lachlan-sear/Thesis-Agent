@@ -1,0 +1,23 @@
+{
+  "slug": "surge-ai",
+  "company": "Surge AI",
+  "sector": "data",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Access to licensed professionals whose judgement is the data, and their consent to teach the model. The RECORD shows no certification, accreditation or contract. It describes expert human data for frontier models. The public record does not say how experts are recruited or retained.",
+  "fit": "Sits in the training data and evals sector: expert human data to train and evaluate frontier models. The company is US-based, outside the UK and Europe geography. The RECORD names no verticals or customers.",
+  "moat": "data",
+  "mustBeTrue": [
+    "Its expert network stays exclusive and consenting, and labs cannot rebuild it or bring the work in-house.",
+    "Expert data is paid for as an outcome that replaces labour spend, not a commodity annotation service.",
+    "Demand from frontier labs persists as models improve, and labs do not concentrate spend in a few vendors."
+  ],
+  "questions": [
+    "Who are the customers, and how concentrated is revenue? The public record does not say.",
+    "Does Surge retain rights to the data it produces, or does each client own it? The public record does not say.",
+    "Was the reported raise of up to $1B at more than $15B completed, and on what terms? No close is confirmed."
+  ],
+  "acquirers": "The RECORD names none. Likely buyers would be frontier model labs or large platforms that want a captive expert network. The public record does not say whether any has bought in this space. A bootstrapped company reportedly seeking a raise at this scale may not be selling.",
+  "factsHash": "ed1e61e538cd291f"
+}

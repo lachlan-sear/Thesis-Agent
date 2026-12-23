@@ -1,0 +1,23 @@
+{
+  "slug": "la-fraise",
+  "company": "La Fraise",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A dental practice must accept the tool into patient-facing admin work and its handling of patient data. The RECORD shows no certification, accreditation, health-data approval or framework place held by the company. The public record does not say.",
+  "fit": "Sits in regulated vertical AI, dental, a named secondary vertical. It automates practice admin workflows with AI agents. Angel dentists on the cap table suggest some domain access. Whether it replaces outsourced labour or adds seats is not stated.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Agents embed deeply enough in practice workflows and practice-management systems that switching costs build over years.",
+    "Deployments generate practice operating data that improves the product and that a model lab cannot obtain from the web.",
+    "Pricing tracks admin work replaced or outcomes delivered, not seats, so margins stay software-like."
+  ],
+  "questions": [
+    "What compliance or health-data requirements apply in its markets, and has the company met any of them?",
+    "Who are the founders, and have they operated inside a dental practice?",
+    "How many practices are live, and what is the revenue model? The public record does not say."
+  ],
+  "acquirers": "The RECORD names none. Likely buyers are dental practice-management software platforms or dental group operators seeking agent capability. Whether any has bought in the space before is not in the RECORD.",
+  "factsHash": "ea0cb98dd8247de1"
+}

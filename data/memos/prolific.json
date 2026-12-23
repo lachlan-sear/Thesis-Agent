@@ -1,0 +1,23 @@
+{
+  "slug": "prolific",
+  "company": "Prolific",
+  "sector": "data",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Access to verified people whose judgement is the data, and their consent to take part. The RECORD shows a panel of verified, fairly paid participants. It does not show licensed professionals, certifications or buyer approvals. The public record does not say.",
+  "fit": "Sits in the training data and evals orbit: human feedback and model evaluation drawn from a verified panel. The RECORD does not show whether the panel holds licensed experts in regulated professions, which is what the thesis values most.",
+  "moat": "network",
+  "mustBeTrue": [
+    "The verified, fairly paid panel is hard for rivals to rebuild and keeps participants returning.",
+    "Demand moves from general crowd work to expert-grade feedback and evaluation that Prolific can supply.",
+    "Verification and fair pay become a trust signal buyers require, not a cost."
+  ],
+  "questions": [
+    "What share of the panel are credentialed professionals, and can they be recruited for regulated domains?",
+    "Who are the customers, and how concentrated is revenue among model labs? The public record does not say.",
+    "Does any proprietary data accrue to Prolific, or does all of it belong to the buyer?"
+  ],
+  "acquirers": "The RECORD names no acquirers. Plausible buyers are model labs or data and evaluation platforms wanting a verified human panel for feedback and testing. The public record does not say whether any has bought in this space.",
+  "factsHash": "5b9dc5a53128d6da"
+}

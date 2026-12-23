@@ -1,0 +1,22 @@
+{
+  "slug": "suno",
+  "company": "Suno",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Rights holders (labels, publishers, estates, unions) must agree before a music model can ship without being sued. The RECORD shows a Warner Music licence after a settlement. Universal and Sony were still suing at the time of the round.",
+  "fit": "Media orbit: the licence decides which generative music models may ship. Suno is moving from litigation to licensed models, so the thesis question is whether licences become a barrier to entry. It is a late-stage category leader.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Universal and Sony settle on licence terms that let Suno ship at scale without damaging its economics",
+    "Licences are costly for rivals to replicate and are not offered on similar terms to competitors"
+  ],
+  "questions": [
+    "What are the terms of the Warner licence, and do they cover training data, output, or both?",
+    "How does licence cost affect margins? The public record does not say.",
+    "What usage data does Suno hold that a model lab cannot get from the web? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirer. A buyer would be a rights holder or a platform that needs licensed generative music. Whether any has bought in this space before: the public record does not say.",
+  "factsHash": "6b2e53c69465c424"
+}

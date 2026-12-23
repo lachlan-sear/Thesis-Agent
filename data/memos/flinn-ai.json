@@ -1,0 +1,23 @@
+{
+  "slug": "flinn-ai",
+  "company": "Flinn.ai",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A medtech maker needs regulatory approval for its devices, and a compliance tool must be trusted inside that process. The RECORD shows no certification, accreditation or customer contracts held by Flinn.ai. The public record does not say.",
+  "fit": "Regulated vertical AI aimed at medtech regulatory compliance, a workflow where approval gates market access. The Series A with healthcare-specialist and generalist investors places it in the thesis orbit, though the depth of its permission position is unproven.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Medtech manufacturers use it as the system of record for regulatory submissions, so switching costs rise over years.",
+    "Accumulated regulatory documents and review outcomes give it data that general models cannot match.",
+    "It replaces consultant and in-house compliance labour spend, rather than adding seats."
+  ],
+  "questions": [
+    "Does it sell completed regulatory work or a tool? The public record does not say.",
+    "Which customers, contract sizes and retention does it have? The public record does not say.",
+    "Is any notified-body or regulator recognition held or pursued? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirer. Plausible buyers are regulatory or quality-management software incumbents and life-sciences platforms seeking AI-native compliance capability. The RECORD does not show prior purchases in this space.",
+  "factsHash": "a2af2c9984b69d8d"
+}

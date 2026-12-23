@@ -1,0 +1,22 @@
+{
+  "slug": "pillar",
+  "company": "Pillar",
+  "sector": "assurance",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Enterprise buyers need evidence that AI applications are secure before deployment. The RECORD shows no certification, accreditation, regulator recognition or framework place held by Pillar. The public record does not say whether any buyer treats its output as approval evidence.",
+  "fit": "Sits in the assurance layer as an AI security platform for enterprise AI applications. Tel Aviv base falls outside the UK and Europe geography. The RECORD names no regulated or physical-AI vertical, so the link to the permission thesis is untested.",
+  "moat": "none",
+  "mustBeTrue": [
+    "Regulators, insurers or procurement come to accept its security testing as the evidence required before an AI system deploys.",
+    "Deployments generate proprietary attack and incident data that improves detection and that rivals and model labs cannot obtain."
+  ],
+  "questions": [
+    "Does it hold, or is it pursuing, any certification or recognition that competitors would have to repeat? The public record does not say.",
+    "Who are the customers, and are any in regulated industries or defence? The public record does not say.",
+    "How does it differ from model providers' own security features, and from other AI security vendors?"
+  ],
+  "acquirers": "The RECORD names no acquirer. Likely buyers would be enterprise security or cloud platforms wanting AI application protection for their agent offerings. Whether any has bought in this space before is not in the RECORD.",
+  "factsHash": "08eb883196681ae5"
+}

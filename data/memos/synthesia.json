@@ -1,0 +1,22 @@
+{
+  "slug": "synthesia",
+  "company": "Synthesia",
+  "sector": "media",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Rights holders' consent: the likenesses of the people shown must be licensed. The RECORD says the platform is built on consented likenesses. It does not say which licences, union agreements or certifications are held, or how they are structured.",
+  "fit": "Sits in the media orbit: avatar video that depends on consented likenesses. Sold to corporate training and communications, not to labels or studios. A late-stage leader, which the thesis treats as a valid find at any stage.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Consent-based likeness licensing is a requirement buyers enforce, and not something cheaper unlicensed rivals can sidestep.",
+    "Corporate training and communications spend moves from production services to the platform and stays there."
+  ],
+  "questions": [
+    "What do the consent terms with avatar actors cover, and can they be renewed or withdrawn?",
+    "Does the public record show usage data or revenue per customer? The RECORD does not say.",
+    "How much of the platform's capability depends on a foundation model provider's roadmap? The public record does not say."
+  ],
+  "acquirers": "The RECORD names none. The likeliest buyers would be enterprise software platforms wanting video generation for training and communications. The public record does not say whether any has bought in this space.",
+  "factsHash": "4de0d7d634979c75"
+}

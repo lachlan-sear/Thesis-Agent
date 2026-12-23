@@ -1,0 +1,22 @@
+{
+  "slug": "arx-robotics",
+  "company": "ARX Robotics",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A ministry or prime must approve the vehicles and software for military use, with security clearance, export approval and a framework place. The RECORD shows no contracts, frameworks, clearances or approvals. The public record does not say.",
+  "fit": "Defence and dual-use sector: uncrewed ground vehicles plus an operating system for military robots. Commodity-style software layer is plausible. Backing from the NATO Innovation Fund points to a defence-aligned investor base, not to procurement progress.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "The operating system becomes the standard layer across armed forces' robot fleets, so switching costs accrue over a decade of procurement.",
+    "Deployments generate operating data that improves autonomy and that rivals and model labs cannot obtain elsewhere."
+  ],
+  "questions": [
+    "Which ministries or primes have signed contracts or pilots, and through which frameworks? The public record does not say.",
+    "Is revenue from vehicles (hardware) or from software and deployments, and what are the margins? The public record does not say.",
+    "Does the operating system run on third-party vehicles, or only on the company's own?"
+  ],
+  "acquirers": "The RECORD names no acquirers. Defence primes and uncrewed-systems makers needing a robot operating layer are the likely kind of buyer. Whether they have bought in this space is not in the RECORD.",
+  "factsHash": "c652bf1e1fa55684"
+}

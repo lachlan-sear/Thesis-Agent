@@ -1,0 +1,23 @@
+{
+  "slug": "scarlet",
+  "company": "Scarlet",
+  "sector": "assurance",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Software and AI medical devices need conformity assessment by a designated body before sale. The RECORD shows Scarlet is an EU Notified Body and UK Approved Body, and the only one of about 52 Notified Bodies under the EU MDR specialised in software and AI.",
+  "fit": "Scarlet is the permission layer itself. In the assurance sector, regulated and physical AI must pass through the test it administers, and regulators recognise its certificates as the evidence that a device may be deployed.",
+  "moat": "regulatory or approval",
+  "mustBeTrue": [
+    "Manufacturers of software and AI medical devices keep needing a specialised body, and designation stays hard for competitors to obtain.",
+    "Certification volume grows as AI devices multiply, without review capacity or headcount capping throughput.",
+    "Regulators keep Scarlet's designation and its independence is not compromised by being a venture-backed company."
+  ],
+  "questions": [
+    "What are revenue, margins and certification backlog? The public record does not say.",
+    "How long would a rival take to win Notified Body designation, and how many have applied? The public record does not say.",
+    "Does certification work produce data or tooling that makes later reviews faster? The public record does not say."
+  ],
+  "acquirers": "The public record names no acquirer. Plausible buyers are other certification and testing bodies, or medical device quality and regulatory platforms. Independence rules may limit who can own a Notified Body.",
+  "factsHash": "1c5eb46889da7089"
+}

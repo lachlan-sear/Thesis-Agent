@@ -1,0 +1,23 @@
+{
+  "slug": "invisible-technologies",
+  "company": "Invisible Technologies",
+  "sector": "data",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Access to licensed professionals whose judgement is the data, and their consent to teach the model. The RECORD shows expert-led training data for labs and enterprises. It does not show which experts, credentials, contracts or consents the company holds. The public record does not say.",
+  "fit": "Sits in the training data and evals sector: expert data and AI operations that teach models professional work. The RECORD gives a $100M growth round (Sep 2025) and a reported valuation above $2B. It is US-based, outside the fund's UK and Europe geography, though leaders are valid at any stage.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Expert networks and delivery operations are hard for labs to replicate or bring in-house, and are not a commodity labour marketplace.",
+    "Work for enterprises and labs recurs across model generations, not one-off data projects.",
+    "Margins on expert-led services improve with tooling and scale."
+  ],
+  "questions": [
+    "Which professional domains does it cover, and does it hold exclusive or consented access to credentialed experts? The public record does not say.",
+    "How concentrated is revenue among a few labs? The public record does not say.",
+    "What are its gross margins, and does it keep any proprietary data rights? The public record does not say."
+  ],
+  "acquirers": "The RECORD names no acquirer. The likely buyer type is an AI lab or an AI-native data leader consolidating expert data supply, or an enterprise platform needing model operations. Prior purchases in this space are not in the RECORD.",
+  "factsHash": "e1c00f86d197d35e"
+}

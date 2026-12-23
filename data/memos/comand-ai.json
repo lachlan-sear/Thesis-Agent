@@ -1,0 +1,23 @@
+{
+  "slug": "comand-ai",
+  "company": "Comand AI",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A ministry or prime must sign, and the software needs security clearance and an approved-supplier or framework place. The RECORD shows Saab as a strategic investor. It does not show clearances, framework places, contracts or pilots with any ministry. The public record does not say.",
+  "fit": "Defence and dual-use command and control sold to ministries and primes, based in Paris. Saab's strategic stake points to a prime relationship. The Series A led by Blossom Capital fits the Seed to Series A stage focus.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Command and control becomes embedded in operational workflows, so ministries face decade-long switching costs once it is adopted.",
+    "Saab's investment leads to integration or distribution, not just a financial stake.",
+    "Deployments produce operating data that improves the product and that model labs cannot obtain."
+  ],
+  "questions": [
+    "Which ministries or armed forces use it, and are any contracts or pilots signed? The public record does not say.",
+    "What clearances, approved-supplier status or framework places does it hold or pursue? The public record does not say.",
+    "Is revenue tied to deployments or to seats, and what are the margins? The public record does not say."
+  ],
+  "acquirers": "Saab is the clearest candidate, as a strategic investor in the round. Other defence primes or command and control platform vendors could also want AI-native capability. The RECORD names no others and no prior acquisitions.",
+  "factsHash": "3a7e0ed8c357e765"
+}

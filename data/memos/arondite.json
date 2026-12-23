@@ -1,0 +1,23 @@
+{
+  "slug": "arondite",
+  "company": "Arondite",
+  "sector": "defence",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "A UK defence buyer needs a ministry or prime willing to sign, plus approved-supplier standing and security clearance. The RECORD shows contracts with the Royal Navy and the British Army, and the first defence award under the Sovereign AI programme. Clearance and framework places are not stated.",
+  "fit": "Defence and dual-use orbit: Cobalt connects drones, robots and sensors from different makers for UK defence. Signed service customers and a sovereign-programme award sit on the thesis's ministry-contract signal. The company is UK-based, at Series A.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Cobalt becomes embedded in Royal Navy and British Army operations, so switching costs run for years.",
+    "Maker-neutral integration stays valuable as primes and hardware makers offer their own control layers.",
+    "Contracts expand from initial awards into multi-year programmes of record."
+  ],
+  "questions": [
+    "The public record does not say what the Royal Navy and British Army contracts are worth, or their length.",
+    "The public record does not say whether the company holds facility or personnel security clearance, or a framework place.",
+    "The public record does not say whether deployments produce proprietary operating data, or who owns it."
+  ],
+  "acquirers": "The RECORD names no acquirer. Likely buyers are defence primes or large defence-software platforms that need a vendor-neutral command layer for uncrewed systems. The public record does not say whether any has bought in this space.",
+  "factsHash": "f8f5016d3186586d"
+}

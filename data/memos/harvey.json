@@ -1,0 +1,23 @@
+{
+  "slug": "harvey",
+  "company": "Harvey",
+  "sector": "regulated",
+  "date": "2026-12-23",
+  "basis": "agent",
+  "reviewed": false,
+  "permission": "Law firms and legal departments need professional-liability comfort and client and partner trust before putting AI into live legal work. The RECORD shows no certification, accreditation or contract terms. It shows only funding, investors and a late-stage leader status.",
+  "fit": "Regulated vertical AI for a licensed profession, and a late-stage category leader the map follows at any stage. It is US-based, so it sits outside the UK and Europe focus. The RECORD does not show how it handles the permission layer.",
+  "moat": "workflow",
+  "mustBeTrue": [
+    "Lawyers' trust and workflow embedding hold up against foundation-model vendors and other legal AI platforms as the category consolidates.",
+    "Usage inside firms yields proprietary legal data and workflow depth that general models cannot replicate.",
+    "Revenue shifts from seats toward outcomes that replace outsourced legal work, supporting a $15.6B valuation."
+  ],
+  "questions": [
+    "The public record does not say how revenue splits between seats and work-based pricing.",
+    "The public record does not say what customer retention or contract length looks like.",
+    "The public record does not say what proprietary data it holds or how it is used."
+  ],
+  "acquirers": "The RECORD names no acquirer. At a $15.6B valuation, an acquisition looks less likely than an IPO. Any buyer would be a very large platform needing legal AI agents. The RECORD gives no purchase history.",
+  "factsHash": "e23a1d64a1323e04"
+}
