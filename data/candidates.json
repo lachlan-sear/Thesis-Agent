@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-28",
+    "name": "Quantum Systems",
+    "tier": "watch",
+    "score": 6.3,
+    "sector": "Defence and dual-use",
+    "oneLiner": "Quantum Systems builds uncrewed aerial systems for military reconnaissance and surveillance, and its valuation signals that European defence buyers are scaling drone procurement.",
+    "bull": "A $11bn valuation implies the company has become a default supplier in European drone procurement, and each deployed fleet adds flight data and sustainment revenue that a new entrant would need years to match. If it converts ministry frameworks into multi-year sustainment contracts, the revenue base becomes recurring and defensible.",
+    "bear": "The business is hardware-heavy, so margins depend on manufacturing scale and may not behave like software, and the valuation prices in growth that depends on lumpy government budgets. Competition from well-funded European rivals and autonomy software vendors could erode its share of defence drone spend.",
+    "website": null,
+    "foundVia": null,
+    "sourceUrl": null
+  },
+  {
+    "date": "2026-12-28",
+    "name": "adsilico",
+    "tier": "watch",
+    "score": 5.9,
+    "sector": "AI assurance",
+    "oneLiner": "adsilico is a University of Leeds spinout using AI-driven simulation of virtual patient populations to show how medical devices will perform before they reach human trials, which could cut the cost and time of device approval.",
+    "bull": "If regulators keep accepting virtual patient cohorts as primary evidence, adsilico becomes a standard step in device submissions, and expansion into neurovascular devices widens its addressable market. A lead from PXN Ventures with Northern Gritstone and Parkwalk gives it a credible UK investor base for the next round.",
+    "bear": "Regulator acceptance of in-silico evidence varies by device class and jurisdiction, and adoption could stall or stay confined to a few use cases. The source is a single secondary report with no verified customer list, revenue, or founder background.",
+    "website": null,
+    "foundVia": "web_search",
+    "sourceUrl": null
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Irregular",
+    "tier": "watch",
+    "score": 5.7,
+    "sector": "AI assurance",
+    "oneLiner": "Irregular builds AI model testing and evaluation environments, a layer that frontier and deployed AI systems must pass before they are trusted, which matters because the evidence of fitness-to-deploy is becoming the gate to adoption.",
+    "bull": "If evaluation becomes a regulator- or insurer-recognised standard, the company could hold the test that every high-stakes model must pass, and its $1.5B valuation would look modest. Greenoaks' lead signals growth-stage conviction that could convert into a durable evaluation standard.",
+    "bear": "Evaluation sold to model labs sits close to labs' own internal eval roadmaps, so they may build or commoditise it. The company also has no evidenced regulatory recognition, permission moat, or UK/European footprint, which weakens both the thesis fit and the moat.",
+    "website": "https://www.irregular.com",
+    "foundVia": "twitter",
+    "sourceUrl": null
+  },
+  {
     "date": "2026-12-22",
     "name": "Arondite",
     "tier": "track",

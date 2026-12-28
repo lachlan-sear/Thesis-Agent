@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-12-28",
+  "name": "Quantum Systems",
+  "outcome": "radar",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "adsilico",
+  "outcome": "radar",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Irregular",
+  "outcome": "radar",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "LMArena",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Lupin Dental",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Rayon",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Einride",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Mirai Robotics",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Toloka",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "NEURA Robotics",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Toothfairy",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Legendre",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Arcos",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Gradium",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Relu",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "BeatpulseLabs",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Oshen",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Motion",
+  "outcome": "passed",
+  "brief": "outputs/weekly/scout_2026-12-28.md"
+ }
+]

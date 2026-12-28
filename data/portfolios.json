@@ -1,7 +1,7 @@
 {
   "https://www.project-a.com/portfolio": {
     "investor": "Project A",
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "sites": [
       "11x.ai",
       "42matters.com",
@@ -123,7 +123,7 @@
   },
   "https://www.airstreet.com/portfolio": {
     "investor": "Air Street Capital",
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "sites": [
       "adept.ai",
       "allcyte.com",
@@ -134,6 +134,7 @@
       "atelico.studio",
       "athenian.com",
       "automata.tech",
+      "avartha.ai",
       "bfl.ai",
       "browsehappy.com",
       "cellvoyant.com",
@@ -207,7 +208,7 @@
   },
   "https://seedcamp.com/companies/": {
     "investor": "Seedcamp",
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "sites": [
       "24symbols.com",
       "9fin.com",
@@ -539,7 +540,7 @@
   },
   "https://octopusventures.com/portfolio/": {
     "investor": "Octopus Ventures",
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "sites": [
       "albahealth.co",
       "bcorp.com",
