@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
-  "passed": 34,
-  "checked": 42,
-  "unreadable": 8,
+  "date": "2026-12-28",
+  "passed": 45,
+  "checked": 57,
+  "unreadable": 12,
   "notStated": 0,
   "failures": [
     {
@@ -23,13 +23,6 @@
       "company": "Wexler",
       "kind": "exit",
       "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/",
-      "ok": false,
-      "reason": "source could not be read and the search retrieved nothing from it"
-    },
-    {
-      "company": "Flinn.ai",
-      "kind": "round",
-      "source": "https://www.trendingtopics.eu/viennas-flinn-raises-e17m-series-a-to-automate-medtech-and-pharma-compliance/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     },
@@ -58,6 +51,41 @@
       "company": "C1",
       "kind": "exit",
       "source": "https://www.sec.gov/Archives/edgar/data/0001327811/000132781126000051/wday-10122026x991.htm",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "Rogo",
+      "kind": "round",
+      "source": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "Moonvalley",
+      "kind": "round",
+      "source": "https://www.businesswire.com/news/home/20250714518340/en",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "Vermillio",
+      "kind": "round",
+      "source": "https://www.businesswire.com/news/home/20250228026074/en",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "Arondite",
+      "kind": "round",
+      "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+      "ok": false,
+      "reason": "source could not be read and the search retrieved nothing from it"
+    },
+    {
+      "company": "Scarlet",
+      "kind": "round",
+      "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
       "ok": false,
       "reason": "source could not be read and the search retrieved nothing from it"
     }

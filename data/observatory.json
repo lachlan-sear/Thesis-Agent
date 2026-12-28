@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T13:27:56+00:00",
+  "generatedAt": "2026-12-28T16:34:32+00:00",
   "thesis": {
     "fund": "Lachlan Sear",
     "name": "Permission to operate",
@@ -85,209 +85,25 @@
     ]
   },
   "edition": {
-    "number": 11,
-    "date": "2026-12-21",
+    "number": 12,
+    "date": "2026-12-28",
     "kind": "weekly",
-    "checked": 41,
-    "applied": 24,
-    "held": 0,
-    "note": "Seventeen companies, two new orbits and the record of acquisitions were added by hand on 21 and 22 December. Arondite and Scarlet were found and scored by the scout on 22 December; their figures were then checked by hand."
+    "checked": 60,
+    "applied": 0,
+    "held": 1,
+    "note": ""
   },
-  "changes": [
-    {
-      "company": "Legora",
-      "sector": "regulated",
-      "kind": "added",
-      "headline": "Legora joins the map: the Stockholm legal AI platform that raised a $550M Series E at $8.8B in October and bought Wexler in July",
-      "date": "2026-12",
-      "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/"
-    },
-    {
-      "company": "Harvey",
-      "sector": "regulated",
-      "kind": "update",
-      "headline": "Acquisitions are now on the record: Harvey and Legora each bought five companies in 2026",
-      "date": "2026-12",
-      "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
-    },
-    {
-      "company": "Rogo",
-      "sector": "regulated",
-      "kind": "added",
-      "headline": "Rogo joins the map: AI agents for investment banks, after a $400M Series E at $3.75B on 10 December",
-      "date": "2026-12",
-      "source": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e"
-    },
-    {
-      "company": "Model ML",
-      "sector": "regulated",
-      "kind": "added",
-      "headline": "Model ML joins the map: personal AI agents for bankers and consultants, after a $250M Series B at $1.5B in November",
-      "date": "2026-12",
-      "source": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/"
-    },
-    {
-      "company": "Devotion AI Labs",
-      "sector": "beyond",
-      "kind": "added",
-      "headline": "Devotion AI Labs joins the map: a London lab building models that learn how a large organisation works, out of stealth on 2 December",
-      "date": "2026-12",
-      "source": "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/"
-    },
-    {
-      "company": "Cypress Labs",
-      "sector": "beyond",
-      "kind": "added",
-      "headline": "Cypress Labs joins the map: AI agents for small business owners, starting with independent coffee shops",
-      "date": "2026-12",
-      "source": "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965"
-    },
-    {
-      "company": "Higgsfield",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Higgsfield joins the map: AI video and image generation, after a $400M Series B at $5.4B in August",
-      "date": "2026-12",
-      "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html"
-    },
-    {
-      "company": "Beyond the thesis",
-      "sector": "beyond",
-      "kind": "update",
-      "headline": "New orbit: Beyond the thesis, for companies winning without a permission gate in the way",
-      "date": "2026-12",
-      "source": null
-    },
-    {
-      "company": "Melotech",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Melotech joins the map: the Berlin generative AI media company that owns the music and video it makes, with more than $16M raised",
-      "date": "2026-12",
-      "source": "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb"
-    },
-    {
-      "company": "Media, music and film",
-      "sector": "media",
-      "kind": "update",
-      "headline": "New orbit: Media, music and film, where the permission is the licence (12 companies)",
-      "date": "2026-12",
-      "source": null
-    },
-    {
-      "company": "ElevenLabs",
-      "sector": "media",
-      "kind": "added",
-      "headline": "ElevenLabs joins the map: AI voice and dubbing, after a $500M Series D at $11B in February and a share sale at $22B in September",
-      "date": "2026-12",
-      "source": "https://elevenlabs.io/blog/series-d"
-    },
-    {
-      "company": "Suno",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Suno joins the map: AI music, licensed by Warner, after a $400M Series D at $5.4B in June",
-      "date": "2026-12",
-      "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/"
-    },
-    {
-      "company": "Runway",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Runway joins the map: AI video for film and advertising, after a $315M Series E at $5.3B in February",
-      "date": "2026-12",
-      "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
-    },
-    {
-      "company": "Synthesia",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Synthesia joins the map: AI avatar video, after a $200M Series E at $4B in January",
-      "date": "2026-12",
-      "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
-    },
-    {
-      "company": "Luma AI",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Luma AI joins the map: image and video models for studios, with about $1.06B raised",
-      "date": "2026-12",
-      "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/"
-    },
-    {
-      "company": "Moonvalley",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Moonvalley joins the map: a video model for filmmakers trained only on licensed footage, with $154M raised",
-      "date": "2026-12",
-      "source": "https://www.businesswire.com/news/home/20250714518340/en"
-    },
-    {
-      "company": "Klay Vision",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Klay Vision joins the map: the first AI music company licensed by all three major labels",
-      "date": "2026-12",
-      "source": "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay"
-    },
-    {
-      "company": "Vermillio",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Vermillio joins the map: licensing and protection of likeness and IP in AI content, backed by Sony Music",
-      "date": "2026-12",
-      "source": "https://www.businesswire.com/news/home/20250228026074/en"
-    },
-    {
-      "company": "Mozart AI",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Mozart AI joins the map: a London generative audio workstation, after a $6M seed led by Balderton in February",
-      "date": "2026-12",
-      "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
-    },
-    {
-      "company": "Musical AI",
-      "sector": "media",
-      "kind": "added",
-      "headline": "Musical AI joins the map: attribution and licensing infrastructure for generative music, after a $4.5M round led by Heavybit in January",
-      "date": "2026-12",
-      "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
-    },
-    {
-      "company": "Arondite",
-      "sector": "defence",
-      "kind": "added",
-      "headline": "Arondite joins the map, found and scored by the scout: UK defence AI, after a $30M Series A led by HV Capital in December",
-      "date": "2026-12",
-      "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
-    },
-    {
-      "company": "Scarlet",
-      "sector": "assurance",
-      "kind": "added",
-      "headline": "Scarlet joins the map, found and scored by the scout: the certification body for AI medical devices, after a $50M Series B in October",
-      "date": "2026-12",
-      "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/"
-    },
-    {
-      "company": "Physical Intelligence",
-      "sector": "robotics",
-      "kind": "round",
-      "headline": "Physical Intelligence raised $1.5B at a $20.6B valuation, led by Avenir and Lux Capital",
-      "date": "2026-12",
-      "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
-    },
-    {
-      "company": "Tekever",
-      "sector": "defence",
-      "kind": "round",
-      "headline": "Tekever added €13M from EIFO to its Series D in a new closing",
-      "date": "2026-11",
-      "source": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/"
-    }
-  ],
+  "changes": [],
   "editions": [
+    {
+      "number": 12,
+      "date": "2026-12-28",
+      "kind": "weekly",
+      "checked": 60,
+      "applied": 0,
+      "held": 1,
+      "headlines": []
+    },
     {
       "number": 11,
       "date": "2026-12-21",
@@ -794,7 +610,7 @@
       "writeUp": null,
       "note": "Latest round is the $20M Series A (Oct 2025).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -884,7 +700,7 @@
       "writeUp": null,
       "note": "Latest round is the €3.2M seed (Nov 2025).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -923,7 +739,7 @@
       "writeUp": null,
       "note": "No change found since launching with $75M (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -966,7 +782,7 @@
       "writeUp": null,
       "note": "Latest round is the $25M Series A led by Bessemer (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -998,7 +814,7 @@
       "writeUp": null,
       "note": "No funding news in 2026; total raised not independently confirmed.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "low",
       "sources": [
@@ -1047,7 +863,7 @@
       "writeUp": null,
       "note": "Raised $550M at $15.6B, co-led by Lightspeed and Diffusion (Sep 2026), six months after $200M at $11B; more than $1.5B raised in total.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1087,7 +903,7 @@
       "writeUp": null,
       "note": "No change found since the $23M Series A (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1129,7 +945,7 @@
       "writeUp": null,
       "note": "Raised €17M led by HV Capital (Feb 2026); about $30M raised in total.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -1168,7 +984,7 @@
       "writeUp": null,
       "note": "Formerly Float. Raised a $2.1M seed led by Pear VC (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1209,7 +1025,7 @@
       "writeUp": null,
       "note": "Raised a €32M Series A led by Blossom Capital, with Saab as a strategic investor (Jun 2026). Total is an estimate: the source gives about $12M raised before this round.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1251,7 +1067,7 @@
       "writeUp": null,
       "note": "Latest round is £1.5M (Jan 2025).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -1291,7 +1107,7 @@
       "writeUp": null,
       "note": "Purple Transform Ltd now trades as SIYTE. No new round since £4.5M (Sep 2024).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1333,7 +1149,7 @@
       "writeUp": null,
       "note": "Raised $1.5B at a $20.6B valuation, led by Avenir and Lux Capital (Dec 2026). The total is the $1.07B recorded before plus this round.",
       "dateAdded": "2026-03-31",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -1373,7 +1189,7 @@
       "writeUp": null,
       "note": "No change found since the $3M pre-seed (Nov 2025).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1413,7 +1229,7 @@
       "writeUp": null,
       "note": "Raised a $50M Series A led by Union Square Ventures (Mar 2026) to open 25 factories.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1452,7 +1268,7 @@
       "writeUp": null,
       "note": "Reported (WSJ) to have raised $70M at a $700M valuation, co-led by Founders Fund and Accel (Mar 2026); round not named.",
       "dateAdded": "2026-03-04",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -1493,7 +1309,7 @@
       "writeUp": null,
       "note": "No new round since the $72.5M Series B (May 2025); $111M raised in total.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1531,7 +1347,7 @@
       "writeUp": null,
       "note": "Latest round is the $20M Series A led by GV (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1572,7 +1388,7 @@
       "writeUp": null,
       "note": "Latest round is the $42M Series A (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1610,7 +1426,7 @@
       "writeUp": null,
       "note": "No change found since the $9M seed.",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1649,7 +1465,7 @@
       "writeUp": null,
       "note": "Raised a $10M seed extension led by Cambridge Innovation Capital (Feb 2026).",
       "dateAdded": "2025-01-27",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1688,7 +1504,7 @@
       "writeUp": null,
       "note": "Raised a $1.8B Series E at $18B (Jul 2026) with Dragoneer, Lightspeed and Goldman Sachs Alternatives among the investors. Earlier rounds not yet totalled.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1729,7 +1545,7 @@
       "writeUp": null,
       "note": "Raised a $1.2B Series D at over $8B (Jul 2026), co-led by Blackstone, Noteus, Airbus and Advent. Earlier rounds not yet totalled.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1766,7 +1582,7 @@
       "writeUp": null,
       "note": "First close of a $580M Series D at $6.4B (Sep 2026), led by UC Investments and Baillie Gifford. EIFO joined the round with €13M in a new closing (Nov 2026).",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1806,7 +1622,7 @@
       "writeUp": null,
       "note": "Reported (Bloomberg) to have raised €500M at €3.2–3.5B, backed by Sequoia and Founders Fund (Jun 2026). Earlier rounds not yet totalled.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -1845,7 +1661,7 @@
       "writeUp": null,
       "note": "Raised a €31M Series A led by HV Capital, with the NATO Innovation Fund and Project A; reportedly extended to €42M.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1886,7 +1702,7 @@
       "writeUp": null,
       "note": "Raised a $1.2B Series D at $8.6B (Feb 2026), led by Eclipse, Balderton and SoftBank Vision Fund 2, with further milestone-based funding from Uber. Earlier rounds not yet totalled.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1927,7 +1743,7 @@
       "writeUp": null,
       "note": "Raised a $152M Series A led by Prime Movers Lab at $1.35B (Jul 2026), taking its total to $270M; Bosch will manufacture its robots.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -1966,7 +1782,7 @@
       "writeUp": null,
       "note": "Closed a $40M round (Feb 2026; round not named), taking its total to $64M; NEA and Sequoia continued, FPV and Kinnevik joined.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2006,7 +1822,7 @@
       "writeUp": null,
       "note": "Raised a $60M Series B at $400M, co-led by Lux Capital and Index Ventures (Mar 2026), after a $20M Series A (Oct 2025) and a $5.8M seed: about $86M in total.",
       "dateAdded": "2026-10-13",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2093,7 +1909,7 @@
       "writeUp": null,
       "note": "Raised a $30M Series A led by Oak HC/FT (Oct 2026), taking its total to $38.5M; finance first, then consulting and insurance.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2139,7 +1955,7 @@
       "writeUp": null,
       "note": "Mercor raised $750M (Series D) at a $20B valuation; no lead investor was named.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2174,7 +1990,7 @@
       "writeUp": null,
       "note": "Reported (Forbes, Sep 2026) to have raised more than $100M at a $4B valuation, eight times its value a year earlier.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -2201,7 +2017,7 @@
       "writeUp": null,
       "note": "Little is public yet: no funding round has been announced.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -2242,7 +2058,7 @@
       "writeUp": null,
       "note": "Raised more than $100M (equity and a credit facility) in a Series E led by Infinitum Partners at $1.25B pre-money (14 Oct 2026); profitable in 2026.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2280,7 +2096,7 @@
       "writeUp": null,
       "note": "Meta invested $14.3B for 49% (Jun 2025) and hired its CEO, Alexandr Wang; not counted as capital raised on this map.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2317,7 +2133,7 @@
       "writeUp": null,
       "note": "Raised a $111M Series E at $2.2B led by Khazanah Nasional (Mar 2025), taking its total to $225M.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2353,7 +2169,7 @@
       "writeUp": null,
       "note": "Raised $100M in growth funding (Sep 2025); Bloomberg reported a valuation of more than $2B.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -2390,7 +2206,7 @@
       "writeUp": null,
       "note": "Bootstrapped until a £25M Series A co-led by Partech and Oxford Science Enterprises (Jul 2023).",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2417,7 +2233,7 @@
       "writeUp": null,
       "note": "Bootstrapped. Reported (Reuters, Jul 2025) to be planning a first raise of up to $1B at more than $15B; no close confirmed.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
@@ -2455,7 +2271,7 @@
       "writeUp": null,
       "note": "Raised a $3.35M seed led by Point72 Ventures (Aug 2025), after a $2M pre-seed: $5.35M in total.",
       "dateAdded": "2026-10-20",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-28",
       "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
@@ -2498,8 +2314,8 @@
       "writeUp": null,
       "note": "Raised a $550M Series E at $8.8B led by Atreides Management (Oct 2026), seven months after a $600M Series D at $5.6B; more than $1.4B raised in total. Bought five companies in 2026, the fifth being Wexler.",
       "dateAdded": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/",
@@ -2542,8 +2358,8 @@
       "writeUp": null,
       "note": "Raised a $400M Series E at $3.75B, co-led by Bessemer and General Catalyst (Dec 2026), eight months after a $160M round at about $2B; more than $700M disclosed in total.",
       "dateAdded": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e",
@@ -2588,8 +2404,8 @@
       "writeUp": null,
       "note": "Raised a $250M Series B at $1.5B, co-led by General Atlantic and QED Investors (Nov 2026), 18 months after leaving stealth; $350M raised in total.",
       "dateAdded": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/",
@@ -2619,8 +2435,8 @@
       "writeUp": null,
       "note": "Left stealth and named its founding team on 2 December 2026; co-founded by Mark Girolami, formerly chief scientist of the Alan Turing Institute, and Frank Faricy. No funding figure is disclosed.",
       "dateAdded": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/",
@@ -2649,8 +2465,8 @@
       "writeUp": null,
       "note": "London company building a living model of how a small business runs, founded by Spencer Wilson and Josh Hone. Venture-backed; no round or figure is disclosed.",
       "dateAdded": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://www.justlondonjobs.com/jobs/founders-associate-growthops-531965",
@@ -2695,8 +2511,8 @@
       "writeUp": null,
       "note": "Raised a $400M Series B at $5.4B led by DST Global (Aug 2026), about four times its January valuation of $1.3B; $538M raised in total.",
       "dateAdded": "2026-12-21",
-      "lastVerified": "2026-12-21",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html",
@@ -2730,8 +2546,8 @@
       "writeUp": null,
       "note": "Berlin media company founded by Soheil Mirpour in 2023 that owns the music and video it generates rather than selling tools. The company says it has raised more than $16M; round sizes are not disclosed.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://jobs.ashbyhq.com/melotech/b9475761-4f6b-4fcc-bb7a-adce5cc962cb",
@@ -2772,8 +2588,8 @@
       "writeUp": null,
       "note": "Raised a $500M Series D at $11B led by Sequoia (Feb 2026). A sale of existing shares in September 2026 priced it at $22B; Bloomberg reported early talks for a 2027 round at $33B.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://elevenlabs.io/blog/series-d",
@@ -2816,8 +2632,8 @@
       "writeUp": null,
       "note": "Raised a $400M Series D at $5.4B led by Bond Capital (Jun 2026), more than double its November 2025 valuation. Licensed by Warner Music after a settlement; Universal and Sony were still suing at the time of the round.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/",
@@ -2863,8 +2679,8 @@
       "writeUp": null,
       "note": "Raised a $315M Series E at $5.3B led by General Atlantic (Feb 2026), up from about $3.3B at its Series D in April 2025; $860M raised in total.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/",
@@ -2907,8 +2723,8 @@
       "writeUp": null,
       "note": "Raised a $200M Series E at $4B led by GV (Jan 2026), up from $2.1B a year earlier. Reports of the total raised differ; more than $500M is the figure most carry.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
@@ -2952,8 +2768,8 @@
       "writeUp": null,
       "note": "Raised a $900M Series C led by HUMAIN at about $4B (Nov 2025); about $1.06B raised in total. A later round at a higher valuation has been reported but not announced.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/",
@@ -2997,8 +2813,8 @@
       "writeUp": null,
       "note": "Raised $84M led by General Catalyst with CAA, Comcast Ventures and CoreWeave (Jul 2025), taking the total to $154M. Its Marey model is trained only on owned or licensed footage.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://www.businesswire.com/news/home/20250714518340/en",
@@ -3028,8 +2844,8 @@
       "writeUp": null,
       "note": "The first AI music company licensed by Universal, Sony and Warner and their publishing arms (Nov 2025); its model is trained only on licensed music. No funding figure is disclosed.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay",
@@ -3066,8 +2882,8 @@
       "writeUp": null,
       "note": "Raised a $16M Series A co-led by Sony Music and DNS Capital (Mar 2025), Sony Music's first investment in AI licensing. Clients include Sony Pictures, Sony Music and WME.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://www.businesswire.com/news/home/20250228026074/en",
@@ -3105,8 +2921,8 @@
       "writeUp": null,
       "note": "Raised a $6M seed led by Balderton Capital (Feb 2026) after a $1.1M pre-seed led by EWOR, taking the total past $7M.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/",
@@ -3146,8 +2962,8 @@
       "writeUp": null,
       "note": "Raised $4.5M led by Heavybit with BDC and Build Ventures (Jan 2026). Formerly Somms.ai. Trackers differ on its base and on the total raised.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "medium",
       "sources": [
         "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/",
@@ -3188,8 +3004,8 @@
       "writeUp": null,
       "note": "Found by the scout on 22 December 2026 and scored 6.2 of 10, the first company to join the map on the agent's own score. Raised a $30M Series A led by HV Capital (Dec 2026) after a $12M seed and pre-seed in 2025; holds contracts with the Royal Navy and the British Army, and the first defence award under the UK's Sovereign AI programme.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
@@ -3233,8 +3049,8 @@
       "writeUp": null,
       "note": "Found by the scout on 22 December 2026 and scored 7.0 of 10, above all but two of the companies it was calibrated on. Raised a $50M Series B led by Headline (Oct 2026). It is the permission itself: of about 52 Notified Bodies under the EU Medical Device Regulation, the only one specialised in software and AI.",
       "dateAdded": "2026-12-22",
-      "lastVerified": "2026-12-22",
-      "verifiedBy": "manual",
+      "lastVerified": "2026-12-28",
+      "verifiedBy": "weekly-run",
       "confidence": "high",
       "sources": [
         "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
@@ -3309,7 +3125,7 @@
       "sourceUrl": null
     }
   ],
-  "heldForReview": 0,
+  "heldForReview": 1,
   "memos": {},
   "writtenMemos": {
     "wexler": {
@@ -3382,10 +3198,10 @@
     }
   },
   "audit": {
-    "date": "2026-12-21",
-    "passed": 34,
-    "checked": 42,
-    "unreadable": 8,
+    "date": "2026-12-28",
+    "passed": 45,
+    "checked": 57,
+    "unreadable": 12,
     "notStated": 0,
     "failures": [
       {
@@ -3406,13 +3222,6 @@
         "company": "Wexler",
         "kind": "exit",
         "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/",
-        "ok": false,
-        "reason": "source could not be read and the search retrieved nothing from it"
-      },
-      {
-        "company": "Flinn.ai",
-        "kind": "round",
-        "source": "https://www.trendingtopics.eu/viennas-flinn-raises-e17m-series-a-to-automate-medtech-and-pharma-compliance/",
         "ok": false,
         "reason": "source could not be read and the search retrieved nothing from it"
       },
@@ -3441,6 +3250,41 @@
         "company": "C1",
         "kind": "exit",
         "source": "https://www.sec.gov/Archives/edgar/data/0001327811/000132781126000051/wday-10122026x991.htm",
+        "ok": false,
+        "reason": "source could not be read and the search retrieved nothing from it"
+      },
+      {
+        "company": "Rogo",
+        "kind": "round",
+        "source": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e",
+        "ok": false,
+        "reason": "source could not be read and the search retrieved nothing from it"
+      },
+      {
+        "company": "Moonvalley",
+        "kind": "round",
+        "source": "https://www.businesswire.com/news/home/20250714518340/en",
+        "ok": false,
+        "reason": "source could not be read and the search retrieved nothing from it"
+      },
+      {
+        "company": "Vermillio",
+        "kind": "round",
+        "source": "https://www.businesswire.com/news/home/20250228026074/en",
+        "ok": false,
+        "reason": "source could not be read and the search retrieved nothing from it"
+      },
+      {
+        "company": "Arondite",
+        "kind": "round",
+        "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+        "ok": false,
+        "reason": "source could not be read and the search retrieved nothing from it"
+      },
+      {
+        "company": "Scarlet",
+        "kind": "round",
+        "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
         "ok": false,
         "reason": "source could not be read and the search retrieved nothing from it"
       }

@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "date": "2026-12-28",
+    "company": "Quantum Systems",
+    "change": {
+      "kind": "round",
+      "round": "Series D extension (first closing)",
+      "amount": "Not disclosed",
+      "date": "2026-12",
+      "leads": "",
+      "valuation": "",
+      "total_raised": "",
+      "source": "https://live.euronext.com/en/financial-news/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion"
+    },
+    "reason": "the source does not state this change next to the company's name",
+    "tried": [
+      "https://live.euronext.com/en/financial-news/drone-maker-quantum-systems-says-fresh-funding-values-it-11-billion",
+      "https://www.defensedaily.com/quantum-systems-adds-to-series-d-raise-to-support-expansion/business-financial/",
+      "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/"
+    ],
+    "status": "exhausted"
+  }
+]
