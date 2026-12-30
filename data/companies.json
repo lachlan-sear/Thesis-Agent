@@ -25,6 +25,7 @@
       "valuation": "",
       "source": "https://tech.eu/2025/10/02/lupa-raises-20m-for-ai-powered-os-to-transform-global-petcare-market/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "written_up",
     "writeUp": null,
@@ -65,6 +66,7 @@
       "valuation": "",
       "source": "https://tech.eu/2025/09/23/wexlerai-secures-53m-to-bring-real-time-fact-checking-to-litigation/"
     },
+    "acquisitions": null,
     "exit": {
       "type": "acquisition",
       "acquirer": "Legora",
@@ -115,6 +117,7 @@
       "valuation": "Not disclosed",
       "source": "https://seedcamp.com/views/la-fraise-raises-e32m-to-democratise-dental-care-with-ai/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "written_up",
     "writeUp": null,
@@ -154,6 +157,7 @@
       "valuation": "",
       "source": "https://www.cpapracticeadvisor.com/2026/02/05/startup-accrual-officially-launches-with-75m-in-funding-to-bring-ai-native-automation-to-accounting/177600/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -197,6 +201,7 @@
       "valuation": "Not disclosed",
       "source": "https://www.vcaonline.com/news/2026021803/avantos-raises-35-million-to-power-the-future-of-client-servicing-in-financial-services/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -229,6 +234,7 @@
       "Plug & Play Ventures"
     ],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -278,6 +284,48 @@
       "valuation": "$15.6B",
       "source": "https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/"
     },
+    "acquisitions": [
+      {
+        "target": "Hexus",
+        "what": "AI tools for product demos, videos and guides; the team builds Harvey's products for in-house legal departments",
+        "field": "Product demo software",
+        "core": false,
+        "date": "2026-01",
+        "source": "https://techcrunch.com/2026/01/23/legal-ai-giant-harvey-acquires-hexus-as-competition-heats-up-in-legal-tech/"
+      },
+      {
+        "target": "Lume AI",
+        "what": "AI-powered customer data integration; the founders joined Harvey",
+        "field": "Data integration",
+        "core": false,
+        "date": "2026-03",
+        "source": "https://www.harvey.ai/blog/the-lume-ai-team-joins-harvey"
+      },
+      {
+        "target": "Benchmark",
+        "what": "Data and analytics platform for asset managers",
+        "field": "Asset-management software",
+        "core": false,
+        "date": "2026-07",
+        "source": "https://legaldirectoryhub.com/news/harvey-acquires-benchmark-what-legal-ais-third-2026-deal-means-for-law-firms-and-investors/"
+      },
+      {
+        "target": "Guardrails AI",
+        "what": "Security, reliability and simulation infrastructure for AI agents",
+        "field": "AI agent security",
+        "core": false,
+        "date": "2026-09",
+        "source": "https://www.harvey.ai/blog/guardrails-ai-joins-harvey"
+      },
+      {
+        "target": "Aida",
+        "what": "AI-native sales execution platform, bought for enterprise search and firm-specific context",
+        "field": "Sales software",
+        "core": false,
+        "date": "2026-10",
+        "source": "https://www.law-week.com/harvey-acquires-aida-in-fifth-deal-of-2026/"
+      }
+    ],
     "exit": null,
     "status": "leader",
     "writeUp": null,
@@ -318,6 +366,7 @@
       "valuation": "",
       "source": "https://fintech.global/2026/02/20/stacks-raises-23m-series-a-to-scale-agentic-ai/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -360,6 +409,7 @@
       "valuation": "",
       "source": "https://www.trendingtopics.eu/viennas-flinn-raises-e17m-series-a-to-automate-medtech-and-pharma-compliance/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -399,6 +449,7 @@
       "valuation": "",
       "source": "https://fintech.global/2026/02/26/burst-raises-3m-seed-to-unlock-fsa-and-hsa-retail-spending/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -440,6 +491,7 @@
       "valuation": "Not disclosed",
       "source": "https://resiliencemedia.co/comand-ai-raises-e32m-for-its-c2-software-adds-saab-as-a-strategic-backer/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -482,6 +534,7 @@
       "valuation": "Not disclosed",
       "source": "https://startuprise.co.uk/vizgard-raises-1-5-m-in-oversubscribed-funding/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -522,6 +575,7 @@
       "valuation": "",
       "source": "https://tech.eu/2024/09/12/purple-transform-raises-ps45m-for-ai-rail-data-analytics/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -564,6 +618,7 @@
       "valuation": "$20.6B",
       "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "leader",
     "writeUp": null,
@@ -604,6 +659,7 @@
       "valuation": "",
       "source": "https://tech.eu/2025/11/27/neuracore-raises-3m-to-power-next-gen-robots-and-open-robotics-research/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "written_up",
     "writeUp": null,
@@ -644,6 +700,7 @@
       "valuation": "",
       "source": "https://www.automation.com/article/isembard-raises-50-million-usd-series-a-open-25-ai-powered-factories-aerospace-defense"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "written_up",
     "writeUp": null,
@@ -683,6 +740,7 @@
       "valuation": "$700M",
       "source": "https://phemex.com/news/article/former-openai-executive-raises-70m-for-ai-startup-arda-64281"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -724,6 +782,7 @@
       "valuation": "",
       "source": "https://thedigitalship.com/news/electronics-navigation/72-5m-series-b-funding-for-orca-ai"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -762,6 +821,7 @@
       "valuation": "",
       "source": "https://www.corporatecomplianceinsights.com/complyance-raises-20m-series-a-led-by-google-ventures/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -803,6 +863,7 @@
       "valuation": "",
       "source": "https://fintech.global/2026/02/19/security-ai-platform-cogent-bags-42m-series-a/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -841,6 +902,7 @@
       "valuation": "",
       "source": "https://www.dbta.com/Editorial/News-Flashes/Pillar-Security-Raises-9M-to-Supercharge-AI-that-Secures-AI-Software-169094.aspx"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -880,6 +942,7 @@
       "valuation": "Not disclosed",
       "source": "https://startuprise.co.uk/beyondmath-completes-18-5-m-seed-round-to-scale-worlds-largest-foundational-physics-ai-model/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -919,6 +982,7 @@
       "valuation": "$18B",
       "source": "https://euro-sd.com/?p=52272"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -960,6 +1024,7 @@
       "valuation": "over $8B",
       "source": "https://www.therobotreport.com/quantum-systems-raises-1-2b-expand-drone-production-deployments/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -997,6 +1062,7 @@
       "valuation": "$6.4B",
       "source": "https://pulse2.com/tekever-raises-580-million-series-d-at-6-4-billion-valuation/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1037,6 +1103,7 @@
       "valuation": "€3.2–3.5B (reported)",
       "source": "https://pulse2.com/stark-defence-reportedly-raises-e500-million-at-e3-5-billion-valuation/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1076,6 +1143,7 @@
       "valuation": "",
       "source": "https://www.verdict.co.uk/arx-robotics-e31m-series/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1117,6 +1185,7 @@
       "valuation": "$8.6B",
       "source": "https://www.verdict.co.uk/wayve-raises-1-2bn-series-d-funding/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1158,6 +1227,7 @@
       "valuation": "$1.35B",
       "source": "https://thenextweb.com/news/humanoid-152m-series-a-robotics-unicorn-bosch"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1197,6 +1267,7 @@
       "valuation": "",
       "source": "https://pulse2.com/anterior/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1237,6 +1308,7 @@
       "valuation": "$400M",
       "source": "https://www.tamradar.com/funding-rounds/crosby-series-b-60m"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1276,6 +1348,7 @@
       "valuation": "",
       "source": "https://finder.techleap.nl/news/feed/conductorone-secures-79m-for-ai-identity-platform"
     },
+    "acquisitions": null,
     "exit": {
       "type": "acquisition",
       "acquirer": "Workday",
@@ -1324,6 +1397,7 @@
       "valuation": "",
       "source": "https://pulse2.com/halluminate-raises-30-million-series-a-bringing-total-funding-to-38-5-million/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1370,6 +1444,7 @@
       "valuation": "$20B",
       "source": "https://www.mercor.com/blog/series-d/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1405,6 +1480,7 @@
       "valuation": "$4B",
       "source": "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1432,6 +1508,7 @@
     "raisedBasis": null,
     "investors": [],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1473,6 +1550,7 @@
       "valuation": "$1.25B pre-money",
       "source": "https://www.morningstar.com/news/pr-newswire/20261014sf72677/labelbox-raises-100-million-in-series-e-funding-to-advance-reinforcement-learning-and-enterprise-ai-agents"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1511,6 +1589,7 @@
       "valuation": "",
       "source": "https://www.cdomagazine.tech/aiml/meta-takes-49-stake-in-scale-ai-ceo-alexandr-wang-joins-to-boost-ai-push"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1548,6 +1627,7 @@
       "valuation": "$2.2B",
       "source": "https://pulse2.com/turing-111-million-series-e-raised-at-2-2-billion-valuation-for-agi-infrastructure"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1584,6 +1664,7 @@
       "valuation": "",
       "source": "https://salestools.io/da/report/invisible-technologies-raises-100m-growth"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1621,6 +1702,7 @@
       "valuation": "",
       "source": "https://businesscloud.co.uk/news/bootstrapped-prolific-raises-25m-to-add-human-touch-to-ai"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1648,6 +1730,7 @@
     "raisedBasis": null,
     "investors": [],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1686,6 +1769,7 @@
       "valuation": "",
       "source": "https://techfundingnews.com/artificial-societies-raises-5m-seed-ai-simulations-human-behaviour/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1729,6 +1813,48 @@
       "valuation": "$8.8B",
       "source": "https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/"
     },
+    "acquisitions": [
+      {
+        "target": "Walter AI",
+        "what": "Vancouver-based agentic legal AI; Legora's entry into Canada",
+        "field": "Legal AI",
+        "core": true,
+        "date": "2026-03",
+        "source": "https://thelegalengineer.com/legal-tech-is-entering-its-consolidation-era/"
+      },
+      {
+        "target": "Qura",
+        "what": "Stockholm-based AI-native legal research platform",
+        "field": "Legal research",
+        "core": true,
+        "date": "2026-04",
+        "source": "https://tech.eu/2026/04/23/legora-makes-second-acquisition-in-two-months/"
+      },
+      {
+        "target": "Graceview",
+        "what": "Melbourne-based regulatory horizon scanning across more than 100 jurisdictions",
+        "field": "Regulatory monitoring",
+        "core": true,
+        "date": "2026-05",
+        "source": "https://legora.com/newsroom/legora-acquires-graceview-to-bring-real-time-regulatory-intelligence-to-legal-compliance-and-risk-teams"
+      },
+      {
+        "target": "Cadastral",
+        "what": "AI agents for commercial real estate; anchors a New York engineering hub",
+        "field": "Commercial real estate",
+        "core": false,
+        "date": "2026-06",
+        "source": "https://legora.com/newsroom/legora-acquires-cadastral-to-bring-ai-native-legal-intelligence-to-commercial-real-estate"
+      },
+      {
+        "target": "Wexler",
+        "what": "London-based fact intelligence for litigation and investigations; founds the London engineering hub",
+        "field": "Litigation fact intelligence",
+        "core": true,
+        "date": "2026-07",
+        "source": "https://tech.eu/2026/07/29/legora-acquires-legal-ai-startup-wexler-in-fifth-acquisition-of-2026/"
+      }
+    ],
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1773,6 +1899,7 @@
       "valuation": "$3.75B",
       "source": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1819,6 +1946,7 @@
       "valuation": "$1.5B",
       "source": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1850,6 +1978,7 @@
     "raisedBasis": null,
     "investors": [],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1880,6 +2009,7 @@
     "raisedBasis": null,
     "investors": [],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1926,6 +2056,7 @@
       "valuation": "$5.4B",
       "source": "https://finance.yahoo.com/technology/ai/articles/higgsfield-hits-5-4-billion-061508226.html"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -1961,6 +2092,7 @@
       "Global Founders Capital"
     ],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2003,6 +2135,7 @@
       "valuation": "$11B",
       "source": "https://elevenlabs.io/blog/series-d"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2047,6 +2180,7 @@
       "valuation": "$5.4B",
       "source": "https://variety.com/2026/digital/news/ai-music-suno-funding-round-400-million-5-4-billion-valuation-1236765727/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2094,6 +2228,7 @@
       "valuation": "$5.3B",
       "source": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2138,6 +2273,7 @@
       "valuation": "$4B",
       "source": "https://synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2183,6 +2319,7 @@
       "valuation": "$4B",
       "source": "https://siliconangle.com/2025/11/19/multimodal-ai-developer-luma-ai-raises-900m-funding/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2228,6 +2365,7 @@
       "valuation": null,
       "source": "https://www.businesswire.com/news/home/20250714518340/en"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2259,6 +2397,7 @@
     "raisedBasis": null,
     "investors": [],
     "lastRound": null,
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2297,6 +2436,7 @@
       "valuation": null,
       "source": "https://www.businesswire.com/news/home/20250228026074/en"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2336,6 +2476,7 @@
       "valuation": null,
       "source": "https://www.balderton.com/news/mozart-ai-scores-6m-from-balderton-to-put-artists-at-the-centre-of-ai-powered-music-making/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2377,6 +2518,7 @@
       "valuation": null,
       "source": "https://www.musicbusinessworldwide.com/musical-ai-bags-4-5m-in-funding-round-to-scale-ai-attribution-tech/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2419,6 +2561,7 @@
       "valuation": "",
       "source": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,
@@ -2464,6 +2607,7 @@
       "valuation": "",
       "source": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/"
     },
+    "acquisitions": null,
     "exit": null,
     "status": "tracking",
     "writeUp": null,

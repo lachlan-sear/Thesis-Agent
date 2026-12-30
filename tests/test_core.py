@@ -160,3 +160,21 @@ class TestDatabase:
 if __name__ == "__main__":
     import pytest
     pytest.main([__file__, "-v"])
+
+
+class TestTrackerSave:
+    """Saving the tracker must not drop a field: the record of acquisitions was lost this way on 22 December 2026."""
+
+    def test_save_keeps_acquisitions_and_unknown_fields(self, tmp_path):
+        from shared import tracker
+        deal = {"target": "A target", "date": "2026-07", "source": "https://example.com/deal"}
+        path = tmp_path / "companies.json"
+        tracker.save([{"id": 1, "name": "A buyer", "acquisitions": [deal], "somethingNew": "kept"}], path)
+        back = tracker.load(path)[0]
+        assert back["acquisitions"] == [deal]
+        assert back["somethingNew"] == "kept"
+
+    def test_the_live_tracker_still_has_its_acquisitions(self):
+        from shared import tracker
+        buyers = {c["name"]: len(c.get("acquisitions") or []) for c in tracker.load()}
+        assert buyers.get("Harvey", 0) >= 5 and buyers.get("Legora", 0) >= 5

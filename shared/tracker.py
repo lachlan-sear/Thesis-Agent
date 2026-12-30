@@ -19,7 +19,7 @@ TRACKER_PATH = DATA / "companies.json"
 STATUSES = {"tracking", "leader", "written_up", "exited", "shut_down"}
 FIELDS = [
     "id", "name", "aliases", "website", "sector", "description", "geo", "founded", "stage",
-    "raised", "raisedUsdM", "raisedBasis", "investors", "lastRound", "exit", "status", "writeUp",
+    "raised", "raisedUsdM", "raisedBasis", "investors", "lastRound", "acquisitions", "exit", "status", "writeUp",
     "note", "dateAdded", "lastVerified", "verifiedBy", "confidence", "sources",
 ]
 
@@ -35,7 +35,9 @@ def load(path: Path | None = None) -> list[dict]:
 def save(companies: list[dict], path: Path | None = None) -> None:
     path = path or TRACKER_PATH
     path.parent.mkdir(parents=True, exist_ok=True)
-    ordered = [{k: c.get(k) for k in FIELDS} for c in companies]
+    # Known fields first, in order; then anything else a record carries. A field missing from FIELDS was once
+    # dropped on every save, which is how the record of acquisitions was lost on 22 December 2026.
+    ordered = [{k: c.get(k) for k in FIELDS} | {k: v for k, v in c.items() if k not in FIELDS} for c in companies]
     with open(path, "w", encoding="utf-8") as f:
         json.dump(ordered, f, indent=2, ensure_ascii=False)
         f.write("\n")
